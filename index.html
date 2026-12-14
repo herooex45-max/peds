@@ -2256,6 +2256,16 @@ function selinaSay(cat){
   selinaLine = pickSelina(cat);
   selinaMood = (cat === 'wrong' || cat === 'twice' || cat === 'easyMiss' || cat === 'examPoor') ? 'tease' : (cat === 'hello' ? 'idle' : 'happy');
   selinaHidden = false;
+  paintSelina();
+}
+function paintSelina(){
+  var slot = document.getElementById('selina-slot');
+  if(!slot) return;
+  slot.innerHTML = selinaHtml();
+  if(selinaFadeTimer){ clearTimeout(selinaFadeTimer); selinaFadeTimer = null; }
+  if(document.getElementById('selina')){
+    selinaFadeTimer = setTimeout(function(){ var e = document.getElementById('selina'); if(e) e.classList.add('is-fading'); }, 7000);
+  }
 }
 function selinaHtml(){
   if(!selinaOn || selinaHidden || !selinaLine) return '';
@@ -2415,7 +2425,7 @@ function render(){
   var hash = location.hash || '#/';
   if(sess && sess.done && sess.hash && hash !== sess.hash) sess = null;
   var view = routeView(hash);
-  var html = topBar() + '<div class="wrap">' + view.html + '</div>' + selinaHtml();
+  var html = topBar() + '<div class="wrap">' + view.html + '</div><div id="selina-slot">' + selinaHtml() + '</div>';
   if(searchOpen) html += searchPanel();
   if(helpOpen) html += helpSheet();
   document.getElementById('app').innerHTML = html;
@@ -2427,10 +2437,7 @@ function render(){
     var f = document.getElementById('search-field');
     if(f) f.focus();
   }
-  if(selinaFadeTimer) clearTimeout(selinaFadeTimer);
-  if(document.getElementById('selina')){
-    selinaFadeTimer = setTimeout(function(){ var e = document.getElementById('selina'); if(e) e.classList.add('is-fading'); }, 7000);
-  }
+  paintSelina();
 }
 
 /* =====================================================================

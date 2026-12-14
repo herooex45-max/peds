@@ -275,6 +275,28 @@ body { background: var(--ds-page); }
     .peds-card, .peds-opt, .peds-bar > span { transition: none; }
 }
 
+/* ============ mock exam ============ */
+.peds-exam-entry { margin: 22px 0 0; padding: 16px; background: #fff; border: 1.5px solid var(--ds-hairline); border-radius: 20px; box-shadow: 0 1px 2px rgba(30,25,35,0.04); }
+.peds-exam-h2 { margin: 0 0 4px; font-size: 17px; line-height: 24px; }
+.peds-exam-sub { margin: 0 0 12px; font-size: 13px; line-height: 21px; color: var(--ds-ink-2); }
+.peds-exam-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.peds-exam-start { display: inline-flex; align-items: center; justify-content: center; padding: 11px 16px; border-radius: 999px; border: 1.5px solid #211f24; background: #211f24; color: #fff; font: inherit; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+.peds-exam-start.is-alt { background: #fff; color: #211f24; }
+.peds-exam-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 12px; margin: 0 0 12px; background: rgba(247,246,244,0.94); backdrop-filter: blur(8px); border-bottom: 1.5px solid var(--ds-hairline); }
+.peds-exam-tag { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ds-ink-2); }
+.peds-exam-progress { font-size: 13px; font-weight: 700; }
+.peds-exam-timer { margin-left: auto; font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 700; }
+.peds-exam-end { border: 1.5px solid var(--ds-hairline); background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12px; cursor: pointer; }
+.peds-exam-q { margin: 0 0 12px; }
+.peds-exam-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 16px 16px; }
+.peds-score { display: flex; flex-direction: column; gap: 2px; padding: 20px 16px; margin: 0 0 12px; background: #fff; border: 1.5px solid var(--ds-hairline); border-radius: 20px; }
+.peds-score-num { font-size: 34px; line-height: 40px; font-weight: 700; letter-spacing: -0.02em; }
+.peds-score-pct { font-size: 15px; color: var(--ds-ink-2); }
+.peds-score-time { font-size: 13px; color: var(--ds-ink-2); margin-top: 6px; }
+.peds-review { margin: 0 0 12px; }
+.peds-review-line { margin: 0 0 8px; font-size: 14px; font-weight: 700; }
+.peds-review-skip { margin: 8px 0 0; font-size: 13px; color: var(--ds-ink-2); }
+
 </style>
 </head>
 <body>
@@ -404,6 +426,110 @@ function writtenCard(item, tone, topicId, extra){
   return h;
 }
 
+/* ---------- mock exam ---------- */
+let exam = null;
+let examTimer = null;
+function allMcq(){
+  const out = [];
+  DATA.topics.forEach(t => t.subs.forEach(s => s.items.forEach(it => out.push({ item: it, topic: t }))));
+  return out;
+}
+function shuffle(a){
+  for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function startExam(len){
+  const pool = shuffle(allMcq());
+  const items = pool.slice(0, Math.min(len, pool.length));
+  exam = { items: items, i: 0, picks: {}, start: Date.now(), len: items.length, done: false };
+  location.hash = '#/exam';
+  render();
+}
+function elapsedText(ms){
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const m = Math.floor(s / 60);
+  return (m < 10 ? '0' + m : m) + ':' + (s % 60 < 10 ? '0' + (s % 60) : s % 60);
+}
+function examHeader(){
+  return '<div class="peds-exam-bar"><span class="peds-exam-tag">Mock exam</span>' +
+    '<span class="peds-exam-progress" dir="ltr">' + (exam.done ? exam.len : exam.i + 1) + ' / ' + exam.len + '</span>' +
+    '<span class="peds-exam-timer" id="exam-timer" dir="ltr">' + elapsedText(Date.now() - exam.start) + '</span>' +
+    (exam.done ? '' : '<button type="button" class="peds-exam-end" data-exam-end="1">End</button>') + '</div>';
+}
+function examPage(){
+  if(!exam) return landingPage();
+  if(exam.done) return examResults();
+  const cur = exam.items[exam.i];
+  const it = cur.item;
+  const tone = TONE[cur.topic.en] || 'sky';
+  const letters = Object.keys(it.options).sort();
+  const picked = exam.picks[it.n];
+  let h = '<div class="peds-page peds-exam tone-' + tone + '">';
+  h += examHeader();
+  h += '<article class="peds-q peds-exam-q tone-' + tone + '" data-exam-n="' + it.n + '">';
+  h += '<div class="peds-q-head"><span class="peds-num">' + (exam.i + 1) + '</span><span class="peds-count">' + esc(cur.topic.name) + '</span></div>';
+  h += '<p class="peds-stem" dir="ltr">' + esc(it.stem) + '</p>';
+  h += '<div class="peds-opts" dir="ltr">';
+  for(const L of letters){
+    h += '<button type="button" class="peds-opt' + (picked === L ? ' is-picked' : '') + '" data-exam-opt="' + L + '"><span class="peds-opt-letter">' + L + '</span><span class="peds-opt-text">' + esc(it.options[L]) + '</span></button>';
+  }
+  h += '</div>';
+  h += '<div class="peds-exam-actions"><button type="button" class="peds-reveal" data-exam-next="1"' + (picked ? '' : ' disabled') + '>' + (exam.i === exam.len - 1 ? 'Finish and see the score' : 'Next question') + '</button></div>';
+  h += '</article>';
+  h += '<p class="peds-closing">No answers are shown during the run. The timer runs for the whole exam, and the score comes at the end.</p>';
+  h += '</div>';
+  return h;
+}
+function examResults(){
+  let right = 0;
+  exam.items.forEach(q => {
+    const key = String(q.item.ans).replace(/\s/g, '').split(',');
+    const p = exam.picks[q.item.n];
+    if(p && key.indexOf(p) !== -1) right++;
+  });
+  const pct = Math.round(right / exam.len * 100);
+  const secs = Math.floor((Date.now() - exam.start) / 1000);
+  let h = '<div class="peds-page peds-exam">';
+  h += '<div class="peds-exam-bar"><span class="peds-exam-tag">Mock exam</span><span class="peds-exam-progress" dir="ltr">Finished</span><span class="peds-exam-timer" dir="ltr">' + elapsedText(secs * 1000) + '</span></div>';
+  h += '<div class="peds-score"><span class="peds-score-num" dir="ltr">' + right + ' / ' + exam.len + '</span>';
+  h += '<span class="peds-score-pct" dir="ltr">' + pct + '%</span>';
+  h += '<span class="peds-score-time" dir="ltr">Time ' + elapsedText(secs * 1000) + '</span></div>';
+  const wrong = exam.items.filter(q => {
+    const key = String(q.item.ans).replace(/\s/g, '').split(',');
+    const p = exam.picks[q.item.n];
+    return !(p && key.indexOf(p) !== -1);
+  });
+  h += '<div class="peds-exam-actions"><button type="button" class="peds-reveal" data-exam-again="1">Start another exam</button><a class="peds-back" href="#/">Back to topics</a></div>';
+  if(wrong.length === 0){
+    h += '<p class="peds-closing">Every question in this run was right. Start a longer one to push further.</p>';
+  } else {
+    h += '<h2 class="peds-exam-h2" dir="ltr">What to review (' + wrong.length + ')</h2>';
+    wrong.forEach(q => {
+      const it = q.item;
+      const tone = TONE[q.topic.en] || 'sky';
+      const key = String(it.ans).replace(/\s/g, '').split(',');
+      const p = exam.picks[it.n];
+      h += '<article class="peds-q peds-review tone-' + tone + '">';
+      h += '<div class="peds-q-head"><span class="peds-num">' + it.n + '</span><span class="peds-count">' + esc(q.topic.name) + '</span></div>';
+      h += '<p class="peds-stem" dir="ltr">' + esc(it.stem) + '</p>';
+      h += '<p class="peds-review-line" dir="ltr"><span class="peds-answer-tag">Answer</span> ' + esc(it.ans) + ') ' + esc(it.ansText) + '</p>';
+      h += '<p class="peds-why">' + isolate(it.why) + '</p>';
+      if(p && it.whyOpts && it.whyOpts[p]){
+        h += '<div class="peds-optwhy"><p class="peds-optwhy-head">Why ' + esc(p) + ' is wrong</p><p class="peds-optwhy-note">' + isolate(it.whyOpts[p]) + '</p></div>';
+      } else if(!p){
+        h += '<p class="peds-review-skip" dir="ltr">Left unanswered.</p>';
+      }
+      h += '</article>';
+    });
+  }
+  h += '</div>';
+  return h;
+}
+function examTick(){
+  const el = document.getElementById('exam-timer');
+  if(el && exam && !exam.done) el.textContent = elapsedText(Date.now() - exam.start);
+}
+
 function landingPage(){
   let total = 0, done = 0, right = 0;
   DATA.topics.forEach(t => { const p = topicProgress(t); total += p.total; done += p.done; right += p.right; });
@@ -432,6 +558,10 @@ function landingPage(){
     h += '</a>';
   });
   h += '</div>';
+  h += '<div class="peds-exam-entry"><h2 class="peds-exam-h2" dir="ltr">Mock exam</h2>';
+  h += '<p class="peds-exam-sub" dir="ltr">Random questions from all seven chapters, no answers until the end.</p>';
+  h += '<div class="peds-exam-btns"><button type="button" class="peds-exam-start" data-exam-start="20">Start a mock exam · 20 questions</button>';
+  h += '<button type="button" class="peds-exam-start is-alt" data-exam-start="50">Longer run · 50 questions</button></div></div>';
   h += '<p class="peds-closing">Questions and options come from the question book you sent (309 questions, 291 after merging identical repeats). The key is the one the book marks. Written questions and answers are from Dr Noaman\'s booklet posted on the channel; the UTI and Hematuria written questions are ours, from his VIP Notes, because his booklet has no written questions for them.</p>';
   h += '</div>';
   return h;
@@ -509,15 +639,16 @@ function answerBlock(item, picked, topicId){
   let h = '<div class="peds-answer">';
   h += '<p class="peds-answer-line" dir="ltr"><span class="peds-answer-tag">Answer</span> '+esc(item.ans)+') '+esc(item.ansText)+'</p>';
   h += '<p class="peds-answer-verdict">'+isolate(right ? 'Correct' : 'Not quite. See the answer above.')+'</p>';
-  if(picked && !right && item.whyOpts && item.whyOpts[picked]){
-    h += '<div class="peds-optwhy"><p class="peds-optwhy-head">Why '+esc(picked)+' is wrong</p>';
-    h += '<p class="peds-optwhy-note">'+isolate(item.whyOpts[picked])+'</p></div>';
-  }
   if(item.flag){
     h += '<div class="peds-flag"><p class="peds-flag-head">'+isolate('Background note. The answer shown is the key the book gives ('+item.flag.book+')')+'</p>';
     h += '<p class="peds-flag-note">'+isolate(item.flag.note)+'</p></div>';
   }
-  h += '<p class="peds-why">'+isolate(item.why)+'</p></div>';
+  h += '<p class="peds-why">'+isolate(item.why)+'</p>';
+  if(picked && !right && item.whyOpts && item.whyOpts[picked]){
+    h += '<div class="peds-optwhy"><p class="peds-optwhy-head">Why '+esc(picked)+' is wrong</p>';
+    h += '<p class="peds-optwhy-note">'+isolate(item.whyOpts[picked])+'</p></div>';
+  }
+  h += '</div>';
   return h;
 }
 
@@ -546,6 +677,14 @@ function currentTopicId(){
   return BY_TOPIC[id] ? id : null;
 }
 function render(){
+  if(location.hash === '#/exam'){
+    document.getElementById('app').innerHTML = examPage();
+    window.scrollTo(0, 0);
+    clearInterval(examTimer);
+    if(exam && !exam.done) examTimer = setInterval(examTick, 1000);
+    return;
+  }
+  clearInterval(examTimer);
   const id = currentTopicId();
   if(!id){
     document.getElementById('app').innerHTML = landingPage();
@@ -565,6 +704,30 @@ document.addEventListener('click', function(ev){
     const block = more.closest('.peds-lec-block');
     const open = block.classList.toggle('is-open');
     more.textContent = open ? 'Less' : ('All questions (' + block.querySelectorAll('article.peds-wq').length + ')');
+    return;
+  }
+  const start = ev.target.closest('[data-exam-start]');
+  if(start){ startExam(parseInt(start.getAttribute('data-exam-start'), 10) || 20); return; }
+  const again = ev.target.closest('[data-exam-again]');
+  if(again){ exam = null; location.hash = '#/'; render(); return; }
+  const end = ev.target.closest('[data-exam-end]');
+  if(end && exam){ exam.done = true; render(); return; }
+  const eopt = ev.target.closest('[data-exam-opt]');
+  if(eopt && exam && !exam.done){
+    const card = eopt.closest('[data-exam-n]');
+    const n = parseInt(card.getAttribute('data-exam-n'), 10);
+    exam.picks[n] = eopt.getAttribute('data-exam-opt');
+    card.querySelectorAll('.peds-opt').forEach(b => b.classList.remove('is-picked'));
+    eopt.classList.add('is-picked');
+    const nxt = card.querySelector('[data-exam-next]');
+    if(nxt) nxt.disabled = false;
+    return;
+  }
+  const enext = ev.target.closest('[data-exam-next]');
+  if(enext && exam){
+    if(exam.i === exam.len - 1){ exam.done = true; }
+    else { exam.i = exam.i + 1; }
+    render();
     return;
   }
   const opt = ev.target.closest('.peds-opt');

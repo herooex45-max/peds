@@ -451,7 +451,7 @@ STEM: Pneumothorax is a common complication in which of the following neonatal r
 
 BOOK ANSWER: B) Meconium aspiration syndrome
 
-EXPLANATION: The same mechanism applies: air trapping behind meconium plugs. TTN and apnoea of prematurity do not cause air leak.
+EXPLANATION: The same mechanism applies here: air trapping behind meconium plugs ruptures alveoli. Apnoea of prematurity does not cause air leak, and TTN only rarely does.
 
 ==============================================================================
 Q29  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
@@ -1347,7 +1347,7 @@ STEM: You're counselling a pregnant mother who is going to give birth to full-te
 
 BOOK ANSWER: B) 4 months
 
-EXPLANATION: This scenario is about vitamin D, which starts at 4 months. Starting at birth is the vitamin K protocol, so read which vitamin the question names.
+EXPLANATION: This question asks about iron, not vitamin D. A term, breast-fed baby needs iron from 4 months, when the stores he was born with have run down; before that, milk covers the need, and the earlier options would oversupply a baby who does not need it yet. The same stem is used again as Q85, where it asks about vitamin D and the answer is to start in the first days after birth, so read which nutrient the stem names before choosing.
 
 ==============================================================================
 Q85  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
@@ -1363,7 +1363,7 @@ STEM: You're counselling a pregnant mother who is going to give birth to a full-
 
 BOOK ANSWER: B) As soon as possible after birth
 
-EXPLANATION: This question asks about vitamin D, and the answer is to start within the first days after birth, not at 4 months: exclusively or partly breast-fed infants need 400 IU a day from the first days, because breast milk does not supply enough. The 4 month answer belongs to the other question, which asks about vitamin K, and the two are easy to mix up. The stem's full-term baby and the 400 IU prophylactic dose are the pair to remember.
+EXPLANATION: This question asks about vitamin D: exclusively or partly breast-fed infants need 400 IU a day from the first days after birth, because breast milk does not supply enough, and the 4 month timing would leave the baby short for months. The 4 month answer belongs to the other question with the same stem, Q84, which asks about iron, and the two are easy to mix up.
 
 ==============================================================================
 Q86  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
@@ -1749,7 +1749,7 @@ STEM: Which of the following statements is accurate regarding hypophosphatemic r
 
 BOOK ANSWER: D) Skeletal manifestations limited to lower limbs.
 
-EXPLANATION: Hypophosphataemic rickets is X-linked dominant, so it affects both sexes and skeletal disease is its main expression; tetany is rare because calcium stays normal.
+EXPLANATION: Hypophosphataemic rickets is X-linked dominant, not recessive, and it affects both sexes, so A and B are wrong. Parathyroid hormone is not raised and calcium stays normal, so tetany is rare and E is wrong. The phosphate leak hits the growth plates that carry the most load, so the deformities show mainly in the lower limbs, which is why D is keyed.
 
 ==============================================================================
 Q110  |  NUTRITION  |  RICKETS
@@ -2085,7 +2085,7 @@ STEM: What is the expected head circumference of a healthy 2 year old infant
 
 BOOK ANSWER: C) 48 cm
 
-EXPLANATION: Head circumference at 2 years is about 48 cm, close to adult size. 42 cm is a 9-month value and 50 cm a school-age one.
+EXPLANATION: 48 cm, close to adult size. Forty-two centimetres fits a younger infant of a few months, and 50 cm a school-age child. The book prints this stem twice: here with 48 cm and again as Q239 with 47 cm, and both are keyed C, because 47 to 48 cm is the accepted figure at 2 years.
 
 ==============================================================================
 Q131  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
@@ -3830,7 +3830,7 @@ STEM: What is the expected head circumference of a healthy 2-year-old infant?
 
 BOOK ANSWER: C) 47 cm
 
-EXPLANATION: At 2 years the head is about 47 cm, close to adult size. Forty-two is a 9-month value.
+EXPLANATION: At 2 years the head is about 47 cm, close to adult size, and many charts round this to 48. Forty-two centimetres fits a younger infant of a few months, not a 2-year-old. This is the same stem as Q130, printed there with 48 cm; both are keyed C.
 
 ==============================================================================
 Q240  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
@@ -3862,7 +3862,7 @@ STEM: One of the following episodes is suggestive of non-epileptic seizures:
 
 BOOK ANSWER: B) Recurrent attacks of sudden obligatory sleep
 
-EXPLANATION: The episode described has no epileptic features: no post-ictal drowsiness and a clear provocation. Staring spells and recurrent abdominal attacks are recognised seizure patterns, so they are not the answer.
+EXPLANATION: Recurrent attacks of sudden, irresistible sleep are the sleep attacks of narcolepsy, which is not an epileptic seizure, and the stem asks for the non-epileptic episode. Speech arrest, brief staring, recurrent abdominal attacks and attacks of fear or anger can all be seizure patterns, so they do not fit the question.
 
 ==============================================================================
 Q242  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES

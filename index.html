@@ -297,6 +297,45 @@ body { background: var(--ds-page); }
 .peds-review-line { margin: 0 0 8px; font-size: 14px; font-weight: 700; }
 .peds-review-skip { margin: 8px 0 0; font-size: 13px; color: var(--ds-ink-2); }
 
+/* ============ tools, search, lists, selina ============ */
+.peds-tools { display: flex; gap: 8px; align-items: center; margin: 16px 0 4px; }
+.peds-search { flex: 1; min-width: 0; font: inherit; font-size: 14px; padding: 11px 14px; border-radius: 999px; border: 1.5px solid var(--ds-hairline); background: #fff; color: var(--ds-ink); }
+.peds-search:focus { outline: none; border-color: #c9c4cb; }
+.peds-tool { border: 1.5px solid var(--ds-hairline); background: #fff; border-radius: 999px; padding: 10px 14px; font: inherit; font-size: 13px; color: var(--ds-ink-2); cursor: pointer; white-space: nowrap; }
+.peds-tool.is-on { color: var(--ds-ink); border-color: #d6d2d7; }
+.peds-results { margin: 10px 0 0; }
+.peds-result { display: block; padding: 10px 12px; margin: 0 0 8px; background: #fff; border: 1.5px solid var(--ds-hairline); border-radius: 14px; text-decoration: none; color: var(--ds-ink); }
+.peds-result-no { display: inline-block; font-size: 12px; font-weight: 700; color: var(--ds-ink-2); margin-right: 8px; }
+.peds-result-topic { display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ds-ink-2); }
+.peds-result-stem { display: block; margin-top: 3px; font-size: 13px; line-height: 20px; }
+.peds-results-empty { font-size: 13px; color: var(--ds-ink-2); }
+.peds-quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 0; }
+.peds-quick-card { display: block; padding: 14px; background: #fff; border: 1.5px solid var(--ds-hairline); border-radius: 18px; text-decoration: none; color: var(--ds-ink); }
+.peds-quick-card b { display: block; font-size: 22px; line-height: 26px; }
+.peds-quick-card span { font-size: 12.5px; color: var(--ds-ink-2); }
+.peds-star { margin-left: auto; border: none; background: none; font-size: 18px; line-height: 1; color: #c9c4cb; cursor: pointer; padding: 0 2px; }
+.peds-star.is-on { color: #e0a325; }
+.peds-selina { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 20; display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: rgba(255,255,255,0.97); border: 1.5px solid var(--ds-hairline); border-radius: 16px; box-shadow: 0 8px 24px rgba(30,25,35,0.10); font-size: 13px; line-height: 19px; animation: pedsRise 200ms ease-out both; }
+.peds-selina.is-happy { border-color: #bfe3cd; }
+.peds-selina.is-tease { border-color: #f0d29a; }
+.peds-selina-face { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 10px; background: #f1eef1; color: #6b6670; }
+.peds-selina-text { flex: 1; min-width: 0; }
+.peds-selina-streak { flex: none; font-size: 11px; font-weight: 700; color: #1f7d52; }
+@media (min-width: 620px) { .peds-selina { left: auto; width: 320px; } }
+
+/* ============ quick review ============ */
+.peds-quick-cta { display: block; margin: 8px 0 6px; padding: 18px 18px; border-radius: 22px; background: #211f24; color: #fff; text-decoration: none; }
+.peds-quick-cta-title { display: block; font-size: 19px; line-height: 26px; font-weight: 700; }
+.peds-quick-cta-sub { display: block; margin-top: 3px; font-size: 13px; color: rgba(255,255,255,0.72); }
+.peds-quick { padding-bottom: 90px; }
+.peds-quick-bar { position: sticky; top: 0; z-index: 6; display: flex; align-items: center; gap: 10px; padding: 10px 4px; background: rgba(247,246,244,0.96); backdrop-filter: blur(8px); }
+.peds-quick-close { text-decoration: none; color: var(--ds-ink); font-size: 18px; line-height: 1; padding: 6px 10px; border-radius: 999px; border: 1.5px solid var(--ds-hairline); background: #fff; }
+.peds-quick-pos { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.peds-quick-topic { margin-left: auto; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ds-ink-2); }
+.peds-quick-card { padding: 16px 14px 18px; }
+.peds-quick-card .peds-stem { font-size: 17px; line-height: 27px; }
+.peds-quick-next { display: block; width: 100%; margin: 14px 0 0; padding: 16px; border-radius: 16px; border: none; background: #211f24; color: #fff; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+
 </style>
 </head>
 <body>
@@ -396,10 +435,11 @@ function topicProgress(topic){
 /* ---------- render ---------- */
 function mcqCard(item, tone, topicId){
   const letters = Object.keys(item.options).sort();
-  let h = '<article class="peds-q tone-'+tone+'" data-kind="mcq" data-topic="'+topicId+'" data-n="'+item.n+'">';
+  let h = '<article class="peds-q tone-'+tone+'" id="q-'+item.n+'" data-kind="mcq" data-topic="'+topicId+'" data-n="'+item.n+'">';
   h += '<div class="peds-q-head"><span class="peds-num">'+item.n+'</span>';
   h += '<span class="peds-count'+(item.count>=2?' is-hot':'')+'">'+isolate(item.countLabel)+'</span>';
   if(item.count >= 1) h += examTags(item.exams);
+  h += '<button type="button" class="peds-star'+(stars[item.n] ? ' is-on' : '')+'" data-star="'+item.n+'" aria-label="Star this question">'+(stars[item.n] ? '&#9733;' : '&#9734;')+'</button>';
   h += '</div>';
   h += '<p class="peds-stem" dir="ltr">'+esc(item.stem)+'</p>';
   h += '<div class="peds-opts" dir="ltr">';
@@ -426,6 +466,100 @@ function writtenCard(item, tone, topicId, extra){
   return h;
 }
 
+/* ---------- stars, selina, streak ---------- */
+const STARS_KEY = 'peds-stars.v1';
+const SELINA_KEY = 'peds-selina.v1';
+const STREAK_KEY = 'peds-streak.v1';
+let stars = {};
+try { stars = JSON.parse(localStorage.getItem(STARS_KEY) || '{}') || {}; } catch(e) { stars = {}; }
+let selinaOn = true;
+try { selinaOn = (localStorage.getItem(SELINA_KEY) || 'on') !== 'off'; } catch(e) {}
+let streak = 0;
+try { streak = parseInt(localStorage.getItem(STREAK_KEY) || '0', 10) || 0; } catch(e) { streak = 0; }
+function saveStars(){ try { localStorage.setItem(STARS_KEY, JSON.stringify(stars)); } catch(e) {} }
+function toggleStar(n){ if(stars[n]) delete stars[n]; else stars[n] = 1; saveStars(); }
+function saveSelina(){ try { localStorage.setItem(SELINA_KEY, selinaOn ? 'on' : 'off'); } catch(e) {} }
+function saveStreak(){ try { localStorage.setItem(STREAK_KEY, String(streak)); } catch(e) {} }
+const CHEER = ['Nice one.', 'Clean.', 'That is the one.', 'Textbook.', 'Sharp.'];
+const TEASE = ['Not quite, but that is why we practise.', 'Close. Look at the trap.', 'That option is the classic trap.', 'Not this time. Read the stem again.'];
+let selinaLine = '';
+let selinaMood = 'idle';
+function selinaSay(line, mood){ selinaLine = line; selinaMood = mood || 'idle'; }
+function selinaBubble(){
+  if(!selinaOn) return '';
+  return '<div class="peds-selina is-' + selinaMood + '" id="selina"><span class="peds-selina-face">' + doodle('teddy', 20) + '</span>' +
+    '<span class="peds-selina-text" dir="ltr">' + esc(selinaLine || 'I am here if you want company.') + '</span>' +
+    (streak > 1 ? '<span class="peds-selina-streak" dir="ltr">' + streak + ' in a row</span>' : '') + '</div>';
+}
+function clearWeak(n){
+  if(progress[n] === 0){ progress[n] = 1; try { localStorage.setItem(PROG_KEY, JSON.stringify(progress)); } catch(e) {} }
+}
+function weakList(){ return allMcq().filter(q => progress[q.item.n] === 0); }
+function starredList(){ return allMcq().filter(q => stars[q.item.n]); }
+function searchMcq(q){
+  const t = String(q || '').trim().toLowerCase();
+  if(t.length < 2) return [];
+  return allMcq().filter(x => {
+    const hay = (x.item.stem + ' ' + Object.keys(x.item.options).map(L => x.item.options[L]).join(' ')).toLowerCase();
+    return hay.indexOf(t) !== -1;
+  }).slice(0, 40);
+}
+
+/* ---------- quick review ---------- */
+const QUICK_KEY = 'peds-quick.v1';
+let quickPos = 0;
+try { quickPos = parseInt(localStorage.getItem(QUICK_KEY) || '0', 10) || 0; } catch(e) { quickPos = 0; }
+let quickPicked = null;
+let quickShown = false;
+function saveQuick(){ try { localStorage.setItem(QUICK_KEY, String(quickPos)); } catch(e) {} }
+function quickQueue(){
+  const pool = allMcq();
+  const byCount = (a, b) => (b.item.count || 0) - (a.item.count || 0);
+  const wrong = pool.filter(q => progress[q.item.n] === 0).sort(byCount);
+  const rest = pool.filter(q => progress[q.item.n] !== 0).sort(byCount);
+  return wrong.concat(rest);
+}
+function quickPage(){
+  const q = quickQueue();
+  if(!q.length) return landingPage();
+  if(quickPos < 0 || quickPos >= q.length) quickPos = 0;
+  const cur = q[quickPos];
+  const it = cur.item;
+  const tone = TONE[cur.topic.en] || 'sky';
+  const letters = Object.keys(it.options).sort();
+  const key = String(it.ans).replace(/\s/g, '').split(',');
+  let h = '<div class="peds-page peds-quick tone-' + tone + '">';
+  h += '<div class="peds-quick-bar"><a class="peds-quick-close" href="#/">&#8592;</a>';
+  h += '<span class="peds-quick-pos" dir="ltr">' + (quickPos + 1) + ' of ' + q.length + '</span>';
+  h += '<span class="peds-quick-topic">' + esc(cur.topic.name) + '</span></div>';
+  h += '<article class="peds-q peds-quick-card tone-' + tone + '" data-quick-n="' + it.n + '">';
+  h += '<p class="peds-stem" dir="ltr">' + esc(it.stem) + '</p>';
+  h += '<div class="peds-opts" dir="ltr">';
+  for(const L of letters){
+    let cls = 'peds-opt';
+    if(quickShown){
+      if(key.indexOf(L) !== -1) cls += ' is-key';
+      else if(quickPicked === L) cls += ' is-wrong';
+    } else if(quickPicked === L) cls += ' is-picked';
+    h += '<button type="button" class="' + cls + '" data-quick-opt="' + L + '"><span class="peds-opt-letter">' + L + '</span><span class="peds-opt-text">' + esc(it.options[L]) + '</span></button>';
+  }
+  h += '</div>';
+  if(quickShown){
+    const right = quickPicked && key.indexOf(quickPicked) !== -1;
+    h += '<div class="peds-answer"><p class="peds-answer-line" dir="ltr"><span class="peds-answer-tag">Answer</span> ' + esc(it.ans) + ') ' + esc(it.ansText) + '</p>';
+    h += '<p class="peds-answer-verdict">' + isolate(right ? 'Correct' : 'Not quite.') + '</p>';
+    h += '<p class="peds-why">' + isolate(it.why) + '</p>';
+    if(quickPicked && !right && it.whyOpts && it.whyOpts[quickPicked]){
+      h += '<div class="peds-optwhy"><p class="peds-optwhy-head">Why ' + esc(quickPicked) + ' is wrong</p><p class="peds-optwhy-note">' + isolate(it.whyOpts[quickPicked]) + '</p></div>';
+    }
+    h += '</div>';
+    h += '<button type="button" class="peds-quick-next" data-quick-next="1">Next question</button>';
+  }
+  h += '</article>';
+  h += '</div>';
+  return h;
+}
+
 /* ---------- mock exam ---------- */
 let exam = null;
 let examTimer = null;
@@ -442,6 +576,7 @@ function startExam(len){
   const pool = shuffle(allMcq());
   const items = pool.slice(0, Math.min(len, pool.length));
   exam = { items: items, i: 0, picks: {}, start: Date.now(), len: items.length, done: false };
+  selinaSay('Right, ' + items.length + ' questions. Timer is running.', 'ready');
   location.hash = '#/exam';
   render();
 }
@@ -456,6 +591,24 @@ function examHeader(){
     '<span class="peds-exam-timer" id="exam-timer" dir="ltr">' + elapsedText(Date.now() - exam.start) + '</span>' +
     (exam.done ? '' : '<button type="button" class="peds-exam-end" data-exam-end="1">End</button>') + '</div>';
 }
+function listPage(kind){
+  const items = kind === 'weak' ? weakList() : starredList();
+  const title = kind === 'weak' ? 'Weak points' : 'Starred';
+  const note = kind === 'weak'
+    ? 'Questions you answered wrong. Answer one right and it leaves this list.'
+    : 'Questions you starred to come back to.';
+  let h = '<div class="peds-page">';
+  h += '<a class="peds-back" href="#/">&#8592; All topics</a>';
+  h += '<header class="peds-land-head"><h1 class="peds-land-title" dir="ltr">' + title + '</h1><p class="peds-land-sub" dir="ltr">' + note + '</p></header>';
+  if(items.length === 0){
+    h += '<p class="peds-closing">' + (kind === 'weak' ? 'Nothing here yet. Answer some questions in a chapter and the wrong ones collect here.' : 'Nothing starred yet. Tap the star on any question to keep it here.') + '</p>';
+  } else {
+    items.forEach(q => { h += mcqCard(q.item, TONE[q.topic.en] || 'sky', q.topic.id); });
+  }
+  h += '</div>';
+  return h;
+}
+
 function examPage(){
   if(!exam) return landingPage();
   if(exam.done) return examResults();
@@ -488,6 +641,7 @@ function examResults(){
     if(p && key.indexOf(p) !== -1) right++;
   });
   const pct = Math.round(right / exam.len * 100);
+  selinaSay(pct >= 70 ? 'Good run. ' + right + ' of ' + exam.len + '.' : 'Rough run: ' + right + ' of ' + exam.len + '. The review below is the useful part.', pct >= 70 ? 'happy' : 'tease');
   const secs = Math.floor((Date.now() - exam.start) / 1000);
   let h = '<div class="peds-page peds-exam">';
   h += '<div class="peds-exam-bar"><span class="peds-exam-tag">Mock exam</span><span class="peds-exam-progress" dir="ltr">Finished</span><span class="peds-exam-timer" dir="ltr">' + elapsedText(secs * 1000) + '</span></div>';
@@ -535,9 +689,13 @@ function landingPage(){
   DATA.topics.forEach(t => { const p = topicProgress(t); total += p.total; done += p.done; right += p.right; });
   const pct = total ? Math.round(done / total * 100) : 0;
   let h = '<div class="peds-page peds-landing">';
+  h += '<a class="peds-quick-cta" href="#/quick"><span class="peds-quick-cta-title" dir="ltr">Quick review</span><span class="peds-quick-cta-sub" dir="ltr">One question at a time, answers right away</span></a>';
   h += '<header class="peds-land-head"><span class="peds-brand">Med for Mustafa</span>';
   h += '<h1 class="peds-land-title" dir="ltr">Pediatrics</h1>';
   h += '<p class="peds-land-sub" dir="ltr">' + total + ' questions from the book and 510 written ones, across seven chapters.</p></header>';
+  h += '<div class="peds-tools"><input type="search" class="peds-search" id="peds-search" placeholder="Search all questions" aria-label="Search all questions">';
+  h += '<button type="button" class="peds-tool' + (selinaOn ? ' is-on' : '') + '" data-selina-toggle="1">Selina ' + (selinaOn ? 'on' : 'off') + '</button></div>';
+  h += '<div id="peds-search-results" class="peds-results"></div>';
   h += '<div class="peds-overall"><div class="peds-overall-row"><span dir="ltr">Overall progress</span><b dir="ltr">' + done + ' / ' + total + '</b></div>';
   h += '<span class="peds-bar" style="color:#211f24"><span style="width:' + pct + '%"></span></span>';
   h += '<p class="peds-overall-note" dir="ltr">' + (done ? right + ' right first time' : 'Nothing answered yet') + '</p></div>';
@@ -558,6 +716,8 @@ function landingPage(){
     h += '</a>';
   });
   h += '</div>';
+  h += '<div class="peds-quick"><a class="peds-quick-card" href="#/weak"><b dir="ltr">' + weakList().length + '</b><span dir="ltr">Weak points</span></a>';
+  h += '<a class="peds-quick-card" href="#/starred"><b dir="ltr">' + starredList().length + '</b><span dir="ltr">Starred</span></a></div>';
   h += '<div class="peds-exam-entry"><h2 class="peds-exam-h2" dir="ltr">Mock exam</h2>';
   h += '<p class="peds-exam-sub" dir="ltr">Random questions from all seven chapters, no answers until the end.</p>';
   h += '<div class="peds-exam-btns"><button type="button" class="peds-exam-start" data-exam-start="20">Start a mock exam · 20 questions</button>';
@@ -677,8 +837,18 @@ function currentTopicId(){
   return BY_TOPIC[id] ? id : null;
 }
 function render(){
+  if(location.hash === '#/quick'){
+    document.getElementById('app').innerHTML = quickPage() + selinaBubble();
+    window.scrollTo(0, 0);
+    return;
+  }
+  if(location.hash === '#/weak' || location.hash === '#/starred'){
+    document.getElementById('app').innerHTML = listPage(location.hash === '#/weak' ? 'weak' : 'starred');
+    window.scrollTo(0, 0);
+    return;
+  }
   if(location.hash === '#/exam'){
-    document.getElementById('app').innerHTML = examPage();
+    document.getElementById('app').innerHTML = examPage() + selinaBubble();
     window.scrollTo(0, 0);
     clearInterval(examTimer);
     if(exam && !exam.done) examTimer = setInterval(examTick, 1000);
@@ -687,12 +857,12 @@ function render(){
   clearInterval(examTimer);
   const id = currentTopicId();
   if(!id){
-    document.getElementById('app').innerHTML = landingPage();
+    document.getElementById('app').innerHTML = landingPage() + selinaBubble();
     window.scrollTo(0, 0);
     return;
   }
   const index = DATA.topics.findIndex(t => t.id === id);
-  document.getElementById('app').innerHTML = topicPage(DATA.topics[index], index);
+  document.getElementById('app').innerHTML = topicPage(DATA.topics[index], index) + selinaBubble();
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', render);
@@ -706,6 +876,41 @@ document.addEventListener('click', function(ev){
     more.textContent = open ? 'Less' : ('All questions (' + block.querySelectorAll('article.peds-wq').length + ')');
     return;
   }
+  const qopt = ev.target.closest('[data-quick-opt]');
+  if(qopt && !quickShown){
+    const L = qopt.getAttribute('data-quick-opt');
+    const n = parseInt(qopt.closest('[data-quick-n]').getAttribute('data-quick-n'), 10);
+    quickPicked = L;
+    quickShown = true;
+    const all = quickQueue();
+    const cur = all[quickPos];
+    const key = String(cur.item.ans).replace(/\s/g, '').split(',');
+    const wasRight = key.indexOf(L) !== -1;
+    markProgress(n, wasRight);
+    if(wasRight){ clearWeak(n); streak++; saveStreak(); selinaSay(CHEER[Math.floor(Math.random()*CHEER.length)], 'happy'); }
+    else { streak = 0; saveStreak(); selinaSay(TEASE[Math.floor(Math.random()*TEASE.length)], 'tease'); }
+    render();
+    return;
+  }
+  const qnext = ev.target.closest('[data-quick-next]');
+  if(qnext){
+    quickPos = quickPos + 1;
+    quickPicked = null;
+    quickShown = false;
+    saveQuick();
+    render();
+    return;
+  }
+  const star = ev.target.closest('[data-star]');
+  if(star){
+    const n = parseInt(star.getAttribute('data-star'), 10);
+    toggleStar(n);
+    star.classList.toggle('is-on', !!stars[n]);
+    star.innerHTML = stars[n] ? '&#9733;' : '&#9734;';
+    return;
+  }
+  const sel = ev.target.closest('[data-selina-toggle]');
+  if(sel){ selinaOn = !selinaOn; saveSelina(); render(); return; }
   const start = ev.target.closest('[data-exam-start]');
   if(start){ startExam(parseInt(start.getAttribute('data-exam-start'), 10) || 20); return; }
   const again = ev.target.closest('[data-exam-again]');
@@ -751,14 +956,31 @@ document.addEventListener('click', function(ev){
     const item = mcqOf(topicId, n);
     const picked = card.getAttribute('data-picked');
     const keyLetters = String(item.ans).replace(/\s/g, '').split(',');
-    markProgress(n, !!picked && keyLetters.indexOf(picked) !== -1);
+    const wasRight = !!picked && keyLetters.indexOf(picked) !== -1;
+    markProgress(n, wasRight);
+    if(wasRight){ clearWeak(n); streak++; saveStreak(); selinaSay(CHEER[Math.floor(Math.random()*CHEER.length)], 'happy'); }
+    else { streak = 0; saveStreak(); selinaSay(TEASE[Math.floor(Math.random()*TEASE.length)], 'tease'); }
     slot.innerHTML = answerBlock(item, picked, topicId);
+    const bub = document.getElementById('selina');
+    if(bub){ bub.className = 'peds-selina is-' + selinaMood; bub.querySelector('.peds-selina-text').textContent = selinaLine;
+      const st = bub.querySelector('.peds-selina-streak');
+      if(st) st.textContent = streak + ' in a row';
+      else if(streak > 1){ const sp = document.createElement('span'); sp.className = 'peds-selina-streak'; sp.setAttribute('dir','ltr'); sp.textContent = streak + ' in a row'; bub.appendChild(sp); } }
   } else {
     const item = writtenOf(topicId, n);
     slot.innerHTML = writtenAnswerBlock(item, topicId);
   }
 });
 document.addEventListener('input', function(ev){
+  const se = ev.target.closest('#peds-search');
+  if(se){
+    const box = document.getElementById('peds-search-results');
+    if(!box) return;
+    const hits = searchMcq(se.value);
+    if(!hits.length){ box.innerHTML = se.value.trim().length > 1 ? '<p class="peds-results-empty">No question matches that.</p>' : ''; return; }
+    box.innerHTML = hits.map(q => '<a class="peds-result" href="#/' + q.topic.id + '"><span class="peds-result-no" dir="ltr">' + q.item.n + '</span><span class="peds-result-topic">' + esc(q.topic.name) + '</span><span class="peds-result-stem" dir="ltr">' + esc(q.item.stem.slice(0, 110)) + '</span></a>').join('');
+    return;
+  }
   const ta = ev.target.closest('textarea.peds-input');
   if(!ta) return;
   setAnswer(ta.getAttribute('data-key'), ta.value);
@@ -766,6 +988,11 @@ document.addEventListener('input', function(ev){
 document.addEventListener('DOMContentLoaded', render);
 if(document.readyState !== 'loading') render();
 
+</script>
+<script>
+if('serviceWorker' in navigator && location.protocol === 'https:'){
+  window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+}
 </script>
 </body>
 </html>

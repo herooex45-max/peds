@@ -351,6 +351,23 @@ body { background: var(--ds-page); }
 .peds-topic-tools { display: flex; gap: 8px; margin: 10px 0 4px; }
 .peds-tool.peds-rep.is-on { background: #211f24; color: #fff; border-color: #211f24; }
 
+/* ============ dark mode + text size + read aloud ============ */
+html[data-theme="dark"] { --ds-page:#151417; --ds-ink:#f2f0f3; --ds-ink-2:#a7a2ac; --ds-hairline:#2c2a30; }
+html[data-theme="dark"] body { background: var(--ds-page); color: var(--ds-ink); }
+html[data-theme="dark"] .peds-q, html[data-theme="dark"] .peds-overall, html[data-theme="dark"] .peds-card, html[data-theme="dark"] .peds-quick-card, html[data-theme="dark"] .peds-exam-entry, html[data-theme="dark"] .peds-quick-card, html[data-theme="dark"] .peds-score, html[data-theme="dark"] .peds-result, html[data-theme="dark"] .peds-tool, html[data-theme="dark"] .peds-search, html[data-theme="dark"] .peds-back, html[data-theme="dark"] .peds-selina { background:#1d1c21; color: var(--ds-ink); border-color:#2c2a30; }
+html[data-theme="dark"] .peds-opt { background:#1d1c21; border-color:#2c2a30; color: var(--ds-ink); }
+html[data-theme="dark"] .peds-why, html[data-theme="dark"] .peds-stem, html[data-theme="dark"] .peds-answer-line { color: var(--ds-ink); }
+html[data-theme="dark"] .peds-answer { background:#1a191e; border-color:#2c2a30; }
+html[data-theme="dark"] .peds-quick-cta { background:#f2f0f3; color:#151417; }
+html[data-theme="dark"] .peds-quick-cta-sub { color: rgba(21,20,23,0.7); }
+html[data-theme="dark"] .peds-optwhy { background:#2a1b1b; border-color:#5a3030; }
+html[data-theme="dark"] .peds-optwhy-note { color:#f0d6d6; }
+html[data-size="large"] .peds-stem { font-size: 18px; line-height: 29px; }
+html[data-size="large"] .peds-why { font-size: 16px; line-height: 28px; }
+html[data-size="large"] .peds-opt-text { font-size: 16px; }
+.peds-read-row { margin: 8px 0 0; }
+.peds-read { border: 1.5px solid var(--ds-hairline); background: transparent; color: var(--ds-ink-2); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12px; cursor: pointer; }
+
 </style>
 </head>
 <body>
@@ -518,6 +535,34 @@ function searchMcq(q){
     const hay = (x.item.stem + ' ' + Object.keys(x.item.options).map(L => x.item.options[L]).join(' ')).toLowerCase();
     return hay.indexOf(t) !== -1;
   }).slice(0, 40);
+}
+
+/* ---------- display prefs: dark mode, text size, read aloud ---------- */
+const THEME_KEY = 'peds-theme.v1';
+const SIZE_KEY = 'peds-size.v1';
+let darkMode = false, textSize = 'normal';
+try { darkMode = (localStorage.getItem(THEME_KEY) || 'light') === 'dark'; } catch(e) {}
+try { textSize = localStorage.getItem(SIZE_KEY) || 'normal'; } catch(e) {}
+function applyPrefs(){
+  const root = document.documentElement;
+  root.setAttribute('data-theme', darkMode ? 'dark' : 'light');
+  root.setAttribute('data-size', textSize);
+}
+function savePrefs(){
+  try { localStorage.setItem(THEME_KEY, darkMode ? 'dark' : 'light'); localStorage.setItem(SIZE_KEY, textSize); } catch(e) {}
+  applyPrefs();
+}
+function speakText(text){
+  if(!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = 0.95;
+  window.speechSynthesis.speak(u);
+}
+function readAloudButton(sel){
+  if(!('speechSynthesis' in window)) return '';
+  return '<button type="button" class="peds-read" data-read="' + sel + '">Read aloud</button>';
 }
 
 /* ---------- repeated-only filter ---------- */
@@ -723,7 +768,9 @@ function landingPage(){
   h += '<p class="peds-land-sub" dir="ltr">' + total + ' questions from the book and 510 written ones, across seven chapters.</p></header>';
   h += '<div class="peds-tools"><input type="search" class="peds-search" id="peds-search" placeholder="Search all questions" aria-label="Search all questions">';
   h += repeatedToggle(repeatedTotal());
-  h += '<button type="button" class="peds-tool' + (selinaOn ? ' is-on' : '') + '" data-selina-toggle="1">Selina ' + (selinaOn ? 'on' : 'off') + '</button></div>';
+  h += '<button type="button" class="peds-tool' + (selinaOn ? ' is-on' : '') + '" data-selina-toggle="1">Selina ' + (selinaOn ? 'on' : 'off') + '</button>';
+  h += '<button type="button" class="peds-tool' + (darkMode ? ' is-on' : '') + '" data-theme-toggle="1">' + (darkMode ? 'Light' : 'Dark') + '</button>';
+  h += '<button type="button" class="peds-tool" data-size-toggle="1">A' + (textSize === 'large' ? '-' : '+') + '</button></div>';
   h += '<div id="peds-search-results" class="peds-results"></div>';
   h += '<div class="peds-overall"><div class="peds-overall-row"><span dir="ltr">Overall progress</span><b dir="ltr">' + done + ' / ' + total + '</b></div>';
   h += '<span class="peds-bar" style="color:#211f24"><span style="width:' + pct + '%"></span></span>';
@@ -836,6 +883,7 @@ function answerBlock(item, picked, topicId){
     h += '<p class="peds-flag-note">'+isolate(item.flag.note)+'</p></div>';
   }
   h += '<p class="peds-why">'+isolate(item.why)+'</p>';
+  h += '<div class="peds-read-row"><button type="button" class="peds-read" data-speech-text="' + esc(item.why) + '">Read aloud</button></div>';
   if(picked && !right && item.whyOpts && item.whyOpts[picked]){
     h += '<div class="peds-optwhy"><p class="peds-optwhy-head">Why '+esc(picked)+' is wrong</p>';
     h += '<p class="peds-optwhy-note">'+isolate(item.whyOpts[picked])+'</p></div>';
@@ -941,6 +989,12 @@ document.addEventListener('click', function(ev){
     star.innerHTML = stars[n] ? '&#9733;' : '&#9734;';
     return;
   }
+  const th = ev.target.closest('[data-theme-toggle]');
+  if(th){ darkMode = !darkMode; savePrefs(); render(); return; }
+  const sz = ev.target.closest('[data-size-toggle]');
+  if(sz){ textSize = textSize === 'large' ? 'normal' : 'large'; savePrefs(); render(); return; }
+  const rd = ev.target.closest('[data-speech-text]');
+  if(rd){ speakText(rd.getAttribute('data-speech-text') || ''); return; }
   const rep = ev.target.closest('[data-repeated-toggle]');
   if(rep){ repeatedOnly = !repeatedOnly; saveRepeated(); quickPos = 0; quickPicked = null; quickShown = false; saveQuick(); render(); return; }
   const sel = ev.target.closest('[data-selina-toggle]');
@@ -1019,7 +1073,8 @@ document.addEventListener('input', function(ev){
   if(!ta) return;
   setAnswer(ta.getAttribute('data-key'), ta.value);
 });
-document.addEventListener('DOMContentLoaded', render);
+document.addEventListener('DOMContentLoaded', function(){ applyPrefs(); render(); });
+applyPrefs();
 if(document.readyState !== 'loading') render();
 
 </script>

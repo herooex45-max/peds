@@ -368,6 +368,13 @@ html[data-size="large"] .peds-opt-text { font-size: 16px; }
 .peds-read-row { margin: 8px 0 0; }
 .peds-read { border: 1.5px solid var(--ds-hairline); background: transparent; color: var(--ds-ink-2); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12px; cursor: pointer; }
 
+/* ============ overflow guard ============ */
+html, body { overflow-x: hidden; max-width: 100%; }
+.peds-nav { overflow-x: auto; scrollbar-width: none; }
+.peds-nav::-webkit-scrollbar { display: none; }
+.peds-page, .peds-shell, .peds-landing, .peds-topic { max-width: 100%; }
+.peds-card, .peds-q, .peds-overall, .peds-exam-entry { box-sizing: border-box; }
+
 </style>
 </head>
 <body>
@@ -544,6 +551,10 @@ let darkMode = false, textSize = 'normal';
 try { darkMode = (localStorage.getItem(THEME_KEY) || 'light') === 'dark'; } catch(e) {}
 try { textSize = localStorage.getItem(SIZE_KEY) || 'normal'; } catch(e) {}
 function applyPrefs(){
+  try {
+    darkMode = (localStorage.getItem(THEME_KEY) || 'light') === 'dark';
+    textSize = localStorage.getItem(SIZE_KEY) || 'normal';
+  } catch(e) {}
   const root = document.documentElement;
   root.setAttribute('data-theme', darkMode ? 'dark' : 'light');
   root.setAttribute('data-size', textSize);
@@ -917,6 +928,7 @@ function currentTopicId(){
   return BY_TOPIC[id] ? id : null;
 }
 function render(){
+  applyPrefs();
   if(location.hash === '#/quick'){
     document.getElementById('app').innerHTML = quickPage() + selinaBubble();
     window.scrollTo(0, 0);
@@ -990,9 +1002,9 @@ document.addEventListener('click', function(ev){
     return;
   }
   const th = ev.target.closest('[data-theme-toggle]');
-  if(th){ darkMode = !darkMode; savePrefs(); render(); return; }
+  if(th){ darkMode = !darkMode; savePrefs(); applyPrefs(); render(); return; }
   const sz = ev.target.closest('[data-size-toggle]');
-  if(sz){ textSize = textSize === 'large' ? 'normal' : 'large'; savePrefs(); render(); return; }
+  if(sz){ textSize = (textSize === 'large') ? 'normal' : 'large'; savePrefs(); applyPrefs(); render(); return; }
   const rd = ev.target.closest('[data-speech-text]');
   if(rd){ speakText(rd.getAttribute('data-speech-text') || ''); return; }
   const rep = ev.target.closest('[data-repeated-toggle]');

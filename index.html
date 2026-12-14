@@ -471,7 +471,6 @@ document.addEventListener('click', function(ev){
     if(rev){ rev.disabled = false; rev.textContent = 'شوف الإجابة والشرح'; }
     return;
   }
-  const more2 = null;
   const rev = ev.target.closest('.peds-reveal');
   if(!rev) return;
   const slot = rev.parentNode;

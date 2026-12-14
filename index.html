@@ -450,6 +450,13 @@ window.addEventListener('hashchange', render);
 
 /* ---------- interaction ---------- */
 document.addEventListener('click', function(ev){
+  const more = ev.target.closest('.peds-more');
+  if(more){
+    const block = more.closest('.peds-lec-block');
+    const open = block.classList.toggle('is-open');
+    more.textContent = open ? 'أقل' : ('كل الأسئلة (' + block.querySelectorAll('article.peds-wq').length + ')');
+    return;
+  }
   const opt = ev.target.closest('.peds-opt');
   const card = ev.target.closest('article.peds-q');
   if(!card) return;
@@ -464,13 +471,7 @@ document.addEventListener('click', function(ev){
     if(rev){ rev.disabled = false; rev.textContent = 'شوف الإجابة والشرح'; }
     return;
   }
-  const more = ev.target.closest('.peds-more');
-  if(more){
-    const block = more.closest('.peds-lec-block');
-    const open = block.classList.toggle('is-open');
-    more.textContent = open ? 'أقل' : ('كل الأسئلة (' + block.querySelectorAll('article.peds-wq').length + ')');
-    return;
-  }
+  const more2 = null;
   const rev = ev.target.closest('.peds-reveal');
   if(!rev) return;
   const slot = rev.parentNode;

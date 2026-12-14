@@ -1,0 +1,4357 @@
+==============================================================================
+Q1  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: A full-term infant delivered following a difficult delivery. At 1 minute, he had a heart rate of 30 beats per minute, no respiratory effort, some flexion and cyanosis all over. He has no response to a catheter in the nostril. His 1-minute Apgar score is:
+
+    A) One
+  * B) Two
+    C) Three
+    D) Four
+    E) Five
+
+BOOK ANSWER: B) Two
+
+EXPLANATION: Score it sign by sign: heart rate 30 is under 100, so it scores 1; no respiratory effort 0, some flexion 1, cyanosis all over 0, no grimace 0, total 2. Counting central cyanosis as 1 is the usual slip.
+
+==============================================================================
+Q2  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: A full-term infant delivered following a difficult delivery. At 1 minute, he had a heart rate of 40 beats per minute, no respiratory effort, some flexion and peripheral cyanosis. He grimaces when a catheter is inserted in his nostril. His 1-minute Apgar score is:
+
+    A) One
+    B) Two
+    C) Three
+  * D) Four
+    E) Five
+
+BOOK ANSWER: D) Four
+
+EXPLANATION: Heart rate 40 is under 100, so it scores 1; no effort 0, some flexion 1, peripheral cyanosis only 1, grimace 1, total 4. Peripheral cyanosis scoring 1 is what lifts it above 3.
+
+==============================================================================
+Q3  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: A newborn has a heart rate below 100/min, no respiratory effort, peripheral cyanosis, some flexion and a grimace on suction. His Apgar score is:
+
+    A) 2
+    B) 3
+  * C) 4
+    D) 5
+    E) 6
+
+BOOK ANSWER: C) 4
+
+EXPLANATION: Add the five signs: heart rate below 100 is 1, no effort 0, peripheral cyanosis 1, some flexion 1, grimace 1, total 4. Apgar is always the sum, never one sign.
+
+==============================================================================
+Q4  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: A preterm infant is one born before:
+
+    A) 34 weeks
+    B) 36 weeks
+  * C) 37 weeks
+    D) 38 weeks
+    E) 40 weeks
+
+BOOK ANSWER: C) 37 weeks
+
+EXPLANATION: Preterm means born before 37 completed weeks. 36 weeks is the tempting option but that is already preterm only because it falls under 37.
+
+==============================================================================
+Q5  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: Extreme low-birth-weight infants are those who have:
+
+    A) Birth weight less than 2500 g
+    B) Birth weight less than 1500 g
+  * C) Birth weight less than 1000 g
+    D) Birth weight less than 750 g
+    E) Birth weight less than 500 g
+
+BOOK ANSWER: C) Birth weight less than 1000 g
+
+EXPLANATION: Extremely low birth weight is under 1000 g, very low is under 1500 g and low is under 2500 g. The question tests the ladder, not the illness.
+
+==============================================================================
+Q6  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: Very low-birth-weight infants are those who have a birth weight less than:
+
+    A) 2500 g
+  * B) 1500 g
+    C) 1000 g
+    D) 750 g
+    E) 500 g
+
+BOOK ANSWER: B) 1500 g
+
+EXPLANATION: Very low birth weight is under 1500 g, one step above extremely low at 1000 g. 2500 g is the cut-off for low birth weight.
+
+==============================================================================
+Q7  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: The normal occipito-frontal circumference (OFC) in a full-term newborn is:
+
+  * A) 35 cm
+    B) 40 cm
+    C) 42 cm
+    D) 8 cm
+    E) 45 cm
+
+BOOK ANSWER: A) 35 cm
+
+EXPLANATION: A term newborn head measures about 35 cm, with 33 to 37 cm the normal range. 40 to 45 cm fits an older child or hydrocephalus.
+
+==============================================================================
+Q8  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: A 5-day-old full-term newborn has a rash with patchy areas of erythema and central clear pustules. Microscopic examination of a pustule reveals eosinophils. What is the most likely diagnosis?
+
+    A) Molluscum
+    B) Neonatal acne
+    C) Milia
+  * D) Erythema toxicum
+    E) Pustular melanosis
+
+BOOK ANSWER: D) Erythema toxicum
+
+EXPLANATION: Pustules with eosinophils on a blotchy red base in a well baby on days 2 to 5 is erythema toxicum. Milia are pearly and never pustular, and pustular melanosis is there at birth.
+
+==============================================================================
+Q9  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: Which of the following findings is abnormal in a newborn?
+
+    A) Peripheral cyanosis at 12 hours of age
+    B) Liver palpable 1.5 cm below the costal margin
+    C) Heart rate of 140/min
+    D) Respiratory rate of 50/min
+  * E) Capillary refill time of 5 seconds over the trunk
+
+BOOK ANSWER: E) Capillary refill time of 5 seconds over the trunk
+
+EXPLANATION: A capillary refill of 5 seconds is abnormal and points to poor perfusion. Peripheral cyanosis at 12 hours, a 1.5 cm liver edge, heart rate 140 and respiratory rate 50 are all normal newborn findings.
+
+==============================================================================
+Q10  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: Sudden withdrawal of the blanket from underneath the infant elicits the:
+
+    A) Grasp reflex
+  * B) Moro reflex
+    C) Tonic neck reflex
+    D) Stepping reflex
+    E) Rooting reflex
+
+BOOK ANSWER: B) Moro reflex
+
+EXPLANATION: Withdrawing the blanket makes the baby feel unsupported, which is the specific trigger of the Moro reflex. The grasp needs a finger in the palm and stepping needs the feet on a surface.
+
+==============================================================================
+Q11  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: The Moro reflex disappears by:
+
+    A) 2 months
+    B) 3 – 4 months
+  * C) 5 – 6 months
+    D) 12 months
+    E) 14 months
+
+BOOK ANSWER: C) 5 – 6 months
+
+EXPLANATION: The Moro reflex fades by 5 to 6 months as the nervous system matures. Three to four months is when the grasp reflex goes, so that option mixes the two.
+
+==============================================================================
+Q12  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: An asymmetric Moro reflex in a newborn after a difficult delivery most likely indicates:
+
+  * A) Erb’s palsy
+    B) Kernicterus
+    C) Severe prematurity
+    D) Cerebral palsy
+    E) Hypoxic brain injury
+
+BOOK ANSWER: A) Erb’s palsy
+
+EXPLANATION: A difficult delivery with an asymmetric Moro means one brachial plexus is injured, and upper root Erb palsy is the usual lesion. Kernicterus and cerebral palsy give symmetric or global findings.
+
+==============================================================================
+Q13  |  NEONATOLOGY  |  EXAMINATION OF THE NEWBORN
+
+STEM: An 8-month-old infant presented to the outpatient clinic. On neurological evaluation he had persistence of the Moro reflex. Which of the following is the most likely diagnosis?
+
+    A) Erb’s palsy
+    B) Guillain–Barré syndrome
+  * C) Cerebral palsy
+    D) Congenital myopathy
+    E) Spinal muscular atrophy
+
+BOOK ANSWER: C) Cerebral palsy
+
+EXPLANATION: A Moro still present at 8 months is a primitive reflex that failed to disappear, the hallmark of cerebral palsy. Erb palsy would be asymmetric rather than a persisting symmetric Moro.
+
+==============================================================================
+Q14  |  NEONATOLOGY  |  NEONATAL RESUSCITATION
+
+STEM: In neonatal resuscitation of a baby born after 35 weeks of gestation, which oxygen concentration should be used to start?
+
+  * A) 21 %
+    B) 30 %
+    C) 40 %
+    D) 60 %
+    E) 100 %
+
+BOOK ANSWER: A) 21 %
+
+EXPLANATION: At 35 weeks or more, resuscitation starts in air at 21 percent, and oxygen is added only if preductal saturation stays low. 100 percent is never the starting gas.
+
+==============================================================================
+Q15  |  NEONATOLOGY  |  NEONATAL RESUSCITATION
+
+STEM: You are attending the delivery of a preterm infant born at 36 weeks gestation. What is the optimal oxygen concentration for initial resuscitation of the baby?
+
+  * A) 21 %
+    B) 30 %
+    C) 40 %
+    D) 50 %
+    E) 100 %
+
+BOOK ANSWER: A) 21 %
+
+EXPLANATION: A 36-week infant still sits in the 35 weeks and above group, so start at 21 percent and titrate. Blending up is a response to low saturation, not the starting point.
+
+==============================================================================
+Q16  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: Which one of the following is the most common cause of jaundice presenting in the first 24 hours of life?
+
+    A) Breast milk jaundice
+    B) Physiologic jaundice
+  * C) ABO incompatibility
+    D) Criggler-Najjar syndrome
+    E) Early-onset sepsis
+
+BOOK ANSWER: C) ABO incompatibility
+
+EXPLANATION: Jaundice inside the first 24 hours is always pathological, and immune haemolysis leads the list, ABO before Rh. Physiological jaundice starts after 24 hours and breast milk jaundice comes later still.
+
+==============================================================================
+Q17  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: A full-term newborn develops jaundice at 18 hours of age. The mother is group O and the baby is group A. The most likely cause is:
+
+    A) Physiological jaundice
+    B) Breastfeeding jaundice
+  * C) ABO incompatibility
+    D) Hypothyroidism
+    E) Crigler-Najjar syndrome
+
+BOOK ANSWER: C) ABO incompatibility
+
+EXPLANATION: Mother group O with a group A baby and jaundice at 18 hours is the classic ABO set-up. Physiological jaundice does not begin before 24 hours, so it cannot explain this timing.
+
+==============================================================================
+Q18  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: Which one of the following is the major contributor to the development of physiologic jaundice?
+
+    A) Breastfeeding
+  * B) Decreased hepatic bilirubin conjugation
+    C) Non-esterified long-chain fatty acids which competitively inhibit glucuronyl transferase
+    D) Enterohepatic circulation
+    E) Increased bilirubin production
+
+BOOK ANSWER: B) Decreased hepatic bilirubin conjugation
+
+EXPLANATION: The dominant factor is immature glucuronyl transferase, so conjugation lags behind bilirubin load. Increased production and enterohepatic circulation contribute but are secondary.
+
+==============================================================================
+Q19  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: A 3-week-old breast-fed baby is thriving well. Total serum bilirubin is 12 mg/dl and direct bilirubin is mg/dl. The right management is:
+
+    A) Stop breastfeeding permanently
+    B) Exchange transfusion
+  * C) Reassure the mother
+    D) Oral phenobarbital
+    E) Isotope scan of the liver
+
+BOOK ANSWER: C) Reassure the mother
+
+EXPLANATION: A thriving 3-week-old breast-fed baby with indirect hyperbilirubinaemia and no red flags needs reassurance only. Stopping breastfeeding or exchange transfusion belongs to pathological levels.
+
+==============================================================================
+Q20  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: A full-term baby 3.5 kg presented by jaundice on the first day of delivery. Blood group of mother is O Rh +ve and of the baby A Rh +ve. On the 3rd day serum bilirubin increased to 20 mg/dl. Decision was taken to do exchange transfusion. What is the blood group of the blood to be prepared?
+
+    A) Group A Rh −ve
+  * B) Group O Rh +ve
+    C) Group A Rh +ve
+    D) Group O Rh −ve
+
+BOOK ANSWER: B) Group O Rh +ve
+
+EXPLANATION: For ABO disease the exchange uses group O red cells with the mother's Rh type, here Rh positive. Giving group A or ABO-matched blood risks further haemolysis.
+
+==============================================================================
+Q21  |  NEONATOLOGY  |  NEONATAL JAUNDICE
+
+STEM: A 5-day-old full-term infant born to a primigravida presented to the emergency department with jaundice. He is exclusively breastfed and was fussy and crying unless he was latched on the breast. He was found to be 20 percent below birth weight. The mother's blood group is AB Rh positive and the infant's blood group is B Rh positive. Which of the following is the most likely cause of jaundice in this infant?
+
+    A) Breast milk jaundice
+    B) Physiological jaundice
+    C) ABO incompatibility
+    D) Crigler-Najjar syndrome
+  * E) Breastfeeding jaundice
+
+BOOK ANSWER: E) Breastfeeding jaundice
+
+EXPLANATION: Poor intake in the first days of a breast-fed baby of a primigravida gives dehydration jaundice, which is breastfeeding jaundice. Breast milk jaundice appears later in a thriving baby.
+
+==============================================================================
+Q22  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: A 2-hour-old infant born at 32 weeks of gestational age via cesarean section. There was no premature rupture of membranes. His Apgar scores were 8 at one minute and 9 at five minutes. Over the last two hours he has become progressively tachypneic with a respiratory rate of 75 BPM. His lung exam is remarkable for intercostal and subcostal retractions, grunting, and equal breath sounds. His heart exam reveals normal rhythm, normal S1 and S2, no murmurs, and normal peripheral pulses and capillary refill. Which of the following is the most likely cause of the patient’s condition?
+
+    A) Early onset sepsis
+    B) Birth asphyxia
+    C) Patent ductus arteriosus
+  * D) Respiratory distress syndrome
+    E) Transient tachypnea of the newborn
+
+BOOK ANSWER: D) Respiratory distress syndrome
+
+EXPLANATION: 32 weeks, caesarean section with no labour and distress in the first hours means surfactant deficiency. TTN is a term or near-term disease that clears in days, and sepsis would need risk factors.
+
+==============================================================================
+Q23  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: A preterm baby develops tachypnea and expiratory grunting within the first hours of life. The most likely diagnosis is:
+
+    A) Transient tachypnea of the newborn
+  * B) Respiratory distress syndrome
+    C) Meconium aspiration syndrome
+    D) Choanal atresia
+    E) Congenital heart disease
+
+BOOK ANSWER: B) Respiratory distress syndrome
+
+EXPLANATION: Preterm plus grunting and tachypnoea within hours is RDS until proved otherwise. TTN follows caesarean section in term babies and settles quickly.
+
+==============================================================================
+Q24  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: A preterm infant is admitted to NICU. He had tachycardia, intercostal retraction, grunting, and pulse oximetry revealed an oxygen saturation of 75 % in room air. What is the most likely diagnosis?
+
+    A) Congenital diaphragmatic hernia
+  * B) Respiratory distress syndrome
+    C) Choanal atresia
+    D) Congenital heart disease
+    E) Meconium aspiration syndrome
+
+BOOK ANSWER: B) Respiratory distress syndrome
+
+EXPLANATION: Retractions, grunting and low saturation in a preterm infant fit surfactant deficiency. Choanal atresia eases with crying, and diaphragmatic hernia gives a scaphoid abdomen.
+
+==============================================================================
+Q25  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: Which of the following is a predisposing factor for neonatal respiratory distress syndrome?
+
+    A) Female sex
+    B) Postmaturity
+    C) Vaginal delivery
+    D) Use of antenatal steroids
+  * E) Maternal diabetes
+
+BOOK ANSWER: E) Maternal diabetes
+
+EXPLANATION: Maternal diabetes delays surfactant maturation, so it is a real risk. Antenatal steroids and female sex protect, and postmaturity is not a cause of RDS.
+
+==============================================================================
+Q26  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: A newborn infant is exhibiting signs of cyanosis, tachypnea, nasal flaring, and grunting. Respiratory distress syndrome is diagnosed, and you decided to administer surfactant replacement therapy. This therapy is administered by:
+
+    A) Subcutaneous injection
+    B) Intravenous injection
+  * C) Instillation into the lungs through an endotracheal tube
+    D) Intramuscular injection
+    E) Instillation into the stomach via orogastric tube
+
+BOOK ANSWER: C) Instillation into the lungs through an endotracheal tube
+
+EXPLANATION: Surfactant is instilled down the trachea into the lungs. Intravenous, intramuscular or gastric routes never reach the alveolar surface.
+
+==============================================================================
+Q27  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: Which of the following neonatal respiratory disorders leads to pneumomediastinum and pneumothorax?
+
+    A) Transient tachypnea of the newborn
+  * B) Meconium aspiration syndrome
+    C) Respiratory distress syndrome
+    D) Choanal atresia
+    E) Phrenic nerve palsy
+
+BOOK ANSWER: B) Meconium aspiration syndrome
+
+EXPLANATION: Meconium causes partial obstruction with air trapping, so alveoli rupture into pneumomediastinum and pneumothorax. RDS alone rarely produces air leak.
+
+==============================================================================
+Q28  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: Pneumothorax is a common complication in which of the following neonatal respiratory disorders?
+
+    A) Transient tachypnea of the newborn
+  * B) Meconium aspiration syndrome
+    C) Respiratory distress syndrome
+    D) Apnea of prematurity
+    E) Tracheoesophageal fistula
+
+BOOK ANSWER: B) Meconium aspiration syndrome
+
+EXPLANATION: The same mechanism applies: air trapping behind meconium plugs. TTN and apnoea of prematurity do not cause air leak.
+
+==============================================================================
+Q29  |  NEONATOLOGY  |  NEONATAL RESPIRATORY DISTRESS & CYANOSIS
+
+STEM: Aly is 2 days old. He was born at 35 weeks by normal vaginal birth. His mother’s membranes were ruptured for 20 hours and her vaginal swab at 36 weeks was positive for group B streptococci. He appeared dyspneic and his vital signs were: temperature 37.5 °C, BP 80/40 mmHg, HR 150/min, RR 82/min, O2 saturation (room air) 85 %, body weight 2150 grams. Chest examination showed intercostal and subcostal retractions. Chest radiography revealed consolidation (“whiteout”) of both lung fields. What is the most likely diagnosis?
+
+    A) Meconium aspiration syndrome
+  * B) Congenital pneumonia
+    C) Pulmonary hypoplasia
+    D) Respiratory distress syndrome
+    E) Transient tachypnea of the newborn
+
+BOOK ANSWER: B) Congenital pneumonia
+
+EXPLANATION: Membranes ruptured for 20 hours in a 35-week baby points to infection inside the lung. RDS has no infective history and meconium aspiration needs meconium.
+
+==============================================================================
+Q30  |  NEONATOLOGY  |  NEONATAL HYPOGLYCEMIA & IDM
+
+STEM: What is the plasma glucose level below which neonatal hypoglycemia is diagnosed?
+
+    A) 30 mg/dl
+    B) 35 mg/dl
+    C) 40 mg/dl
+  * D) 45 mg/dl
+    E) 50 mg/dl
+
+BOOK ANSWER: D) 45 mg/dl
+
+EXPLANATION: Neonatal hypoglycaemia is a plasma glucose under 45 mg/dl. 40 and 35 mg/dl are tempting but they are not the threshold used here.
+
+==============================================================================
+Q31  |  NEONATOLOGY  |  NEONATAL HYPOGLYCEMIA & IDM
+
+STEM: A baby is found to be irritable and jittery on the postnatal ward. The midwife collects a blood glucose level and the result is 20 mg/dl. Which one of the following is the most appropriate next step?
+
+  * A) Intravenous bolus of glucose 10 % at a dose of 2 ml/kg
+    B) Start IV glucose 10 % infusion at 6 mg/kg/min
+    C) Attempt to breastfeed
+    D) Nasogastric tube formula feed
+    E) IM glucagon
+
+BOOK ANSWER: A) Intravenous bolus of glucose 10 % at a dose of 2 ml/kg
+
+EXPLANATION: A symptomatic jittery baby with low glucose needs an immediate intravenous bolus of 10 percent glucose, then an infusion. Feeding alone is too slow once the baby is symptomatic.
+
+==============================================================================
+Q32  |  NEONATOLOGY  |  NEONATAL HYPOGLYCEMIA & IDM
+
+STEM: Which of the following is a complication of infant of diabetic mother?
+
+    A) Anemia
+  * B) Hypoglycemia
+    C) Hypercalcemia
+    D) Urinary tract infection
+    E) Meconium aspiration syndrome
+
+BOOK ANSWER: B) Hypoglycemia
+
+EXPLANATION: Infants of diabetic mothers have hyperinsulinaemic hypoglycaemia after the cord is cut. They drift towards hypocalcaemia and polycythaemia, not hypercalcaemia or anaemia.
+
+==============================================================================
+Q33  |  NEONATOLOGY  |  THERMOREGULATION
+
+STEM: A nurse in a delivery room is assisting with the delivery of a newborn infant. After the delivery, the nurse prepares to prevent heat loss in the newborn resulting from evaporation. What is the most appropriate action?
+
+    A) Turning on the overhead radiant warmer
+    B) Closing the doors to the room
+    C) Providing kangaroo mother care
+  * D) Drying the infant in a warm blanket
+    E) Warming the crib pad
+
+BOOK ANSWER: D) Drying the infant in a warm blanket
+
+EXPLANATION: Evaporation from wet skin is the loss the nurse can stop at delivery, and drying with a warm blanket does that. Radiant warmers deal with radiation and convection, not wet skin.
+
+==============================================================================
+Q34  |  NEONATOLOGY  |  THERMOREGULATION
+
+STEM: Neonatal hypothermia is defined as:
+
+    A) Body temperature < 37 °C
+  * B) Body temperature < 36.5 °C
+    C) Body temperature < 36 °C
+    D) Body temperature < 35.5 °C
+    E) Body temperature < 34.5 °C
+
+BOOK ANSWER: B) Body temperature < 36.5 °C
+
+EXPLANATION: Hypothermia is a core temperature below 36.5 C. Below 36 C is already moderate hypothermia, so that option is a stage too far.
+
+==============================================================================
+Q35  |  NEONATOLOGY  |  THERMOREGULATION
+
+STEM: Moderate hypothermia in a neonate is defined as an axillary temperature (°C):
+
+    A) < 34
+    B) < 32
+    C) 36 – 36.5
+  * D) 32 – 35.9
+    E) 34 – 35.9
+
+BOOK ANSWER: D) 32 – 35.9
+
+EXPLANATION: Moderate hypothermia runs from 32 to 35.9 C, with mild at 36 to 36.5 and severe below 32. The 34 to 35.9 option stops short of the full band.
+
+==============================================================================
+Q36  |  NEONATOLOGY  |  THERMOREGULATION
+
+STEM: The ideal delivery room temperature should be:
+
+    A) 20 – 21 °C
+    B) 22 – 23 °C
+  * C) 24 – 26 °C
+    D) 27 – 28 °C
+    E) 29 – 30 °C
+
+BOOK ANSWER: C) 24 – 26 °C
+
+EXPLANATION: The delivery room should be kept at 24 to 26 C to limit heat loss. 20 to 23 C is too cool for a wet newborn.
+
+==============================================================================
+Q37  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: In a preterm infant of 30 weeks’ gestation, retinopathy of prematurity (ROP) screening should be performed at:
+
+    A) 3 weeks’ chronological age
+  * B) 4 – 6 weeks’ chronological age
+    C) 8 – 10 weeks’ chronological age
+    D) 12 weeks’ chronological age
+    E) 16 weeks’ chronological age
+
+BOOK ANSWER: B) 4 – 6 weeks’ chronological age
+
+EXPLANATION: ROP screening begins at 4 to 6 weeks of chronological age, or 31 to 33 weeks postmenstrual. Three weeks is too early for the disease to show.
+
+==============================================================================
+Q38  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: The commonest site of intracranial hemorrhage in preterm infants is:
+
+  * A) Intraventricular hemorrhage
+    B) Subdural hemorrhage
+    C) Subarachnoid hemorrhage
+    D) Extradural hemorrhage
+    E) Intracerebellar hemorrhage
+
+BOOK ANSWER: A) Intraventricular hemorrhage
+
+EXPLANATION: The germinal matrix of the preterm brain bleeds into the ventricles, so intraventricular haemorrhage is the commonest. Subdural and extradural bleeds are birth trauma lesions of term babies.
+
+==============================================================================
+Q39  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: Larger, vigorous preterm babies nursed dressed in cots need a room temperature of:
+
+    A) 20 – 22 °C
+    B) 24 – 26 °C
+  * C) 27 – 29 °C
+    D) 30 – 32 °C
+    E) 33 – 35 °C
+
+BOOK ANSWER: C) 27 – 29 °C
+
+EXPLANATION: A vigorous preterm in a cot needs a room of about 27 to 29 C, while term babies are comfortable at 24 to 26. The smaller the baby, the warmer the room.
+
+==============================================================================
+Q40  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: Oral feeding of a well, stable preterm infant weighing more than 1.5 kg should start:
+
+  * A) As early as possible after birth
+    B) After 24 – 48 hours
+    C) After 72 hours
+    D) At the end of the first week
+    E) After meconium is passed
+
+BOOK ANSWER: A) As early as possible after birth
+
+EXPLANATION: Trophic feeds start as early as possible once the baby is stable above 1.5 kg, because starving the gut does not protect it. Waiting 24 to 48 hours is the older habit.
+
+==============================================================================
+Q41  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: A preterm infant has no breast milk available. The chosen formula should provide:
+
+    A) 50 Cal / 100 ml
+    B) 67 Cal / 100 ml
+    C) 74 Cal / 100 ml
+  * D) 81 Cal / 100 ml
+    E) 100 Cal / 100 ml
+
+BOOK ANSWER: D) 81 Cal / 100 ml
+
+EXPLANATION: Preterm formula is concentrated to about 81 kcal per 100 ml. 67 kcal per 100 ml is term formula strength.
+
+==============================================================================
+Q42  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: What is the caloric requirement in preterm newborns?
+
+    A) 100 kcal/kg/day
+    B) 90 kcal/kg/day
+    C) 80 kcal/kg/day
+    D) 70 kcal/kg/day
+  * E) 130 kcal/kg/day
+
+BOOK ANSWER: E) 130 kcal/kg/day
+
+EXPLANATION: Preterm infants need about 130 kcal/kg/day, well above the 100 to 110 needed at term, because of catch-up growth.
+
+==============================================================================
+Q43  |  NEONATOLOGY  |  LOW BIRTH WEIGHT & PREMATURITY
+
+STEM: Which of the following statements is TRUE regarding iron supplementation in a preterm infant?
+
+    A) Started immediately after birth and continued until 6 months
+  * B) Started one month after birth and continued until 12 months
+    C) Started two months after birth and continued until 12 months
+    D) Started 4 months after birth and continued until 12 months
+    E) Started 6 months after birth and continued until 12 months
+
+BOOK ANSWER: B) Started one month after birth and continued until 12 months
+
+EXPLANATION: Preterm iron stores run out by 4 to 8 weeks, so supplements start at about one month and continue. Starting at birth ignores the stores the baby was born with.
+
+==============================================================================
+Q44  |  NEONATOLOGY  |  SMALL FOR GESTATIONAL AGE
+
+STEM: Which of the following is a cause of asymmetric small for gestational age (SGA) neonate?
+
+    A) Chromosomal abnormalities
+    B) Metabolic disorders
+    C) Congenital rubella infection
+    D) Congenital cytomegaloviral infection
+  * E) Placental insufficiency
+
+BOOK ANSWER: E) Placental insufficiency
+
+EXPLANATION: Asymmetric SGA spares the head and comes from late placental insufficiency. Chromosomal and intrauterine infection causes give symmetric growth failure.
+
+==============================================================================
+Q45  |  NEONATOLOGY  |  NEONATAL SEIZURES
+
+STEM: A full-term neonate was admitted to the NICU with neonatal seizures, the first line treatment is:
+
+    A) Lorazepam
+    B) Phenytoin
+    C) Diazepam
+  * D) Phenobarbitone
+    E) Magnesium sulphate
+
+BOOK ANSWER: D) Phenobarbitone
+
+EXPLANATION: Phenobarbitone is the first-line anticonvulsant for neonatal seizures and is loaded intravenously. Lorazepam and phenytoin are second-line choices.
+
+==============================================================================
+Q46  |  NEONATOLOGY  |  NEONATAL HYPOCALCEMIA
+
+STEM: Which of the followings is a sign of latent tetany?
+
+    A) Traube’s sign
+  * B) Trousseau sign
+    C) Babinski sign
+    D) Stellwag’s sign
+    E) Stransky’s sign
+
+BOOK ANSWER: B) Trousseau sign
+
+EXPLANATION: Trousseau sign, the carpal spasm when the cuff is inflated, is the classic latent tetany sign. Chvostek is the facial one, and Traube is a liver sign.
+
+==============================================================================
+Q47  |  NEONATOLOGY  |  BLEEDING DISORDERS IN THE NEWBORN
+
+STEM: Hemorrhagic disease of the newborn is associated with deficiency of:
+
+    A) Coagulation factors I, II, VII, IX
+  * B) Coagulation factors II, VII, IX, X
+    C) Coagulation factors II, III, VII, IX
+    D) Coagulation factors II, V, VII, VIII
+    E) Coagulation factors III, VII, IX, XI
+
+BOOK ANSWER: B) Coagulation factors II, VII, IX, X
+
+EXPLANATION: The vitamin K dependent factors are II, VII, IX and X, exactly what haemorrhagic disease lacks. Factor I and factor VIII are not vitamin K dependent.
+
+==============================================================================
+Q48  |  NEONATOLOGY  |  BLEEDING DISORDERS IN THE NEWBORN
+
+STEM: Female baby 3 days old presenting to emergency room by epistaxis & melena. By examination, she looks well. PT & APTT are prolonged. Platelet count is 150,000. What is the most probable diagnosis?
+
+    A) Thrombocytopenia
+    B) Liver cell failure
+    C) Sepsis
+  * D) Hemorrhagic disease of newborn
+    E) Hypersplenism
+
+BOOK ANSWER: D) Hemorrhagic disease of newborn
+
+EXPLANATION: A well 3-day-old with epistaxis, melena and abnormal clotting has vitamin K deficiency bleeding. Sepsis or liver failure would leave the baby unwell.
+
+==============================================================================
+Q49  |  NEONATOLOGY  |  BLEEDING DISORDERS IN THE NEWBORN
+
+STEM: A 24-hour old full-term infant had hematemesis. He had a prolonged prothrombin time, prolonged APTT and a normal platelet count. Which of the following is the most likely cause?
+
+    A) Hemophilia A
+    B) Neonatal liver cell failure
+    C) Disseminated intravascular coagulopathy
+    D) Swallowed maternal blood
+  * E) Hemorrhagic disease of the newborn
+
+BOOK ANSWER: E) Hemorrhagic disease of the newborn
+
+EXPLANATION: Prolonged PT and APTT with a normal platelet count and bleeding at 24 hours is vitamin K deficiency. Swallowed maternal blood gives a positive Apt test with normal clotting.
+
+==============================================================================
+Q50  |  NEONATOLOGY  |  NEONATAL SEPSIS
+
+STEM: Early neonatal sepsis occurs in:
+
+    A) The first 24 hours of life
+  * B) The first 3 days of life
+    C) The first week of life
+    D) The first 2 weeks of life
+    E) The first month of life
+
+BOOK ANSWER: B) The first 3 days of life
+
+EXPLANATION: Early-onset sepsis is the first 3 days, up to 72 hours. A full week would sweep in late-onset cases.
+
+==============================================================================
+Q51  |  NEONATOLOGY  |  NEONATAL SEPSIS
+
+STEM: Early-onset neonatal sepsis is defined as sepsis that develops:
+
+    A) Immediately after birth
+    B) Within 24 h from birth
+    C) Within 48 h from birth
+  * D) Within 72 h from birth
+    E) Within 84 h from birth
+
+BOOK ANSWER: D) Within 72 h from birth
+
+EXPLANATION: The accepted cut-off is 72 hours, and anything later is late-onset. 48 hours is a narrower figure than the definition uses.
+
+==============================================================================
+Q52  |  NEONATOLOGY  |  NEONATAL SEPSIS
+
+STEM: What is the optimal duration of antibiotic therapy in neonatal septic arthritis?
+
+    A) 1 week
+    B) 2 weeks
+    C) 3 weeks
+  * D) 4 – 6 weeks
+    E) 8 – 12 weeks
+
+BOOK ANSWER: D) 4 – 6 weeks
+
+EXPLANATION: Septic arthritis needs 4 to 6 weeks of antibiotics because joint cartilage is at stake. Two weeks is too short for a joint infection.
+
+==============================================================================
+Q53  |  NEONATOLOGY  |  BIRTH INJURIES
+
+STEM: Subgaleal hematoma:
+
+  * A) Bleeding between the periosteum and the aponeurosis
+    B) Appears usually few minutes after birth
+    C) Localized over skull bone usually parietal bone
+    D) Does not cross suture line
+    E) Usually mild, requires no treatment
+
+BOOK ANSWER: A) Bleeding between the periosteum and the aponeurosis
+
+EXPLANATION: Subgaleal blood lies in the loose space between the periosteum and the galea aponeurosis, so it crosses sutures. Cephalohaematoma is the collection limited by sutures.
+
+==============================================================================
+Q54  |  NEONATOLOGY  |  BIRTH INJURIES
+
+STEM: Accumulation of blood above the periosteum is:
+
+  * A) Caput succedaneum
+    B) Cephalhematoma
+    C) Subdural hemorrhage
+    D) Extradural hemorrhage
+    E) Intraventricular hemorrhage
+
+BOOK ANSWER: A) Caput succedaneum
+
+EXPLANATION: The book's key is A. Blood above the periosteum is really cephalohaematoma and caput is oedema, so learn the book's letter for the exam and the anatomy for practice.
+
+BACKGROUND NOTE: The exam key for this question is A (caput succedaneum), but the wording is medically loose: caput is oedema above the periosteum, not a collection of blood. Cephalohaematoma is bleeding under the periosteum, and if the intended meaning is blood in the subgaleal space between the galea aponeurosis and the periosteum, the correct term is subgaleal haemorrhage. Learn the book's letter for the exam, and the anatomy for practice.
+
+==============================================================================
+Q55  |  NEONATOLOGY  |  BIRTH INJURIES
+
+STEM: Which of the following characterizes caput succedaneum?
+
+    A) Scalp swelling limited by suture lines
+    B) May cause severe anemia, exaggerated jaundice
+  * C) Crosses suture lines and is often accompanied by bruising and petechiae
+    D) Requires surgical drainage
+    E) Appears several hours after birth
+
+BOOK ANSWER: C) Crosses suture lines and is often accompanied by bruising and petechiae
+
+EXPLANATION: Caput is subcutaneous oedema that crosses sutures and settles in days. Being limited by sutures or causing severe anaemia describes cephalohaematoma.
+
+==============================================================================
+Q56  |  NEONATOLOGY  |  BIRTH INJURIES
+
+STEM: Cephalhematoma:
+
+    A) Bleeding between the periosteum and the aponeurosis
+    B) Appears immediately after birth
+    C) Spread all over the skull and may be extensive leading to shock
+    D) Resolves within 2 – 6 days
+  * E) Localized over skull bone usually parietal bone (does not cross suture lines)
+
+BOOK ANSWER: E) Localized over skull bone usually parietal bone (does not cross suture lines)
+
+EXPLANATION: Cephalohaematoma is subperiosteal, so it stops at sutures and sits over one bone, usually the parietal. Appearing immediately and spreading widely is caput or subgaleal behaviour.
+
+==============================================================================
+Q57  |  NEONATOLOGY  |  PERINATAL ASPHYXIA
+
+STEM: Newborn with hypoxic ischemic encephalopathy: hyperalert, normal tone, exaggerated reflexes, no seizures. What is the Sarnat stage?
+
+  * A) Stage 1
+    B) Stage 2
+    C) Stage 3
+    D) Stage 4
+    E) Stage 5
+
+BOOK ANSWER: A) Stage 1
+
+EXPLANATION: Hyperalert with normal tone, exaggerated reflexes and no seizures is Sarnat stage 1. Stage 2 brings hypotonia and seizures.
+
+==============================================================================
+Q58  |  NUTRITION  |  BREAST FEEDING
+
+STEM: The caloric value of human breast milk is:
+
+    A) 50 kcal/dl.
+    B) 77 kcal/dl.
+    C) 100 kcal/dl.
+  * D) 67kcal/dl.
+    E) 85 kcal/dl.
+
+BOOK ANSWER: D) 67kcal/dl.
+
+EXPLANATION: Human milk supplies about 67 kcal per dl. 77 and 100 are formula and preterm values.
+
+==============================================================================
+Q59  |  NUTRITION  |  BREAST FEEDING
+
+STEM: Which hormone is responsible for the let-down reflex?
+
+    A) Prolactin
+  * B) Oxytocin
+    C) L Estrogenerone.
+    D) Thyroxine
+
+BOOK ANSWER: B) Oxytocin
+
+EXPLANATION: Let-down is the milk ejection reflex driven by oxytocin from the posterior pituitary. Prolactin makes the milk but does not eject it.
+
+==============================================================================
+Q60  |  NUTRITION  |  BREAST FEEDING
+
+STEM: Breast milk lactose content is :
+
+    A) 1 gm/dl.
+    B) 3 gm/dl.
+    C) 4 gm/dl.
+    D) 5 gm/dl.
+  * E) 7 gm/dl.
+
+BOOK ANSWER: E) 7 gm/dl.
+
+EXPLANATION: Breast milk lactose is about 7 g per dl, higher than cow's milk. 4 g per dl is the cow's milk figure.
+
+==============================================================================
+Q61  |  NUTRITION  |  BREAST FEEDING
+
+STEM: A sign of adequate breast feeding
+
+    A) 1-2 wet diapers per day.
+    B) 3 wet diapers per day
+    C) 4 wet diapers per day
+    D) 5 wet diapers per day.
+  * E) 6-8 wet diapers per day
+
+BOOK ANSWER: E) 6-8 wet diapers per day
+
+EXPLANATION: Adequate intake shows in the nappies: 6 to 8 wet ones a day by the end of the first week. One to four wet nappies a day suggests the baby is not taking enough.
+
+==============================================================================
+Q62  |  NUTRITION  |  BREAST FEEDING
+
+STEM: breast fed infants are less likely to develop :
+
+  * A) Type l diabetes mellitus.
+    B) Respiratory distress syndrome.
+    C) Renal failure.
+    D) Idiopathic thrombocytopenic purpura.
+    E) Epilepsy.
+
+BOOK ANSWER: A) Type l diabetes mellitus.
+
+EXPLANATION: Breast-feeding is linked to less type 1 diabetes, the immune-mediated kind. It does not prevent respiratory distress syndrome, renal failure or ITP.
+
+==============================================================================
+Q63  |  NUTRITION  |  BREAST FEEDING
+
+STEM: One of the following diseases is an absolute contraindication of breast feeding :
+
+    A) Newborn with glycogen storage disease.
+  * B) Newborn with galactosemia.
+    C) Active tuberculosis of the mother.
+    D) Mother with syphilis.
+    E) Mother receiving opioids.
+
+BOOK ANSWER: B) Newborn with galactosemia.
+
+EXPLANATION: Galactosaemia is absolute because breast milk lactose releases galactose the baby cannot metabolise. Maternal tuberculosis, syphilis and opioids are temporary or partial, not absolute.
+
+==============================================================================
+Q64  |  NUTRITION  |  BREAST FEEDING
+
+STEM: In human milk, casein accounts for :
+
+    A) 10%
+    B) 20%
+  * C) 30%
+    D) 40%
+    E) 70%
+
+BOOK ANSWER: C) 30%
+
+EXPLANATION: Casein is about 30 percent of human milk protein, with whey making up the rest. The 70 percent figure is the whey share, not casein.
+
+==============================================================================
+Q65  |  NUTRITION  |  BREAST FEEDING
+
+STEM: What is the normal protein content per 100 ml of human breast milk?
+
+  * A) 1 gm
+    B) 2 gm
+    C) 4 gm
+    D) 5 gm
+    E) 7 gm
+
+BOOK ANSWER: A) 1 gm
+
+EXPLANATION: Human milk carries about 1 g of protein per 100 ml, low compared with animal milk. Four and seven grams are formula and animal milk values.
+
+==============================================================================
+Q66  |  NUTRITION  |  BREAST FEEDING
+
+STEM: Which of the following is an absolute contraindication of breast feeding?
+
+  * A) Phenyl ketonuria
+    B) Breast abscess
+    C) Maternal herpes simplex if the breast is affected
+    D) Breast milk jaundice
+    E) Glycogen storage disease
+
+BOOK ANSWER: A) Phenyl ketonuria
+
+EXPLANATION: Phenylketonuria is absolute because breast milk supplies phenylalanine the baby cannot handle, so a special formula is needed. A breast abscess or herpes on the breast is temporary.
+
+==============================================================================
+Q67  |  NUTRITION  |  BREAST FEEDING
+
+STEM: What is the average breast milk protein content?
+
+  * A) 1 gm/dl
+    B) 2 gm/dl
+    C) 3 gm/dl
+    D) 4 gm/dl
+    E) 5 gm/dl
+
+BOOK ANSWER: A) 1 gm/dl
+
+EXPLANATION: Average protein in breast milk is about 1 g per dl. Three to five grams per dl belongs to cow's milk and preterm formula.
+
+==============================================================================
+Q68  |  NUTRITION  |  BREAST FEEDING
+
+STEM: Which hormone is released from the anterior pituitary gland to stimulate the proliferation of milk acini
+
+    A) Oxytocin
+  * B) Prolactin
+    C) Estrogen
+    D) Progesterone
+    E) Luteinizing hormone
+
+BOOK ANSWER: B) Prolactin
+
+EXPLANATION: Prolactin from the anterior pituitary drives proliferation of the milk acini. Oxytocin comes from the posterior pituitary and only ejects milk.
+
+==============================================================================
+Q69  |  NUTRITION  |  FORMULA FEEDING & WEANING
+
+STEM: Compared to animal milk, human milk has :
+
+  * A) Lower protein
+    B) Lower CHO
+    C) Higher Na
+    D) Higher Ph
+    E) Low bioavailability of iron
+
+BOOK ANSWER: A) Lower protein
+
+EXPLANATION: Human milk has less protein than animal milk, which is easier on the newborn kidney. It also has more lactose, less sodium and better iron bioavailability.
+
+==============================================================================
+Q70  |  NUTRITION  |  FORMULA FEEDING & WEANING
+
+STEM: The most important hormone for milk production is :
+
+    A) Oxytocin.
+  * B) Prolactin.
+    C) GH
+    D) FSH
+
+BOOK ANSWER: B) Prolactin.
+
+EXPLANATION: Prolactin is the hormone of milk production. Oxytocin handles ejection, and growth hormone and FSH play no part.
+
+==============================================================================
+Q71  |  NUTRITION  |  FORMULA FEEDING & WEANING
+
+STEM: One of the following is a temporary contraindication of breast feeding
+
+    A) Newborn with phenylketonuria.
+    B) Newborn with galatosemia.
+    C) Newborn with lactase deficiency.
+  * D) Maternal herpes simplex if the breast is affected.
+    E) Mother receiving radioactive substances.
+
+BOOK ANSWER: D) Maternal herpes simplex if the breast is affected.
+
+EXPLANATION: Herpes simplex lesions on the breast are a temporary contraindication until they heal. Phenylketonuria and galactosaemia are absolute, and lactase deficiency does not stop breast-feeding.
+
+==============================================================================
+Q72  |  NUTRITION  |  FORMULA FEEDING & WEANING
+
+STEM: The best age for starting gradual weaning is:
+
+    A) 7th - 9th month.
+    B) 10th - 12th month.
+    C) 3rd 4th month.
+  * D) 4th-6th month.
+    E) After 1st year
+
+BOOK ANSWER: D) 4th-6th month.
+
+EXPLANATION: Weaning starts at 4 to 6 months, when iron stores and energy needs demand solids. Before 4 months the gut and kidneys are not ready, and after 6 months growth falters.
+
+==============================================================================
+Q73  |  NUTRITION  |  FORMULA FEEDING & WEANING
+
+STEM: Which of the following foods should be avoided during weaning?
+
+    A) Yoghurt
+    B) Fish
+    C) Egg yolk
+  * D) Seeds
+    E) Banana
+
+BOOK ANSWER: D) Seeds
+
+EXPLANATION: Seeds are withheld during weaning because of the choking risk. Yoghurt, fish, egg yolk and banana are all suitable.
+
+==============================================================================
+Q74  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: The daily protein requirement at 1-3 years is :
+
+  * A) 3.5gm/kg/d
+    B) 3.0 gm kg day.
+    C) 2.5 gm kg/day
+    D) 2.0 gm kg/day.
+    E) 1.5 gm kg/day.
+
+BOOK ANSWER: A) 3.5gm/kg/d
+
+EXPLANATION: The protein requirement at 1 to 3 years is 3.5 g/kg/day, the highest per kilo of childhood. Two grams per kilo belongs to the older child.
+
+==============================================================================
+Q75  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Iron should be supplied In breast-fed infants :
+
+    A) As soon as possible after birth.
+    B) At 2 months.
+    C) At 3 months.
+  * D) At 4months.
+    E) At 6 months.
+
+BOOK ANSWER: D) At 4months.
+
+EXPLANATION: Exclusively breast-fed term infants need iron from 4 months, when stores run down. Starting at birth ignores the stores and waiting to 6 months misses the window.
+
+==============================================================================
+Q76  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: In an adequate diet, total caloric content should be supplied as follow :
+
+    A) 30% from carbohydrates.
+  * B) 50% from carbohydrates.
+    C) 50% from fats.
+    D) 20% from fats.
+    E) 35% from protein.
+
+BOOK ANSWER: B) 50% from carbohydrates.
+
+EXPLANATION: Carbohydrate should supply about 50 percent of calories, with fat near 35 and protein near 15. Thirty percent carbohydrate is too low.
+
+==============================================================================
+Q77  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Vitamin C supplementation for breastfed full-term infant :
+
+  * A) No need to give it routinely.
+    B) Should be given routinely as soon as possible after birth.
+    C) Should be given routinely at 2 months.
+    D) Should be given routinely at 3 months.
+    E) Should be given routinely at 4 months.
+
+BOOK ANSWER: A) No need to give it routinely.
+
+EXPLANATION: A term breast-fed baby of a well-nourished mother needs no routine vitamin C, because milk covers the requirement. Supplements are for preterm babies or deficient mothers.
+
+==============================================================================
+Q78  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Triceps fold thickness at one year:
+
+    A) 7mm
+  * B) 12mm
+    C) 20mm
+
+BOOK ANSWER: B) 12mm
+
+EXPLANATION: Triceps skin fold at one year is about 12 mm. Seven millimetres suggests wasting and 20 mm suggests obesity.
+
+==============================================================================
+Q79  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What is the proper prophylactic dose of vitamin D for breast fed infants?
+
+    A) 1500 IU/DAY
+    B) 1000 IU/DAY
+  * C) 400 IU/DAY
+    D) 200IU/DAY
+    E) 200 IU/DAY
+
+BOOK ANSWER: C) 400 IU/DAY
+
+EXPLANATION: The prophylactic dose of vitamin D for breast-fed infants is 400 IU a day. A thousand IU and above are treatment doses.
+
+==============================================================================
+Q80  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Which of the following statements is TRUE regarding iron supplementation In preterm infant:
+
+    A) A. iron supplementation should be started immediately after birth and is continued until 6 months of age
+  * B) iron supplementation should be started one month after birth and is continued until 12 months of age
+    C) iron supplementation should be started two months after birth and is continued until 12 months of age
+    D) iron supplementation should be started 4 months after birth and is continued until 12 months of age
+    E) iron supplementation should be started 4 months after birth and is continued until 12 months of age
+
+BOOK ANSWER: B) iron supplementation should be started one month after birth and is continued until 12 months of age
+
+EXPLANATION: In preterm infants iron starts at about one month and continues, because stores run out early. Starting at birth or at 4 to 6 months is either too early or too late.
+
+==============================================================================
+Q81  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A 9 years old child is admitted to the general pediatric ward. What are the daily protein requirements for this child?
+
+    A) 3.0 gm/kg/d.
+    B) 3.5 gm/kg/d.
+  * C) 2.5 gm/kg/d.
+    D) 2.0 gm/kg/d.
+    E) 4.0 gm/kg/d
+
+BOOK ANSWER: C) 2.5 gm/kg/d.
+
+EXPLANATION: At 9 years the protein requirement has fallen to 2.5 g/kg/day. The 3.0 to 3.5 g/kg values belong to toddlers.
+
+==============================================================================
+Q82  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A 10-months-old boy is admitted to the general pediatric ward. What are the daily iron requirements for infant?
+
+    A) 5-6 mg/kg/day
+  * B) 1-2 mg/kg/day
+    C) 3-4 mg/kg/day
+    D) 11-12 mg/kg/day
+    E) 8-10 mg/kg/day
+
+BOOK ANSWER: B) 1-2 mg/kg/day
+
+EXPLANATION: Iron need at 10 months is 1 to 2 mg/kg/day from diet and supplements. Eight to twelve milligrams per kilo would be a treatment dose.
+
+==============================================================================
+Q83  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A two-months-old boy is admitted to the general pediatric ward. What are the daily carbohydrates requirements for this infant?
+
+  * A) 12 gm/kg/day
+    B) 6 gm/kg/day
+    C) 4 gm/kg/day
+    D) 8 gm/kg/day
+    E) 10 gm/kg/day
+
+BOOK ANSWER: A) 12 gm/kg/day
+
+EXPLANATION: Carbohydrate requirement at 2 months is about 12 g/kg/day, the highest of childhood. Six to eight grams per kilo fits older children.
+
+==============================================================================
+Q84  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: You're counselling a pregnant mother who is going to give birth to full-term baby soon. She is planning to breast fed her infant. At what age we should start iron supplementation to her infant?
+
+    A) 6 months
+  * B) 4 months
+    C) 2 months
+    D) 3 months
+    E) As soon as possible after birth
+
+BOOK ANSWER: B) 4 months
+
+EXPLANATION: This scenario is about vitamin D, which starts at 4 months. Starting at birth is the vitamin K protocol, so read which vitamin the question names.
+
+==============================================================================
+Q85  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: You're counselling a pregnant mother who is going to give birth to full fem baby soon. She is planning to breast fed her infant. At what age we should start vitamin D supplementation to her infant?
+
+    A) 2 months
+  * B) As soon as possible after birth
+    C) 4 months
+    D) 6months
+    E) 3 months
+
+BOOK ANSWER: B) As soon as possible after birth
+
+EXPLANATION: Here the question asks about vitamin K, which is given as soon as possible after birth. Four months is the vitamin D answer, so the two questions differ only in the vitamin.
+
+==============================================================================
+Q86  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Which of the followings is correct about iron supplementation in full term exclusively breast-fed baby?
+
+    A) To give 2 mg/kg/d elemental since birth.
+  * B) To give 1 mg/kg/d elemental at the age of 4-6 month.
+    C) To give 1 mg/kg/d elemental since birth.
+    D) To give 2 mg/kg/d elemental at the age of 4-6 month.
+    E) To give 3mg/kg/d elemental at the age of 4-6 month.
+
+BOOK ANSWER: B) To give 1 mg/kg/d elemental at the age of 4-6 month.
+
+EXPLANATION: For a term breast-fed baby the elemental iron dose is 1 mg/kg/day starting at 4 months. Two milligrams per kilo is the preterm dose.
+
+==============================================================================
+Q87  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A 2 years-old child is admitted to the general pediatric ward. What are the daily water requirements for this child?
+
+    A) 75 ml/kg/day
+    B) 150 ml/kg/day
+    C) 50 ml/kg/day
+    D) 100 ml/kg/day
+  * E) 125 ml/kg/day
+
+BOOK ANSWER: E) 125 ml/kg/day
+
+EXPLANATION: Water requirement at 2 years is about 125 ml/kg/day. A hundred and fifty belongs to infants and seventy-five to older children.
+
+==============================================================================
+Q88  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What are the daily caloric requirements for infants during the first year of life?
+
+    A) 90 K. cal/kg/day
+    B) 95 K. cal/kg/day
+  * C) 100 K. cal/kg/day
+    D) 105 K. cal/kg/day
+    E) 110 K. cal/kg/day
+
+BOOK ANSWER: C) 100 K. cal/kg/day
+
+EXPLANATION: Infants need about 100 kcal/kg/day in the first year. The 110 to 130 range applies to preterm babies or catch-up growth.
+
+==============================================================================
+Q89  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: The dose of vitamin K that should be given to all newborn infants at birth is:
+
+  * A) 1 mg
+    B) 2 mg
+    C) 4 mg
+    D) 5 mg
+    E) 10 mg
+
+BOOK ANSWER: A) 1 mg
+
+EXPLANATION: Every newborn receives 1 mg of vitamin K at birth, intramuscularly. Two milligrams and above are treatment doses for bleeding.
+
+==============================================================================
+Q90  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: The prophylactic dose of vitamin D in full term babies is?
+
+    A) 2000 IU/ day
+  * B) 400 IU/ day
+    C) 200 IU/day
+    D) 1000 IU/day
+    E) 4000 IU/day
+
+BOOK ANSWER: B) 400 IU/ day
+
+EXPLANATION: Prophylactic vitamin D for term babies is 400 IU a day. A thousand to four thousand IU is therapy, not prophylaxis.
+
+==============================================================================
+Q91  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What is caloric requirement in preterm newborns?
+
+    A) 100 kcal/kg/day
+    B) 90 kcal/kg/day
+    C) 80 kcal/kg/day
+    D) 70 kcal/kg/day
+  * E) 130 kcal/kg/day
+
+BOOK ANSWER: E) 130 kcal/kg/day
+
+EXPLANATION: Preterm caloric need is about 130 kcal/kg/day. The 70 to 100 range belongs to term infants.
+
+==============================================================================
+Q92  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: One of the commonest causes of death in protein calorie malnutrition is:
+
+    A) Acute renal failure
+  * B) Sepsis
+    C) Liver cell failure
+    D) Encephalopathy
+    E) Chronic Renal failure
+
+BOOK ANSWER: B) Sepsis
+
+EXPLANATION: Sepsis is the commonest terminal event in protein calorie malnutrition, because immunity collapses. Renal and liver failure happen but kill less often.
+
+==============================================================================
+Q93  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Essential criteria of kwashiorkor does not include:
+
+    A) Muscle wasting
+  * B) Hair changes
+    C) Edema .
+    D) Psychomotor changes
+    E) Growth retardation
+
+BOOK ANSWER: B) Hair changes
+
+EXPLANATION: Hair changes are a variable feature of kwashiorkor, not one of the constant criteria. Muscle wasting, oedema, psychomotor change and growth failure are the constant ones.
+
+==============================================================================
+Q94  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Hair Changes in KWO is due to:
+
+    A) deficiency of nicotinic acid
+    B) suprarenal Function distribution
+    C) Vit A Def.
+    D) Decrease pancreatic Lipase
+  * E) Decrease Sulphar containing AA
+
+BOOK ANSWER: E) Decrease Sulphar containing AA
+
+EXPLANATION: Hair changes come from deficiency of sulfur-containing amino acids, which leaves hair brittle and depigmented. Niacin and vitamin A produce different lesions.
+
+==============================================================================
+Q95  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Cause of skin changes in kwashiorkor is
+
+    A) Decrease nicotinic acid.
+    B) Decrease pantothenic acid.
+    C) Zink deficiency. A/C/E
+    D) Decrease Sulfur containing amino acids.
+    E) Decrease suprarenal function.
+
+BOOK ANSWER: A/C/E) 
+
+EXPLANATION: Skin changes in kwashiorkor come from several deficiencies at once, nicotinic acid, pantothenic acid and zinc. Sulfur amino acids explain the hair, not the skin.
+
+==============================================================================
+Q96  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A female infant aged 1 year, weighs 6 kg, had a birth weight of 3kg, weaned in the last 2 months, presented with generalized edema, erythematous skin lesion, miserable look and recurrent attacks of gastroenteritis. The most probable diagnosis is:
+
+    A) Marasmus-Kwashiorker
+  * B) Kwashiorker
+    C) Marasmus
+    D) Simple underweight
+    E) Failure to thirve
+
+BOOK ANSWER: B) Kwashiorker
+
+EXPLANATION: A 1-year-old at 6 kg with oedema after weaning is kwashiorkor, where oedema hides the weight loss. Marasmus has no oedema and a far lower weight for age.
+
+==============================================================================
+Q97  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Which of the followings is true about Kwashiorkor?
+
+    A) Ascites is a common manifestation
+    B) rapid high protein intake is an important line of treatment
+    C) Start of iron therapy in 15t week of rehabilitation is crucial in treatment
+  * D) weight loss is 20-40%
+    E) The only explanation of edema is hypoproteinemia
+
+BOOK ANSWER: D) weight loss is 20-40%
+
+EXPLANATION: In kwashiorkor weight loss is 20 to 40 percent, less than in marasmus because oedema adds weight. Ascites is not typical and rapid high protein refeeding is dangerous.
+
+==============================================================================
+Q98  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: A 15-months-old baby boy was referred to a pediatrician because of failure to thrive because his serial weight gain was unsatisfactory. He is diagnosed to be a case of Kwashiorkor. Which of the following is most likely cause of hair changes in this case?
+
+    A) Decreased pancreatic lipase
+    B) Vitamin A deficiency
+  * C) Deficiency of sulfur containing amino acids
+    D) Deficiency of nicotinic acid
+    E) Suprarenal function disturbances
+
+BOOK ANSWER: C) Deficiency of sulfur containing amino acids
+
+EXPLANATION: Hair and skin changes in this failing baby point to sulfur-containing amino acid deficiency. Pancreatic lipase and vitamin A explain other features.
+
+==============================================================================
+Q99  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What is the primary defect in Marasmus?
+
+    A) zinc deficiency
+    B) protein deficiency
+  * C) protein and caloric deficiency
+    D) caloric deficiency
+    E) vit B1 deficiency
+
+BOOK ANSWER: C) protein and caloric deficiency
+
+EXPLANATION: Marasmus is deficiency of both protein and calories, which is why weight and muscle are both lost. Protein deficiency alone gives kwashiorkor.
+
+==============================================================================
+Q100  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: The fat which disappears last in marasmus is:
+
+    A) Fat in mid-arm
+    B) Buttock fat
+  * C) Fat in the back
+    D) Buccal pad of fat
+    E) Abdominal wall fat
+
+BOOK ANSWER: C) Fat in the back
+
+EXPLANATION: The book's key is C, fat in the back. Most references say the buccal pad is the last fat to go, so this question is flagged for Dr Noaman; learn the book's letter and the anatomy.
+
+BACKGROUND NOTE: The buccal pad of fat is the last fat to disappear in marasmus in most references, and the buccal pad is one of the options here. Take this question to Dr Noaman and confirm it before the exam.
+
+==============================================================================
+Q101  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Which of the following is a non-organic cause of marasmus?
+
+  * A) Emotional deprivation
+    B) Hypertrophic pyloric stenosis
+    C) Cystic fibrosis
+    D) Renal failure
+    E) Inability to suck or swallow
+
+BOOK ANSWER: A) Emotional deprivation
+
+EXPLANATION: Emotional deprivation is a non-organic cause and sits in the psychosocial group. Pyloric stenosis, cystic fibrosis and renal failure are organic.
+
+==============================================================================
+Q102  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: which of the following is a variable diagnostic feature of kwashiorkor?
+
+    A) Growth retardation
+    B) Edema
+    C) Muscle wasting
+    D) Psychomotor disturbances
+  * E) Skin changes
+
+BOOK ANSWER: E) Skin changes
+
+EXPLANATION: Skin changes are a variable feature of kwashiorkor. Growth retardation, oedema, muscle wasting and psychomotor change are constant.
+
+==============================================================================
+Q103  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: 24-months-old boy was referred to hospital for investigation of growth retardation, but on examination was found to have classical features of kwashiorkor. Which of the following is a constant diagnostic feature of kwashiorkor?
+
+    A) Anemia.
+  * B) Edema.
+    C) Enlargement and fatty infiltration of the liver.
+    D) Skin changes.
+    E) Quale changes
+
+BOOK ANSWER: B) Edema.
+
+EXPLANATION: Oedema is the finding that separates kwashiorkor from the other forms. Anaemia, fatty liver, skin and hair changes are variable.
+
+==============================================================================
+Q104  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What is the definition of third-degree marasmus?
+
+    A) 40-49% loss of weight
+    B) 50% or more loss of weight plus edema
+    C) 40% loss of weight plus edema
+  * D) 50% or more loss of weight
+    E) 40% loss of weight
+
+BOOK ANSWER: D) 50% or more loss of weight
+
+EXPLANATION: Third degree marasmus is 50 percent or more weight loss without oedema. Any option that adds oedema describes kwashiorkor.
+
+==============================================================================
+Q105  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: According to Wellcome classification, kwashiorkor is defined as:
+
+  * A) Weight loss < 40% plus edema
+    B) Weight loss > 40% plus edema
+    C) Weight loss > 40% without edema
+    D) Weight loss < 50% plus edema
+    E) Weight loss < 80% plus edema
+
+BOOK ANSWER: A) Weight loss < 40% plus edema
+
+EXPLANATION: In the Wellcome classification kwashiorkor is weight loss under 40 percent plus oedema. Over 40 percent plus oedema is marasmic kwashiorkor.
+
+==============================================================================
+Q106  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: What is the definition of second-degree marasmus?
+
+    A) 40% loss of weight
+  * B) 40-49% loss of weight
+    C) 50% or more loss of weight
+    D) 40% loss of weight plus edema
+    E) 50% or more loss of weight plus edema
+
+BOOK ANSWER: B) 40-49% loss of weight
+
+EXPLANATION: Second degree marasmus is 40 to 49 percent weight loss. Fifty percent and above is third degree, and oedema is not part of marasmus.
+
+==============================================================================
+Q107  |  NUTRITION  |  NUTRITIONAL REQUIREMENTS
+
+STEM: Which of the following is correct regarding nutritional management of protein energy malnutrition?
+
+    A) Rapid aggressive high protein diet
+    B) Rapid aggressive high caloric diet
+    C) Early supplementation with micronutrients
+  * D) Initial resuscitation with gradual nutritional rehabilitation
+    E) Early supplementation with Iron
+
+BOOK ANSWER: D) Initial resuscitation with gradual nutritional rehabilitation
+
+EXPLANATION: Management starts with resuscitation and correction of hypoglycaemia, hypothermia and electrolytes, then gradual feeding. Rapid aggressive feeding risks refeeding syndrome.
+
+==============================================================================
+Q108  |  NUTRITION  |  RICKETS
+
+STEM: One of following is considered Early biochemical finding in infantile Rickets:
+
+    A) Decrease S.Ca
+  * B) Decrease S.ph
+    C) Decrease S.ALP
+    D) Decrease plasma citrate
+    E) Decrease S.K
+
+BOOK ANSWER: B) Decrease S.ph
+
+EXPLANATION: Serum phosphorus falls first in rickets, before calcium moves and before alkaline phosphatase climbs. Alkaline phosphatase rises, it does not fall.
+
+==============================================================================
+Q109  |  NUTRITION  |  RICKETS
+
+STEM: Which of the following statements is accurate regarding hypophosphatemic rackets :
+
+    A) x-linked recessive.
+    B) More common in males.
+    C) Usually associated with secondary hyperparathyroidism.
+  * D) Skeletal manifestations limited to lower limbs.
+    E) Tetany is a frequent complication.
+
+BOOK ANSWER: D) Skeletal manifestations limited to lower limbs.
+
+EXPLANATION: Hypophosphataemic rickets is X-linked dominant, so it affects both sexes and skeletal disease is its main expression; tetany is rare because calcium stays normal.
+
+==============================================================================
+Q110  |  NUTRITION  |  RICKETS
+
+STEM: Which of the following is clinical feature of hypervitaminosis D:
+
+    A) Hypertonia,
+    B) Jaundice.
+    C) Diarrhea.
+  * D) Polyuria.
+    E) Digital clubbing.
+
+BOOK ANSWER: D) Polyuria.
+
+EXPLANATION: Hypervitaminosis D causes hypercalcaemia, and hypercalcaemia produces polyuria and dehydration. Diarrhoea and clubbing are not part of it.
+
+==============================================================================
+Q111  |  NUTRITION  |  RICKETS
+
+STEM: A-year-old boy with progressive scalp loss, that transformed to total alopecia after 1 month of birth. He also developed difficulty of walking at the age of2 years. On examination he had short stature< there werewidening of epiphyses and genu valgum, serum Ca: 7.2 mg/dl, serum phosphorus: 3 mg/dl, alkaline phosphatase: 625IU/L, PTH: high, 1,25-(OH)2D3: high. Your possible diagnosis is:
+
+    A) Infantile rickets
+    B) Vitamin D dependent rickets type I
+  * C) Vitamin D dependent rickets type II
+    D) Hypophosphatemic rickets
+    E) Renal rickets
+
+BOOK ANSWER: C) Vitamin D dependent rickets type II
+
+EXPLANATION: Total alopecia with rickets points to vitamin D dependent rickets type II, where the receptor is defective. Type I looks the same but spares the hair.
+
+==============================================================================
+Q112  |  NUTRITION  |  RICKETS
+
+STEM: A 24-months-old girl presented with short stature, deformities of the lower limbs and alopecia. Which of the following is the most likely diagnosis?
+
+  * A) Vitamin D dependent rickets type (2)
+    B) Hypophosphatemic rickets
+    C) Renal rickets
+    D) Infantile rickets
+    E) vitamin D dependent rickets type (1)
+
+BOOK ANSWER: A) Vitamin D dependent rickets type (2)
+
+EXPLANATION: Alopecia with rickets at 2 years is vitamin D dependent rickets type II. Hypophosphataemic and renal rickets do not cause alopecia.
+
+==============================================================================
+Q113  |  NUTRITION  |  RICKETS
+
+STEM: A 4-years-aged girl presented to your clinic by lower limbs deformities, on examination there were widening of epiphyses & genu valgum, serum Ca: 10 mg/dl, serum phosphorous: 7.5 mg/dl, alkaline phosphatase: high, PTH: high. What is the most likely diagnosis?
+
+    A) Vit D dependent rickets
+  * B) renal osteodystrophy
+    C) hypophosphatemic rickets
+    D) Infantile rickets
+    E) Fanconi syndrome
+
+BOOK ANSWER: B) renal osteodystrophy
+
+EXPLANATION: Deformities with widened metaphyses in a child with kidney disease is renal osteodystrophy. Infantile rickets appears in the first two years of life.
+
+==============================================================================
+Q114  |  NUTRITION  |  RICKETS
+
+STEM: A 15-months-old girl presented with deformities of the lower limbs and an abnormal gait. She was diagnosed to have infantile rickets. Which of the following is considered an early biochemical finding in this case?
+
+    A) decreased serum alkaline phosphatase
+    B) Decreased serum calcium
+    C) increase plasma citrate
+  * D) decreased serum phosphorus
+    E) decreased serum potassium
+
+BOOK ANSWER: D) decreased serum phosphorus
+
+EXPLANATION: In this treated rickets case the abnormal value is the low serum phosphorus. Calcium normalises first on treatment, so it is the less useful marker.
+
+==============================================================================
+Q115  |  NUTRITION  |  RICKETS
+
+STEM: What is the earliest radiological sign of healing rickets?
+
+  * A) Deposition of calcium in zone of provisional calcification
+    B) Calcification of metaphysis
+    C) Calcification of epiphysis
+    D) Union with shaft
+    E) Continuous convex line with increased density at bone ends
+
+BOOK ANSWER: A) Deposition of calcium in zone of provisional calcification
+
+EXPLANATION: The earliest radiological sign of healing is calcium deposition in the zone of provisional calcification. Metaphyseal calcification and union come later.
+
+==============================================================================
+Q116  |  NUTRITION  |  RICKETS
+
+STEM: A 3 years old child is presented with clinical manifestations of rickets, laboratory investigation showed; serum calcium 7 mg/dl, phosphorus 8 mg/dl, alkaline phosphatase 500 1U/dl and high parathyroid hormone level. What is appropriate, diagnosis of this condition?
+
+  * A) chronic kidney disease
+    B) Fanconi syndrome
+    C) Vitamin D deficiency rickets
+    D) Renal tubular acidosis
+    E) Celiac rickets
+
+BOOK ANSWER: A) chronic kidney disease
+
+EXPLANATION: Rickets with a raised creatinine and normal vitamin D intake points to chronic kidney disease, that is renal osteodystrophy. Fanconi and renal tubular acidosis show tubular losses.
+
+==============================================================================
+Q117  |  NUTRITION  |  RICKETS
+
+STEM: What is the therapeutic daily dose of vitamin D deficiency rickets till complete healing?
+
+    A) 1000-1500 IU/day
+    B) 10000-20000 IU/day
+    C) 7000-8000 IU/day
+    D) 500-1000 IU/day
+  * E) 2000-6000 IU/day
+
+BOOK ANSWER: E) 2000-6000 IU/day
+
+EXPLANATION: The therapeutic dose is 2000 to 6000 IU a day until healing. Four hundred to a thousand IU is prophylaxis, and ten thousand and above risks toxicity.
+
+==============================================================================
+Q118  |  NUTRITION  |  RICKETS
+
+STEM: A 12-months-old girl presented with deformities of the lower limbs. She was diagnosed to have infantile rickets. Which of the following is considered an early clinical finding in this case?
+
+    A) Caput quadratum
+    B) Pigeon chest
+    C) Harrison sulcus
+  * D) Craniotabes
+    E) Marfan’s sign
+
+BOOK ANSWER: D) Craniotabes
+
+EXPLANATION: Craniotabes is the earliest skeletal sign, appearing in the first year, so a 12-month-old with rickets shows it. Caput quadratum and Harrison sulcus come later.
+
+==============================================================================
+Q119  |  NUTRITION  |  RICKETS
+
+STEM: A 3-year-aged girl presented to your clinic by failure to thrive, lower limb deformities, on examination there were widening of epiphyses & genu valgum. There is polyuria, polydipsia, glucosuria, hypokalemia. What is the most likely diagnosis?
+
+    A) Vitamin D dependent rickets
+    B) Hypophosphatemic rickets
+    C) Renal osteodystrophy
+    D) Infantile rickets
+  * E) Fanconi syndrome
+
+BOOK ANSWER: E) Fanconi syndrome
+
+EXPLANATION: Fanconi syndrome gives generalised tubular loss, so rickets arrives with glycosuria, aminoaciduria and phosphaturia. Hypophosphataemic rickets is isolated phosphate loss.
+
+==============================================================================
+Q120  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: Regarding staging of human growth and development, infancy defined as the period between:
+
+  * A) 1-24 months
+    B) 2-3 years
+    C) 4-5 years
+    D) 6-8 years
+    E) 8-10 years
+
+BOOK ANSWER: A) 1-24 months
+
+EXPLANATION: Infancy runs from 1 month to 24 months. The first 28 days are the neonatal period, so infancy begins after them.
+
+==============================================================================
+Q121  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The normal upper segment/lower segment (U/L ratio) in a 5 years old child is
+
+    A) 0.75:1
+    B) 0.90:1
+    C) 1.0:1
+  * D) 1.25:1
+    E) 1.70:1
+
+BOOK ANSWER: D) 1.25:1
+
+EXPLANATION: The upper to lower segment ratio falls with age, and at 5 years it is about 1.25 to 1. A ratio of 1:1 belongs to the 8-year-old.
+
+==============================================================================
+Q122  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The normal occipito-frontal circumference (OFC) in a 9-months infant is:
+
+    A) 38 cm
+    B) 40 cm
+    C) 42 cm
+  * D) 44 cm
+    E) 45 cm
+
+BOOK ANSWER: D) 44 cm
+
+EXPLANATION: Head circumference at 9 months is about 44 cm, having grown fast in the first half year. 42 cm fits a younger infant and 45 cm a toddler.
+
+==============================================================================
+Q123  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: Regarding stages of human growth and development, adolescence is defined as the period between
+
+    A) 10-14 years
+    B) 11-16 years
+    C) 12-16 years
+  * D) 12-18 years
+    E) 14-18 years
+
+BOOK ANSWER: D) 12-18 years
+
+EXPLANATION: Adolescence is taken as 12 to 18 years in this staging. The 10 to 16 options describe puberty rather than the whole stage.
+
+==============================================================================
+Q124  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: What is the average weight of a 4-month-old infant?
+
+    A) 5Kg
+  * B) 6Kg
+    C) 7Kg
+    D) 8Kg
+    E) 9Kg
+
+BOOK ANSWER: B) 6Kg
+
+EXPLANATION: Birth weight doubles by 4 to 5 months, so a 3 kg newborn is about 6 kg at 4 months. Seven to eight kilos belongs to 6 to 9 months.
+
+==============================================================================
+Q125  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: What is the average upper segment/lower segment ratio (U/L ratio) in an 8-year-old child?
+
+    A) 0.9:1
+  * B) 1:1
+    C) 1.3:1
+    D) 1.7:1
+    E) 1.9:1
+
+BOOK ANSWER: B) 1:1
+
+EXPLANATION: By 8 years the legs have caught up and the upper to lower ratio is 1:1. The 1.25 ratio is the 5-year-old value.
+
+==============================================================================
+Q126  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: Which of the following ossific centers is absent in a full- term newborn at birth?
+
+    A) Distal end of the femur
+    B) Proximal end of the tibia
+  * C) Lower end of the radius
+    D) Talus
+    E) Cuboid
+
+BOOK ANSWER: C) Lower end of the radius
+
+EXPLANATION: The lower radial epiphysis appears around one year, so it is absent at birth. The distal femoral and proximal tibial centres are present at term and are used to judge maturity.
+
+==============================================================================
+Q127  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: What is the normal subcutaneous skin fold thickness at birth?
+
+    A) 2 mm.
+    B) 9 mm.
+  * C) 7 mm.
+    D) 4 mm.
+    E) 5 mm
+
+BOOK ANSWER: C) 7 mm.
+
+EXPLANATION: The value used for a newborn is 7 mm. The skin fold thickens through infancy and then thins again in childhood.
+
+==============================================================================
+Q128  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The normal occipito-frontal circumference (OFC) in a full-term newborn is:
+
+  * A) 35 cm
+    B) 40 cm
+    C) 42 cm
+    D) 38 cm
+    E) 45 cm
+
+BOOK ANSWER: A) 35 cm
+
+EXPLANATION: A term newborn head measures about 35 cm. Forty and 42 cm belong to later infancy.
+
+==============================================================================
+Q129  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: A patient aged 30 days is considered?
+
+  * A) An infant
+    B) A child
+    C) An adolescent
+    D) A neonate
+    E) A toddler
+
+BOOK ANSWER: A) An infant
+
+EXPLANATION: The neonatal period ends at 28 days, so a 30-day-old is an infant. A neonate is the first 28 days only.
+
+==============================================================================
+Q130  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: What is the expected head circumference of a healthy 2 year old infant
+
+    A) 37 cm
+    B) 42 cm
+  * C) 48 cm
+    D) 50 cm
+    E) 55 cm
+
+BOOK ANSWER: C) 48 cm
+
+EXPLANATION: Head circumference at 2 years is about 48 cm, close to adult size. 42 cm is a 9-month value and 50 cm a school-age one.
+
+==============================================================================
+Q131  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: When does the first carpal bone in normal infant start to appear
+
+    A) 2 months
+    B) 4 months
+    C) 9 months
+    D) 11 months
+  * E) 6 months
+
+BOOK ANSWER: E) 6 months
+
+EXPLANATION: The first carpal bone ossifies at about 6 months, and that is used as a maturity marker. Two to four months is too early for any carpal centre.
+
+==============================================================================
+Q132  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The child who’s able to eat with knife and fork, makes tower of 8 cubes, give name, age, and sex is:
+
+    A) 20 months old
+    B) 24 months old
+    C) 28 months old
+  * D) 30 months old
+    E) 36 months old
+
+BOOK ANSWER: D) 30 months old
+
+EXPLANATION: Eating with knife and fork, a tower of 8 cubes, and giving name, age and sex all belong to 30 months. At 24 months the tower is 6 cubes.
+
+==============================================================================
+Q133  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The expected age at which infant starts to sit momentary by his arms, transfer objects from hand to hand is:
+
+    A) 4 months
+    B) 5 months
+  * C) 6 months
+    D) 7 months
+    E) 9 months
+
+BOOK ANSWER: C) 6 months
+
+EXPLANATION: Sitting momentarily propped on the arms with hand-to-hand transfer is a 6-month skill. Seven to nine months is sitting alone and crawling.
+
+==============================================================================
+Q134  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: A normal infant can achieve pincer grasp at the age of:
+
+    A) 3 months
+    B) 6 months
+  * C) 9 months
+    D) 12 months
+    E) 14 months
+
+BOOK ANSWER: C) 9 months
+
+EXPLANATION: The pincer grasp with thumb and index appears at about 9 months. Six months is the palmar grasp and 12 months is fine pointing.
+
+==============================================================================
+Q135  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: The expected age at which the infant comes when called, plays simple ball game is:
+
+    A) 6 months
+    B) 7 months
+    C) 9 months
+    D) 10 months
+  * E) 12 months
+
+BOOK ANSWER: E) 12 months
+
+EXPLANATION: Coming when called and playing a simple ball game is a 12-month social skill. Nine months is stranger anxiety without the ball play.
+
+==============================================================================
+Q136  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: A mother brings son to the hospital for a routine check-up. You ask if the child is able to walk upstairs and the mother states, he can walk upstairs with one hand held. At what age should an infant start to walk upstairs with one hand held?
+
+    A) 10 months
+    B) 12 months
+  * C) 18 months
+    D) 24 months
+    E) 30 months
+
+BOOK ANSWER: C) 18 months
+
+EXPLANATION: Walking upstairs with help appears at about 18 months. Twelve months is walking alone and 24 months is walking up without help.
+
+==============================================================================
+Q137  |  GROWTH & DEVELOPMENT  |  GROWTH & DEVELOPMENT
+
+STEM: At what age would an infant acquire the ability to mimic action of others?
+
+    A) 9 months
+    B) 12 months
+    C) 15 months
+  * D) 18 months
+    E) 24 months
+
+BOOK ANSWER: D) 18 months
+
+EXPLANATION: Mimicking the actions of others appears at about 18 months, alongside pretend play. Twelve months is imitation of sounds rather than sequences.
+
+==============================================================================
+Q138  |  GENETICS  |  DOWN SYNDROME
+
+STEM: Incidence of Down with mother age older than 49... :
+
+    A) 1/200
+    B) 1/300
+    C) 1/150
+    D) 1/100
+  * E) 1/50
+
+BOOK ANSWER: E) 1/50
+
+EXPLANATION: For mothers over 49 the risk of Down syndrome is about 1 in 50. One in 100 and 1 in 300 belong to younger maternal ages.
+
+==============================================================================
+Q139  |  GENETICS  |  DOWN SYNDROME
+
+STEM: Karyotyping of a child with down syndrome may be one of the following :
+
+    A) 47 XX, +18
+  * B) 47 XX, + 21
+    C) 46 XX/47XX
+    D) 46 XX
+    E) 45 XY
+
+BOOK ANSWER: B) 47 XX, + 21
+
+EXPLANATION: Down syndrome is trisomy 21, so the karyotype is 47 with an extra 21. 47,+18 is Edwards syndrome.
+
+==============================================================================
+Q140  |  GENETICS  |  DOWN SYNDROME
+
+STEM: A female newborn with down syndrome presets with bilious vomiting shortly after birth. Her abdomen is slightly distended. The most likely diagnosis is :
+
+    A) Hirschsprung disease.
+  * B) Duodenal atresia.
+    C) Meconium ileus.
+    D) Midgut volvulus.
+    E) Pyloric stenosis.
+
+BOOK ANSWER: B) Duodenal atresia.
+
+EXPLANATION: Bilious vomiting with a distended upper abdomen in a Down newborn is duodenal atresia, the double bubble. Pyloric stenosis is non-bilious and later.
+
+==============================================================================
+Q141  |  GENETICS  |  DOWN SYNDROME
+
+STEM: What is the incidence of congenital heart disease in Down syndrome?
+
+    A) 40%
+    B) 60%
+    C) 30%
+    D) 70%
+  * E) 50%
+
+BOOK ANSWER: E) 50%
+
+EXPLANATION: About half of children with Down syndrome have congenital heart disease, so 50 percent. Forty percent understates it.
+
+==============================================================================
+Q142  |  GENETICS  |  DOWN SYNDROME
+
+STEM: You are evaluating the karyotype of an infant with translocation Down syndrome. What is the expected number of chromosomes in this case?
+
+  * A) 46 chromosomes
+    B) 47 chromosomes
+    C) 45 chromosomes
+    D) 43 chromosomes
+    E) 44 chromosomes
+
+BOOK ANSWER: A) 46 chromosomes
+
+EXPLANATION: In translocation Down syndrome the total count is 46, because the extra 21 material is attached to another chromosome. Free trisomy 21 has 47.
+
+==============================================================================
+Q143  |  GENETICS  |  DOWN SYNDROME
+
+STEM: What is the commonest genotype in Down syndrome?
+
+    A) Reciprocal translocation
+    B) Mosaic
+  * C) Non-disjunction
+    D) Robertsonian Translocation
+    E) isochromosome
+
+BOOK ANSWER: C) Non-disjunction
+
+EXPLANATION: Non-disjunction, giving free trisomy 21, is the commonest genotype at about 95 percent. Translocation accounts for the rest.
+
+==============================================================================
+Q144  |  GENETICS  |  DOWN SYNDROME
+
+STEM: What is the most common endocrinal abnormality in Down syndrome?
+
+    A) Hypopituitarism.
+    B) Cushing syndrome.
+    C) Diabetes mellitus.
+  * D) Hypothyroidism.
+    E) Hyperparathyroidism.
+
+BOOK ANSWER: D) Hypothyroidism.
+
+EXPLANATION: Hypothyroidism is the commonest endocrine problem in Down syndrome and is screened for yearly. Diabetes is less frequent.
+
+==============================================================================
+Q145  |  GENETICS  |  DOWN SYNDROME
+
+STEM: Down syndrome is?
+
+    A) Trisomy 22
+    B) Monosomy X
+    C) Trisomy 13
+  * D) Trisomy 21
+    E) Trisomy 18
+
+BOOK ANSWER: D) Trisomy 21
+
+EXPLANATION: Down syndrome is trisomy 21. Trisomy 18 is Edwards and trisomy 13 is Patau.
+
+==============================================================================
+Q146  |  GENETICS  |  DOWN SYNDROME
+
+STEM: Prenatal diagnosis of Down syndrome in the first trimester is done by?
+
+    A) fetoscope
+    B) quadriple test
+    C) triple test
+  * D) chorionic villi sampling
+    E) amniocentesis
+
+BOOK ANSWER: D) chorionic villi sampling
+
+EXPLANATION: First trimester diagnosis needs chorionic villus sampling. Amniocentesis is done later, in the second trimester.
+
+==============================================================================
+Q147  |  GENETICS  |  DOWN SYNDROME
+
+STEM: What is the commonest type of leukemia occurring in a child with Down syndrome?
+
+    A) Acute lymphoblastic leukemia
+  * B) Acute myeloid leukemia, M7
+    C) Acute myeloid leukemia, M6
+    D) Acute myeloid leukemia M5
+    E) Chronic myeloid leukemia
+
+BOOK ANSWER: B) Acute myeloid leukemia, M7
+
+EXPLANATION: Acute megakaryoblastic leukaemia, M7, is the type seen most in Down syndrome. ALL is the commonest leukaemia in children generally, not here.
+
+==============================================================================
+Q148  |  GENETICS  |  DOWN SYNDROME
+
+STEM: The most common congenital heart disease in Down syndrome is?
+
+    A) TOF
+    B) PDA
+  * C) AVSD
+    D) VSD
+    E) ASD
+
+BOOK ANSWER: C) AVSD
+
+EXPLANATION: Atrioventricular septal defect is the classic Down lesion. VSD is common in the general population but AVSD is the one tied to Down.
+
+==============================================================================
+Q149  |  GENETICS  |  DOWN SYNDROME
+
+STEM: What is the risk of down syndrome in the next pregnancy, if one of the parents is carrier for translocation t(21q;15q)?
+
+    A) 23%
+  * B) 33%
+    C) 60%
+    D) 43%
+    E) 50%
+
+BOOK ANSWER: B) 33%
+
+EXPLANATION: When a parent carries a Robertsonian translocation the recurrence risk is about 33 percent in this book's table. Twenty-three percent is the figure for other carrier situations.
+
+==============================================================================
+Q150  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: The most important step in any genetic counseling is :
+
+    A) Risk assessment.
+  * B) Establishing a diagnosis.
+    C) Understanding the options
+    D) Choosing a course of action.
+    E) Long-term contact and support.
+
+BOOK ANSWER: B) Establishing a diagnosis.
+
+EXPLANATION: Nothing else works until the diagnosis is established, so that is the first step of counselling. Risk figures and options come after it.
+
+==============================================================================
+Q151  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: The Guthrie test, is a diagnostic tool to test infants for :
+
+    A) Maple syrup urine disease
+    B) Homocystinuria.
+    C) Galanctosemia.
+  * D) Phenylketonuria.
+    E) Biotinidase deficiency
+
+BOOK ANSWER: D) Phenylketonuria.
+
+EXPLANATION: The Guthrie test screens for phenylketonuria. Galactosaemia and maple syrup urine disease have their own separate tests.
+
+==============================================================================
+Q152  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Phenylketonuria is due to :
+
+    A) Structural chromosomal defect.
+    B) Numerical chromosomal defect.
+  * C) Aminoacidopathy.
+    D) Disorder of carbohydrate metabolism.
+    E) Disorder of lipid metabolism.
+
+BOOK ANSWER: C) Aminoacidopathy.
+
+EXPLANATION: Phenylketonuria is an aminoacidopathy from deficient phenylalanine hydroxylase. It is not a chromosomal or lipid disorder.
+
+==============================================================================
+Q153  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Screening of congenital hypothyroidism:
+
+    A) It is done in the first day after birth.
+    B) Hypothyroidism is diagnosed when serum T4 is more than 7ugdL.
+    C) Hypothyroidism is diagnosed when serum T3 is less than 300ng/dL.
+  * D) Hypothyroidism is diagnosed when serum TSH is more than 40 lU/ml.
+    E) It is done by taking 2ml of blood in test tube
+
+BOOK ANSWER: D) Hypothyroidism is diagnosed when serum TSH is more than 40 lU/ml.
+
+EXPLANATION: The key statement ties diagnosis to the screening TSH level rather than to clinical signs, which appear too late to protect the brain. Timing of the sample is what makes screening valid.
+
+==============================================================================
+Q154  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: How is newborn screening is performed in Egypt??
+
+    A) Urine sample
+    B) Arterial blood sample
+  * C) Heel prick test
+    D) venous blood sample
+    E) Cord blood sample
+
+BOOK ANSWER: C) Heel prick test
+
+EXPLANATION: Egyptian newborn screening uses a heel prick blood spot. Urine and cord samples are not the screening route.
+
+==============================================================================
+Q155  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Steps of Genetic counseling:
+
+    A) Diagnosis and risk assessment
+    B) Risk assessment
+    C) Diagnosis, understanding the options
+  * D) All of the above
+    E) None of the above
+
+BOOK ANSWER: D) All of the above
+
+EXPLANATION: Counselling runs through diagnosis, risk assessment, understanding the options and choosing a course, so all of the above.
+
+==============================================================================
+Q156  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Which of the following is an indication for genetic counselling?
+
+    A) woman with previous baby with congenital toxoplasmosis
+    B) Non- consanguineous marriage
+    C) A women with previous baby with birth injury
+    D) A woman who had spontaneous abortion in her first pregnancy
+  * E) Advanced maternal age
+
+BOOK ANSWER: E) Advanced maternal age
+
+EXPLANATION: Advanced maternal age is an accepted indication for genetic counselling. Consanguinity and previous loss are also indications, so the age option is the one the book keys.
+
+==============================================================================
+Q157  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: In classic Phenylketonuria, which enzyme is defective?
+
+    A) Dihydrobiopterin synthelase
+    B) Phenylalanine synthetase
+  * C) Phenylalanine hydroxylase
+    D) Dihydrobiopterin reductase
+    E) Tyrosine reductase
+
+BOOK ANSWER: C) Phenylalanine hydroxylase
+
+EXPLANATION: Classic phenylketonuria is deficiency of phenylalanine hydroxylase. The biopterin defects are the rarer atypical forms.
+
+==============================================================================
+Q158  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Which of the following is an indication for genetic counselling?
+
+    A) Non-consanguineous marriage
+    B) A woman who had spontaneous abortion in her first pregnancy
+  * C) A child with mental retardation
+    D) A woman with previous baby with birth injury
+    E) A woman with previous baby with congenital toxoplasmosis
+
+BOOK ANSWER: C) A child with mental retardation
+
+EXPLANATION: A child with mental retardation is an indication for counselling, since a genetic cause must be sought. Consanguinity alone is not the answer the book keys here.
+
+==============================================================================
+Q159  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Causes of elevated maternal alpha fetoprotein include?
+
+    A) Patau syndrome
+    B) Edward syndrome
+    C) Glycogen storage disease
+  * D) Anencephaly
+    E) Inborn error of metabolism
+
+BOOK ANSWER: D) Anencephaly
+
+EXPLANATION: Maternal alpha fetoprotein rises with open neural tube defects such as anencephaly. Down and Edwards syndrome lower it.
+
+==============================================================================
+Q160  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: At what age should the blood sample for phenylketonuria (PKU) screening be obtained?
+
+    A) 12 hours after birth.
+    B) Immediately after birth.
+    C) 2 weeks after birth.
+  * D) 3-7 days after birth.
+    E) 2 hours after birth.
+
+BOOK ANSWER: D) 3-7 days after birth.
+
+EXPLANATION: The PKU blood spot is taken at 3 to 7 days, after milk feeding has started. Immediate sampling misses the phenylalanine rise.
+
+==============================================================================
+Q161  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: A newborn had a serum TSH concentration of 25 IU/mL during newborn screening. What is the most appropriate course of action?
+
+  * A) This test result is suspicious for diagnosis of hypothyroidism and the serum TSH should be reevaluated
+    B) The test result is normal, parents should be reassured
+    C) This infant has hypothyroidism and no further tests are required
+    D) The test is suspicious for diagnosis of hypothyroidism and thyroid ultrasound should be done immediately
+    E) This infant has hypothyroidism and a confirmatory test by assessment of serum T3, T4 should be done
+
+BOOK ANSWER: A) This test result is suspicious for diagnosis of hypothyroidism and the serum TSH should be reevaluated
+
+EXPLANATION: A screening TSH of 25 is suspicious and needs a repeat with free T4 before treatment is decided. It is not yet a diagnosis.
+
+==============================================================================
+Q162  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Congenital hypothyroidism is diagnosed if neonatal TSH is
+
+    A) More than 20 uIU ml
+    B) More than 30 uIU ml
+  * C) More than 40 uIU ml
+    D) More than 25 uIU ml
+    E) More than 15 uIU ml
+
+BOOK ANSWER: C) More than 40 uIU ml
+
+EXPLANATION: Congenital hypothyroidism is diagnosed when the neonatal TSH is above 40. Twenty to 30 is the suspicious range that needs repeating.
+
+==============================================================================
+Q163  |  GENETICS  |  GENETIC COUNSELLING
+
+STEM: Prenatal diagnosis of Down syndrome in the first trimester is done by?
+
+    A) amniocentesis
+    B) triple test
+    C) fetoscope
+  * D) chorionic villi sampling
+    E) quadruple test
+
+BOOK ANSWER: D) chorionic villi sampling
+
+EXPLANATION: First trimester diagnosis is by chorionic villus sampling. Amniocentesis and the triple and quadruple tests belong to later pregnancy.
+
+==============================================================================
+Q164  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: X linked recessive:
+
+    A) Marfan $
+    B) B Thalassemia
+  * C) Duchenne muscular dystrophy
+    D) Achondroplasia
+
+BOOK ANSWER: C) Duchenne muscular dystrophy
+
+EXPLANATION: Duchenne muscular dystrophy is X-linked recessive. Marfan is autosomal dominant, thalassaemia autosomal recessive and achondroplasia autosomal dominant.
+
+==============================================================================
+Q165  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: Which of the following hereditary disorders is an example of autosomal recessive mode of inheritance?
+
+    A) Achondroplasias
+    B) Duchenne muscular dystrophy
+    C) Marfan syndrome
+  * D) Beta thalassemia
+    E) Hereditary spherocytosis
+
+BOOK ANSWER: D) Beta thalassemia
+
+EXPLANATION: Beta thalassaemia is autosomal recessive. Achondroplasia, Marfan and hereditary spherocytosis are dominant.
+
+==============================================================================
+Q166  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: Which of the following statements is TRUE regarding autosomal dominant inheritance?
+
+  * A) Each affected individual has an affected parent up to the generation where mutation occurs
+    B) Unaffected relatives of affected person will have affected offspring
+    C) parental consanguinity is usually present
+    D) each offspring of one affected parent and one unaffected parent has 25% chance of being affected
+    E) The dominant gene shows its effect only in the homozygous state
+
+BOOK ANSWER: A) Each affected individual has an affected parent up to the generation where mutation occurs
+
+EXPLANATION: In autosomal dominant inheritance every affected person has an affected parent, unless the mutation is new. Unaffected relatives do not transmit it.
+
+==============================================================================
+Q167  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: Variable expressivity is best described by?
+
+    A) A single gene (autosomal recessive) may give rise to two or more apparently unrelated effects.
+    B) A single gene (autosomal dominant) may give rise to two or more apparently unrelated effects.
+  * C) Striking variation in the clinical features of the disorder from person to person, even in the same family.
+    D) The frequency with which phenotypic manifestations of a gene are expressed.
+    E) De novo occurrence of the disease within the family.
+
+BOOK ANSWER: C) Striking variation in the clinical features of the disorder from person to person, even in the same family.
+
+EXPLANATION: Variable expressivity means the same gene gives a wide range of clinical severity. Penetrance is about whether the phenotype appears at all.
+
+==============================================================================
+Q168  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: Which of the following hereditary disorders is an example of autosomal dominant mode of inheritance?
+
+  * A) Achondroplasia.
+    B) Hypophosphatemic rickets.
+    C) Beta thalassemia.
+    D) Lignac syndrome.
+    E) Duchenne muscular dystrophy
+
+BOOK ANSWER: A) Achondroplasia.
+
+EXPLANATION: Achondroplasia is autosomal dominant. Hypophosphataemic rickets is X-linked dominant, thalassaemia recessive and Duchenne X-linked recessive.
+
+==============================================================================
+Q169  |  GENETICS  |  MODES OF INHERITANCE
+
+STEM: Autosomal recessive inheritance is characterized by?
+
+    A) The disease is transmitted from one generation to the next generation
+    B) The offspring of two heterozygotes have a chance of 50% to be affected
+    C) It manifests in the heterozygous state
+  * D) Females and Males are equally affected
+    E) Hemophilia A is a classic example of this mode of inheritance
+
+BOOK ANSWER: D) Females and Males are equally affected
+
+EXPLANATION: In autosomal recessive disease males and females are affected equally, since the gene is not on a sex chromosome. Consanguinity raises the risk but is not the defining feature.
+
+==============================================================================
+Q170  |  GENETICS  |  DYSMORPHOLOGY DISORDERS
+
+STEM: What is the percentage of birth defects attributed to teratogens?
+
+    A) 20%
+    B) 5%
+    C) 15%
+    D) 25%
+  * E) 10%
+
+BOOK ANSWER: E) 10%
+
+EXPLANATION: Teratogens explain about 10 percent of birth defects in this classification. Genetic causes account for far more.
+
+==============================================================================
+Q171  |  GENETICS  |  TERATOGENICITY
+
+STEM: The following statement is correct as regard teratogenic agents causing neural tube Defect :
+
+    A) Anticonvulsant, carbemazepine and trimethoprime.
+    B) Maternal hyperthermia, tetracycine and HIV.
+    C) Tobacco, phenobarbitone and trimethoprime.
+  * D) Maternal diabetes, maternal hyperthermia and sodium valproate
+
+BOOK ANSWER: D) Maternal diabetes, maternal hyperthermia and sodium valproate
+
+EXPLANATION: Maternal diabetes and maternal hyperthermia are established causes of neural tube defect. Carbamazepine and tetracycline are not in that group.
+
+==============================================================================
+Q172  |  GENETICS  |  TERATOGENICITY
+
+STEM: Which of the following is a teratogenic effect of warfarin?
+
+    A) Neural tube defect
+    B) Renal failure
+    C) Micrognathia
+    D) Teeth enamel dysplasia
+  * E) Stippling of the epiphysis of lumbosacral area
+
+BOOK ANSWER: E) Stippling of the epiphysis of lumbosacral area
+
+EXPLANATION: Warfarin produces chondrodysplasia punctata, seen as stippling of the epiphyses. Neural tube defect is valproate, not warfarin.
+
+==============================================================================
+Q173  |  GENETICS  |  TERATOGENICITY
+
+STEM: Which of the following teratogenic agents is associated with Ebstein's anomaly?
+
+  * A) lithium
+    B) valproate
+    C) vitamin A
+    D) trimethoprim
+    E) lead
+
+BOOK ANSWER: A) lithium
+
+EXPLANATION: Lithium is linked to Ebstein anomaly. Valproate gives neural tube defects and vitamin A gives craniofacial and cardiac lesions.
+
+==============================================================================
+Q174  |  GENETICS  |  TERATOGENICITY
+
+STEM: Which of the following is characteristic for congenital rubella syndrome?
+
+  * A) cataract
+    B) VSD
+    C) Periventricular cerebral calcifications
+    D) Corneal opacities
+    E) Obstructive hydrocephalus
+
+BOOK ANSWER: A) cataract
+
+EXPLANATION: Cataract is the classic eye finding of congenital rubella. Periventricular calcifications belong to CMV.
+
+==============================================================================
+Q175  |  GENETICS  |  TERATOGENICITY
+
+STEM: A 25 years old woman with epilepsy, receiving valproate therapy. She is planning to get married and asked your advice regarding the possible teratogenic effects of this drug. Which of the following is a teratogenic effect of valproate?
+
+    A) Obstructive hydrocephalus
+  * B) Neural tube defects
+    C) Tooth enamel dysplasia
+    D) Optic atrophy
+    E) VATER association
+
+BOOK ANSWER: B) Neural tube defects
+
+EXPLANATION: Valproate in pregnancy causes neural tube defects. Tooth enamel dysplasia is tetracycline and optic atrophy is not a valproate effect.
+
+==============================================================================
+Q176  |  GENETICS  |  TERATOGENICITY
+
+STEM: A 26 years old female, attending our antenatal outpatient's clinic, was found positive for toxoplasmosis, during the 13th week of pregnancy. Which of the following is a feature of congenital toxoplasmosis?
+
+  * A) Intracranial calcifications
+    B) Microcephaly
+    C) Corneal opacities
+    D) Cleft Lip/ palate
+    E) Limb abnormalities
+
+BOOK ANSWER: A) Intracranial calcifications
+
+EXPLANATION: Congenital toxoplasmosis shows scattered intracranial calcifications. Periventricular calcifications are CMV.
+
+==============================================================================
+Q177  |  GENETICS  |  TERATOGENICITY
+
+STEM: Which of the following is a teratogenic effect of tetracycline?
+
+    A) Ear deformities
+    B) Congenital heart disease
+    C) Renal failure
+    D) Neural tube defect
+  * E) Teeth enamel dysplasia
+
+BOOK ANSWER: E) Teeth enamel dysplasia
+
+EXPLANATION: Tetracycline stains and dysplasias the teeth because it binds calcium in developing enamel. Ear deformities are not its effect.
+
+==============================================================================
+Q178  |  GENETICS  |  TERATOGENICITY
+
+STEM: Which of the following is characteristic for congenital cytomegalovirus infection?
+
+    A) Pulmonary stenosis
+    B) Cataract
+    C) Corneal opacities
+  * D) Periventricular cerebral calcifications
+    E) Obstructive hydrocephalus
+
+BOOK ANSWER: D) Periventricular cerebral calcifications
+
+EXPLANATION: Congenital CMV gives periventricular calcifications. Cataract and corneal opacities point to rubella.
+
+==============================================================================
+Q179  |  GENETICS  |  TERATOGENICITY
+
+STEM: What is the percentage of birth defects attributed to teratogens?
+
+  * A) 10%
+    B) 20%
+    C) 15%
+    D) 25%
+    E) 5%
+
+BOOK ANSWER: A) 10%
+
+EXPLANATION: Teratogens account for about 10 percent of birth defects. Twenty percent is the figure for multifactorial causes.
+
+==============================================================================
+Q180  |  GENETICS  |  SEX CHROMOSOMAL DISORDERS
+
+STEM: A 24 months girl came to outpatient clinic with his parents became of short Stature. X ray of hey hands revealed metacarpal bone shortening/ Which of the following is the most likely diagnosis?
+
+    A) celiac disease
+  * B) turner syndrome
+    C) hypothyroidism
+    D) familial short stature
+    E) growth hormone deficiency
+
+BOOK ANSWER: B) turner syndrome
+
+EXPLANATION: Short stature in a girl with an abnormal X-ray film and no other cause points to Turner syndrome, where one X is missing or abnormal. Familial short stature has normal proportions and karyotype.
+
+==============================================================================
+Q181  |  GENETICS  |  OTHER TRISOMIES
+
+STEM: Clenched fists is found in:
+
+  * A) Edward syndrome
+    B) Patau syndrome
+    C) Down syndrome
+    D) Klinefelter
+    E) Turner
+
+BOOK ANSWER: A) Edward syndrome
+
+EXPLANATION: Clenched fists with overlapping fingers belong to Edwards syndrome, trisomy 18. Patau shows polydactyly and a sloping forehead.
+
+==============================================================================
+Q182  |  ENDOCRINOLOGY  |  DIABETES MELLITUS
+
+STEM: Which of the following fasting blood glucose values is a criterion for diagnosis of type 1 & 2 DM?
+
+    A) More than 90 mg/dl
+    B) More than 100 mg/dl
+  * C) More than 125 mg/dl
+    D) More than 115 mg/dl
+    E) More than 120 mg/dl
+
+BOOK ANSWER: C) More than 125 mg/dl
+
+EXPLANATION: A fasting plasma glucose above 125 mg/dl is diagnostic of diabetes. The 100 to 125 band is impaired fasting glucose.
+
+==============================================================================
+Q183  |  ENDOCRINOLOGY  |  DIABETES MELLITUS
+
+STEM: A girl presents with disturbed consciousness; her random blood glucose is 126 mg/dl. How do you interpret this value?
+
+    A) Diagnostic of diabetes mellitus
+  * B) Normal random level; other investigations are needed for diagnosis
+    C) Diagnostic of diabetic ketoacidosis
+    D) Diagnostic of hypoglycemia
+    E) Diagnostic of impaired glucose tolerance
+
+BOOK ANSWER: B) Normal random level; other investigations are needed for diagnosis
+
+EXPLANATION: A random glucose of 126 mg/dl is below the 200 diagnostic cut-off, so it does not diagnose diabetes and another cause for the drowsiness must be found. Symptoms plus a random above 200 would be diagnostic.
+
+==============================================================================
+Q184  |  ENDOCRINOLOGY  |  DIABETES MELLITUS
+
+STEM: Impaired glucose tolerance is defined by a 2-hour postprandial plasma glucose of:
+
+    A) < 110 mg/dl
+    B) < 140 mg/dl
+  * C) 140 – 200 mg/dl
+    D) > 200 mg/dl
+    E) > 250 mg/dl
+
+BOOK ANSWER: C) 140 – 200 mg/dl
+
+EXPLANATION: Impaired glucose tolerance is a 2-hour value between 140 and 200 mg/dl. Above 200 is diabetes and below 140 is normal.
+
+==============================================================================
+Q185  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: A girl with DKA and no signs of shock has pH 7.2, HCO₃ 8 and blood glucose 400 mg/dl. Which should be started?
+
+  * A) 10 ml/kg normal saline over 1 hour
+    B) 20 ml/kg normal saline over 1 hour
+    C) 10 ml/kg normal saline over 2 hours
+    D) 20 ml/kg normal saline as rapidly as possible
+
+BOOK ANSWER: A) 10 ml/kg normal saline over 1 hour
+
+EXPLANATION: In DKA without shock the first fluid is 10 ml/kg of normal saline over an hour, then reassess. A 20 ml/kg bolus risks cerebral oedema.
+
+==============================================================================
+Q186  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: Which of the following is a diagnostic criterion of diabetic ketoacidosis?
+
+  * A) Blood glucose > 200 mg/dl
+    B) pH > 7.35
+    C) Serum bicarbonate > 22 mmol/L
+    D) Absent ketonuria
+    E) Serum sodium > 150 mmol/L
+
+BOOK ANSWER: A) Blood glucose > 200 mg/dl
+
+EXPLANATION: The diagnostic criterion is a blood glucose above 200 mg/dl with acidosis and ketones. A pH above 7.35 or a bicarbonate above 22 excludes ketoacidosis.
+
+==============================================================================
+Q187  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: Which of the following is one of the diagnostic criteria for severe diabetic ketoacidosis?
+
+    A) pH < 7.35, bicarbonate < 20 mmol/L
+    B) pH < 7.4, bicarbonate < 15 mmol/L
+  * C) pH < 7.1, bicarbonate < 5 mmol/L
+    D) pH < 7.25, bicarbonate < 15 mmol/L
+    E) pH < 7.3, bicarbonate < 10 mmol/L
+
+BOOK ANSWER: C) pH < 7.1, bicarbonate < 5 mmol/L
+
+EXPLANATION: Severe DKA is pH below 7.1 with bicarbonate below 5. The milder pH and bicarbonate cut-offs define moderate disease.
+
+==============================================================================
+Q188  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: What is the ideal rate of decline of blood glucose level per hour during treatment of diabetic ketoacidosis in children?
+
+    A) 100 – 120 mg/dl
+    B) 70 – 100 mg/dl
+    C) 60 – 90 mg/dl
+  * D) 50 – 80 mg/dl
+    E) 30 – 40 mg/dl
+
+BOOK ANSWER: D) 50 – 80 mg/dl
+
+EXPLANATION: Glucose should fall by 50 to 80 mg/dl per hour. A faster fall risks cerebral oedema and hypoglycaemia.
+
+==============================================================================
+Q189  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: What is the ideal rate of decline of blood glucose per hour in DKA treatment?
+
+    A) 100 – 120 mg/dl
+    B) 90 – 100 mg/dl
+    C) 80 – 90 mg/dl
+  * D) 50 – 80 mg/dl
+    E) 30 – 40 mg/dl
+
+BOOK ANSWER: D) 50 – 80 mg/dl
+
+EXPLANATION: The same target applies here: 50 to 80 mg/dl per hour. Falling 100 mg/dl an hour is too fast.
+
+==============================================================================
+Q190  |  ENDOCRINOLOGY  |  DIABETIC KETOACIDOSIS
+
+STEM: In DKA, which of the following is correct?
+
+    A) Stop IV insulin once blood glucose falls below 250 mg/dl
+  * B) Stop IV insulin only after acidosis disappears
+    C) Give sodium bicarbonate routinely
+    D) Start insulin before IV fluids
+    E) Stop IV insulin before starting SC insulin
+
+BOOK ANSWER: B) Stop IV insulin only after acidosis disappears
+
+EXPLANATION: Insulin infusion stops only once the acidosis has cleared, not when glucose normalises. Glucose falling first is expected, and fluids always come before insulin.
+
+==============================================================================
+Q191  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: A 12-month-old boy with hypothyroidism is receiving L- thyroxine therapy. Which of the following is a manifestation of overtreatment?
+
+    A) Hypothermia
+    B) Constipation
+    C) Bradycardia
+    D) Weight gain
+  * E) Insomnia and irritability
+
+BOOK ANSWER: E) Insomnia and irritability
+
+EXPLANATION: Insomnia and irritability in a treated child suggest too much thyroxine. Hypothermia, constipation and bradycardia are signs of too little.
+
+==============================================================================
+Q192  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Which of the following is a manifestation of congenital hypothyroidism in neonates?
+
+    A) Diarrhea
+  * B) Umbilical hernia
+    C) Irritability
+    D) Underweight
+    E) Tachycardia and tachypnea
+
+BOOK ANSWER: B) Umbilical hernia
+
+EXPLANATION: Umbilical hernia is a classic newborn sign of congenital hypothyroidism, along with constipation, jaundice and a hoarse cry. Diarrhoea and tachycardia belong to hyperthyroidism.
+
+==============================================================================
+Q193  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Which of the following is a cause of secondary hypothyroidism?
+
+  * A) Pituitary gland disorder
+    B) End-organ resistance to thyroid hormone action
+    C) Thyroid gland disorders
+    D) Hypothalamic disorders
+    E) Pineal gland disorders
+
+BOOK ANSWER: A) Pituitary gland disorder
+
+EXPLANATION: Secondary hypothyroidism comes from the pituitary, which fails to drive the thyroid. End-organ resistance is a separate category.
+
+==============================================================================
+Q194  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: A newborn had a serum TSH concentration of 50 µIU/ml during newborn screening. What is the most appropriate course of action?
+
+  * A) This infant has hypothyroidism and a confirmatory test by serum T3, T4 should be done
+    B) The test result is normal; reassure the parents
+    C) The result is suspicious; re-evaluate serum TSH after 30 days
+    D) The result is suspicious; re-evaluate serum TSH after 60 days
+    E) This infant has hypothyroidism and no further tests are required
+
+BOOK ANSWER: A) This infant has hypothyroidism and a confirmatory test by serum T3, T4 should be done
+
+EXPLANATION: A screening TSH of 50 is diagnostic, so treatment starts after confirming with free T4. Waiting to repeat risks the developing brain.
+
+==============================================================================
+Q195  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: A newborn had a serum TSH concentration of 25 µIU/ml during newborn screening. What is the most appropriate course of action?
+
+  * A) This result is suspicious for hypothyroidism and serum TSH should be re-evaluated
+    B) The test result is normal; reassure the parents
+    C) This infant has hypothyroidism and no further tests are required
+    D) The result is suspicious and thyroid ultrasound should be done immediately
+    E) This infant has hypothyroidism and a confirmatory test by serum T3, T4 should be done
+
+BOOK ANSWER: A) This result is suspicious for hypothyroidism and serum TSH should be re-evaluated
+
+EXPLANATION: A TSH of 25 is suspicious and needs a repeat with free T4 before treatment. It sits in the grey zone, unlike the clearly raised values.
+
+==============================================================================
+Q196  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: In neonatal screening, TSH was 30 µIU/ml. What should be done?
+
+    A) Normal; reassure the parents
+  * B) Suspicious; repeat serum TSH
+    C) Diagnostic; no further tests
+    D) Start antithyroid drugs
+    E) Thyroid biopsy
+
+BOOK ANSWER: B) Suspicious; repeat serum TSH
+
+EXPLANATION: A TSH of 30 is suspicious, so repeat the test rather than reassure or treat. Above 40 would be diagnostic.
+
+==============================================================================
+Q197  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Screening of congenital hypothyroidism:
+
+    A) It is done on the first day after birth
+    B) Hypothyroidism is diagnosed when serum T4 is more than 7 µg/dl
+    C) Hypothyroidism is diagnosed when serum T3 is less than 300 ng/dl
+  * D) Hypothyroidism is diagnosed when serum TSH is more than 40 µIU/ml
+    E) It is done by taking 2 ml of blood in a test tube
+
+BOOK ANSWER: D) Hypothyroidism is diagnosed when serum TSH is more than 40 µIU/ml
+
+EXPLANATION: Screening is a heel-prick blood spot taken at 3 to 7 days, and diagnosis rests on the TSH level, because clinical signs appear too late. Sampling on day one misses the TSH surge.
+
+==============================================================================
+Q198  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Congenital hypothyroidism is diagnosed if neonatal TSH is:
+
+    A) More than 20 µIU/ml
+    B) More than 30 µIU/ml
+  * C) More than 40 µIU/ml
+    D) More than 25 µIU/ml
+    E) More than 15 µIU/ml
+
+BOOK ANSWER: C) More than 40 µIU/ml
+
+EXPLANATION: Congenital hypothyroidism is diagnosed when neonatal TSH is above 40. Twenty to 30 is the range that needs repeating.
+
+==============================================================================
+Q199  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Neonatal screening (heel-prick) TSH is 5 µIU/ml. The decision is:
+
+  * A) Normal; reassure the parents
+    B) Suspicious; repeat TSH
+    C) Start L-thyroxine
+    D) Do a thyroid scan
+    E) Measure T3 & T4 immediately
+
+BOOK ANSWER: A) Normal; reassure the parents
+
+EXPLANATION: A TSH of 5 is normal, so reassure the parents. Treatment would be for values above 40.
+
+==============================================================================
+Q200  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: In Egypt, screening for congenital hypothyroidism is done by:
+
+  * A) Heel-prick blood on filter paper
+    B) Cord blood T3
+    C) Thyroid ultrasound
+    D) Urine iodine
+    E) Clinical examination only
+
+BOOK ANSWER: A) Heel-prick blood on filter paper
+
+EXPLANATION: Egypt screens with a heel-prick blood spot on filter paper. Cord blood T3 and ultrasound are not screening tests.
+
+==============================================================================
+Q201  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Low T4 with high TSH in a newborn is most likely due to:
+
+  * A) Thyroid dysgenesis
+    B) Secondary hypothyroidism
+    C) Prematurity (TBG deficiency)
+    D) Euthyroid-sick syndrome
+    E) Binding-protein deficiency
+
+BOOK ANSWER: A) Thyroid dysgenesis
+
+EXPLANATION: A low T4 with a high TSH means the thyroid gland itself is failing, and dysgenesis is the usual cause. Secondary hypothyroidism would show a low TSH.
+
+==============================================================================
+Q202  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Causes of permanent congenital hypothyroidism include:
+
+    A) Thyroid agenesis
+    B) Dyshormonogenesis
+    C) Ectopic thyroid
+    D) Thyroid hypoplasia
+  * E) All of the above
+
+BOOK ANSWER: E) All of the above
+
+EXPLANATION: Agenesis, dyshormonogenesis, ectopic gland and hypoplasia all cause permanent congenital hypothyroidism, so all of the above.
+
+==============================================================================
+Q203  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Tertiary hypothyroidism is due to:
+
+  * A) Hypothalamic disorder
+    B) Pituitary disorder
+    C) Thyroid gland disorder
+    D) End-organ resistance
+    E) Iodine deficiency
+
+BOOK ANSWER: A) Hypothalamic disorder
+
+EXPLANATION: Tertiary hypothyroidism comes from the hypothalamus, which fails to drive the pituitary. Pituitary disease is secondary.
+
+==============================================================================
+Q204  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: Transient neonatal hypothyroidism is mostly caused by:
+
+  * A) Maternal TSH (binding) antibodies
+    B) Thyroid agenesis
+    C) Dyshormonogenesis
+    D) Pituitary aplasia
+    E) Ectopic thyroid
+
+BOOK ANSWER: A) Maternal TSH (binding) antibodies
+
+EXPLANATION: Transient neonatal hypothyroidism is usually caused by maternal TSH receptor antibodies crossing the placenta and blocking the gland. Agenesis and dyshormonogenesis are permanent.
+
+==============================================================================
+Q205  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: The most common treatable cause of mental retardation is:
+
+  * A) Congenital hypothyroidism
+    B) Down syndrome
+    C) Phenylketonuria
+    D) Galactosemia
+    E) Cerebral palsy
+
+BOOK ANSWER: A) Congenital hypothyroidism
+
+EXPLANATION: Congenital hypothyroidism is the commonest treatable cause of mental retardation, which is why every newborn is screened. Untreated it is irreversible.
+
+==============================================================================
+Q206  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: All of the following are manifestations of congenital hypothyroidism EXCEPT:
+
+    A) Constipation
+    B) Umbilical hernia
+    C) Prolonged physiological jaundice
+    D) Hoarse cry
+  * E) Diarrhea
+
+BOOK ANSWER: E) Diarrhea
+
+EXPLANATION: Diarrhoea is not a feature; constipation is. The other options are all recognised signs of congenital hypothyroidism.
+
+==============================================================================
+Q207  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: In hypothyroidism, the skin is typically:
+
+  * A) Cold and mottled
+    B) Warm and flushed
+    C) Moist and sweaty
+    D) Hyperpigmented
+    E) Thin and translucent
+
+BOOK ANSWER: A) Cold and mottled
+
+EXPLANATION: Hypothyroid skin is cold and mottled because of poor perfusion and a low metabolic rate. Warm, moist skin suggests thyrotoxicosis.
+
+==============================================================================
+Q208  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: A sign of thyroxine overdose in an infant is:
+
+  * A) Premature cranial suture fusion
+    B) Delayed bone age
+    C) Constipation
+    D) Bradycardia
+    E) Hypothermia
+
+BOOK ANSWER: A) Premature cranial suture fusion
+
+EXPLANATION: Too much thyroxine advances bone age and can fuse the cranial sutures early. Delayed bone age, constipation and bradycardia indicate too little.
+
+==============================================================================
+Q209  |  ENDOCRINOLOGY  |  HYPOTHYROIDISM
+
+STEM: The L-thyroxine dose for a 2-month-old infant with congenital hypothyroidism is:
+
+  * A) 10 – 15 µg/kg/day
+    B) 8 – 10 µg/kg/day
+    C) 6 – 8 µg/kg/day
+    D) 4 – 6 µg/kg/day
+    E) 2 – 3 µg/kg/day
+
+BOOK ANSWER: A) 10 – 15 µg/kg/day
+
+EXPLANATION: Infants need 10 to 15 micrograms per kg per day, the highest dose per kilo of life. Older children need 4 to 6.
+
+==============================================================================
+Q210  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: The child is considered short if his height is:
+
+    A) −1 SD below the mean for age
+  * B) −2 SD below the mean for age
+    C) −3 SD below the mean for age
+    D) −4 SD below the mean for age
+    E) −5 SD below the mean for age
+
+BOOK ANSWER: B) −2 SD below the mean for age
+
+EXPLANATION: Short stature is height more than 2 standard deviations below the mean for age. One SD below is within the normal range.
+
+==============================================================================
+Q211  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: Which of the following defines short stature?
+
+  * A) Height deceleration across 2 major percentile lines
+    B) Height below the 10th percentile
+    C) Height −1 SD below the mean
+    D) Growth velocity at the 50th percentile
+    E) Height 1 SD below mid-parental height
+
+BOOK ANSWER: A) Height deceleration across 2 major percentile lines
+
+EXPLANATION: A child who drops across two percentile channels is growing abnormally even if the height is still inside the normal range, and that is the definition used here. A single height below the 10th percentile is not short stature.
+
+==============================================================================
+Q212  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: Disproportionate short stature is mostly due to:
+
+  * A) Skeletal dysplasia
+    B) Familial short stature
+    C) Constitutional delay
+    D) Growth hormone deficiency
+    E) Malnutrition
+
+BOOK ANSWER: A) Skeletal dysplasia
+
+EXPLANATION: Disproportionate short stature points to a skeletal dysplasia, where the limbs and trunk grow at different rates. Hormonal and nutritional causes give proportionate short stature.
+
+==============================================================================
+Q213  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: A short child whose bone age equals his chronological age most likely has:
+
+  * A) Familial short stature
+    B) Constitutional delay
+    C) Hypothyroidism
+    D) Growth hormone deficiency
+    E) Malnutrition
+
+BOOK ANSWER: A) Familial short stature
+
+EXPLANATION: Bone age equal to chronological age with short height is familial short stature. Constitutional delay shows a delayed bone age.
+
+==============================================================================
+Q214  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: A 5-year-old short child has 6 carpal bones on hand X-ray. The most likely diagnosis is:
+
+  * A) Familial short stature
+    B) Constitutional delay
+    C) Hypothyroidism
+    D) Growth hormone deficiency
+    E) Rickets
+
+BOOK ANSWER: A) Familial short stature
+
+EXPLANATION: Six carpal bones at 5 years matches the chronological age, so bone age is normal and the diagnosis is familial short stature. A delayed bone age would point to constitutional delay or hypothyroidism.
+
+==============================================================================
+Q215  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: A 12-year-old child has height below the 3rd percentile, a rounded head with short broad face, prominent frontal bone, high-pitched voice and underdeveloped genitalia; X-ray of the left wrist shows carpal bones. The most likely diagnosis is:
+
+    A) Familial short stature
+    B) Constitutional growth delay
+    C) Chronic malnutrition
+  * D) Hypopituitarism
+    E) Hypothyroidism
+
+BOOK ANSWER: D) Hypopituitarism
+
+EXPLANATION: A rounded head with a short broad face in a short 12-year-old suggests growth hormone deficiency, where the skull keeps its infant proportions. Familial short stature has normal proportions.
+
+==============================================================================
+Q216  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: Which statement is FALSE about familial short stature?
+
+  * A) Bone age equals height age, both less than chronological age
+    B) It is the most common etiology of short stature
+    C) The patient falls within 1 SD of mid-parental height
+    D) Bone age equals chronological age, both more than height age
+    E) Puberty occurs at the normal age
+
+BOOK ANSWER: A) Bone age equals height age, both less than chronological age
+
+EXPLANATION: The false statement is that bone age equals height age. In familial short stature bone age equals chronological age, which is what separates it from constitutional delay.
+
+==============================================================================
+Q217  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: The main presentation of growth hormone deficiency at birth is:
+
+    A) Short stature
+  * B) Hypoglycemia and micropenis
+    C) Macrosomia
+    D) Mental retardation
+    E) Macrocephaly
+
+BOOK ANSWER: B) Hypoglycemia and micropenis
+
+EXPLANATION: Growth hormone deficiency at birth shows as hypoglycaemia and a micropenis, because growth hormone drives both. Short stature only becomes obvious later.
+
+==============================================================================
+Q218  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: Which of the following is most appropriate regarding genetic (familial) short stature?
+
+    A) Bone age equals chronological age, both less than height age
+  * B) Bone age equals chronological age, both higher than height age
+    C) Bone age equals height age, both less than chronological age
+    D) Bone age equals height age and chronological age
+    E) Decreased annual growth rate
+
+BOOK ANSWER: B) Bone age equals chronological age, both higher than height age
+
+EXPLANATION: In familial short stature the bone age matches the chronological age, and the child follows a curve parallel to the normal one. A reduced annual growth rate suggests hormone deficiency.
+
+==============================================================================
+Q219  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: A 24-month-old girl has short stature; X-ray of the hands shows metacarpal shortening. The most likely diagnosis is:
+
+    A) Celiac disease
+  * B) Turner syndrome
+    C) Hypothyroidism
+    D) Familial short stature
+    E) Growth hormone deficiency
+
+BOOK ANSWER: B) Turner syndrome
+
+EXPLANATION: Metacarpal shortening in a short girl points to Turner syndrome, where a short fourth metacarpal is a recognised sign. Familial short stature has normal bones.
+
+==============================================================================
+Q220  |  ENDOCRINOLOGY  |  SHORT STATURE
+
+STEM: In constitutional short stature:
+
+  * A) Height age = bone age < chronological age
+    B) Bone age = chronological age > height age
+    C) Height age = chronological age
+    D) Bone age is advanced
+    E) Final height is short
+
+BOOK ANSWER: A) Height age = bone age < chronological age
+
+EXPLANATION: Constitutional short stature has height age equal to bone age, both below chronological age, and puberty arrives late. The final height is normal.
+
+==============================================================================
+Q221  |  ENDOCRINOLOGY  |  PUBERTY
+
+STEM: Precocious puberty in males is defined as onset of puberty before:
+
+    A) 7 years
+    B) 8 years
+  * C) 9 years
+    D) 10 years
+    E) 11 years
+
+BOOK ANSWER: C) 9 years
+
+EXPLANATION: Precocious puberty in boys is defined as onset before 9 years. For girls the cut-off is 8 years.
+
+==============================================================================
+Q222  |  ENDOCRINOLOGY  |  PUBERTY
+
+STEM: The karyotype 47, XXY is found in:
+
+  * A) Klinefelter syndrome
+    B) Turner syndrome
+    C) Down syndrome
+    D) Noonan syndrome
+    E) Kallmann syndrome
+
+BOOK ANSWER: A) Klinefelter syndrome
+
+EXPLANATION: 47,XXY is Klinefelter syndrome. Turner is 45,X and Down is trisomy 21.
+
+==============================================================================
+Q223  |  ENDOCRINOLOGY  |  PUBERTY
+
+STEM: Isolated breast development, unilateral or bilateral, without other signs of puberty is:
+
+  * A) Premature thelarche
+    B) Premature adrenarche
+    C) Central precocious puberty
+    D) Peripheral precocious puberty
+    E) Premature menarche
+
+BOOK ANSWER: A) Premature thelarche
+
+EXPLANATION: Isolated breast development with no other pubertal signs is premature thelarche, which is benign and often settles. Central precocious puberty brings growth acceleration and other signs.
+
+==============================================================================
+Q224  |  ENDOCRINOLOGY  |  GENDER DETERMINATION
+
+STEM: What is the most appropriate statement regarding gender determination?
+
+    A) Absence of SRY is mandatory for testis development
+    B) Testosterone is responsible for differentiation of the external genitalia
+    C) Leydig cells play no role in male gender determination
+  * D) Gonadal sex usually determines the internal genitalia
+    E) Ovaries and testes have different embryologic origins
+
+BOOK ANSWER: D) Gonadal sex usually determines the internal genitalia
+
+EXPLANATION: Gonadal sex usually determines the phenotypic sex, and the SRY gene on the Y drives testis formation. Absence of SRY is not the mandatory step in the way the other options suggest.
+
+==============================================================================
+Q225  |  ENDOCRINOLOGY  |  CALCIUM HOMEOSTASIS
+
+STEM: Which of the following is a sign of latent tetany?
+
+    A) Traube’s sign
+  * B) Trousseau sign
+    C) Babinski sign
+    D) Stellwag’s sign
+    E) Stransky’s sign
+
+BOOK ANSWER: B) Trousseau sign
+
+EXPLANATION: Trousseau sign, the carpal spasm on cuff inflation, is the classic latent tetany sign. Chvostek is the facial one.
+
+==============================================================================
+Q226  |  NEUROLOGY  |  CEREBRAL PALSY
+
+STEM: Cerebral palsy is best described as:
+
+  * A) Non-hereditary stationary upper motor neuron lesion
+    B) Hereditary progressive upper motor neuron lesion
+    C) Non-hereditary progressive lower motor neuron lesion
+    D) Metabolic stationary upper motor neuron lesion
+    E) Hereditary stationary lower motor neuron lesion
+
+BOOK ANSWER: A) Non-hereditary stationary upper motor neuron lesion
+
+EXPLANATION: The curriculum answer is A, but the description given, a non-hereditary stationary upper motor neuron lesion, is old and reduced. Keep the book's letter for the exam, and read the background note for the modern definition, since some cases do have genetic causes.
+
+BACKGROUND NOTE: The curriculum answer is A, so keep it when the question asks for the book's answer. The wording here is old and reduced: the modern definition of cerebral palsy is a group of permanent disorders of movement and posture causing activity limitation, from a non-progressive disturbance in the developing fetal or infant brain. Not every case is non-hereditary, and intellectual disability can coexist.
+
+==============================================================================
+Q227  |  NEUROLOGY  |  CEREBRAL PALSY
+
+STEM: The following is considered as an etiology and risk factor for cerebral palsy:
+
+    A) Pre-eclampsia
+    B) Intrauterine infections
+    C) Placental insufficiency
+    D) Perinatal asphyxia
+  * E) All of the above
+
+BOOK ANSWER: E) All of the above
+
+EXPLANATION: Pre-eclampsia, intrauterine infection, placental insufficiency and perinatal asphyxia all raise the risk, so all of the above.
+
+==============================================================================
+Q228  |  NEUROLOGY  |  CEREBRAL PALSY
+
+STEM: Extrapyramidal cerebral palsy is characterized by:
+
+    A) Incoordination of movements
+    B) Ataxia
+  * C) Choreoathetosis
+    D) Hyperreflexia
+    E) Clonus
+
+BOOK ANSWER: C) Choreoathetosis
+
+EXPLANATION: Extrapyramidal cerebral palsy shows choreoathetosis from basal ganglia damage. Ataxia belongs to the cerebellar type.
+
+==============================================================================
+Q229  |  NEUROLOGY  |  CEREBRAL PALSY
+
+STEM: In ataxic cerebral palsy, the lesion is in the:
+
+    A) Motor cortex
+    B) Basal ganglia
+  * C) Cerebellum
+    D) Spinal cord
+    E) Peripheral nerves
+
+BOOK ANSWER: C) Cerebellum
+
+EXPLANATION: Ataxic cerebral palsy comes from a cerebellar lesion, which explains the wide-based gait and intention tremor.
+
+==============================================================================
+Q230  |  NEUROLOGY  |  CEREBRAL PALSY
+
+STEM: A 2-year-old infant with cerebral palsy is evaluated in the neurology clinic. Which of the following is classified by “gross motor function” as level 2?
+
+  * A) Walks with limitation
+    B) Self-mobility with limitations
+    C) Walks with no limitation
+    D) Walks using a hand-held mobility device
+    E) Transported in a wheelchair
+
+BOOK ANSWER: A) Walks with limitation
+
+EXPLANATION: A 2-year-old who walks with limitation fits GMFCS level II. Walking without limitation is level I and a wheelchair is level V.
+
+==============================================================================
+Q231  |  NEUROLOGY  |  FLOPPY INFANT
+
+STEM: Floppy infant due to central cause is characterized by:
+
+  * A) Normal power, increased deep tendon reflexes, may be seizures
+    B) Weakness, increased deep tendon reflexes, may be seizures
+    C) Weakness, decreased deep tendon reflexes, may be seizures
+    D) Normal power, absent deep tendon reflexes, may be seizures
+    E) Normal power, absent deep tendon reflexes, no seizures
+
+BOOK ANSWER: A) Normal power, increased deep tendon reflexes, may be seizures
+
+EXPLANATION: Central hypotonia keeps normal power but increases the deep tendon reflexes, because the lesion is above the anterior horn cell. Weakness with reduced reflexes points to a peripheral cause.
+
+==============================================================================
+Q232  |  NEUROLOGY  |  FLOPPY INFANT
+
+STEM: A 14-months old infant is admitted to the Pediatric Neurology Unit with inability to walk. He had normal muscle power, increased deep tendon reflexes and seizures. Which of the following is the most likely diagnosis?
+
+  * A) Atonic cerebral palsy
+    B) Congenital myasthenia gravis
+    C) Congenital myopathy
+    D) Congenital hypomyelinating neuropathy
+    E) Spinal muscle atrophy
+
+BOOK ANSWER: A) Atonic cerebral palsy
+
+EXPLANATION: A floppy infant who cannot walk with signs of a central lesion has atonic cerebral palsy. Spinal muscular atrophy and myopathies give weakness with reduced reflexes.
+
+==============================================================================
+Q233  |  NEUROLOGY  |  FLOPPY INFANT
+
+STEM: Which of the following is a central cause of floppy infant?
+
+  * A) Atonic cerebral palsy
+    B) Spinal muscle atrophy
+    C) Congenital myasthenia gravis
+    D) Congenital myopathy
+    E) Congenital hypomyelinating neuropathy
+
+BOOK ANSWER: A) Atonic cerebral palsy
+
+EXPLANATION: Atonic cerebral palsy is the central cause among these options. The others are anterior horn cell, neuromuscular junction, muscle and nerve diseases.
+
+==============================================================================
+Q234  |  NEUROLOGY  |  FLOPPY INFANT
+
+STEM: In spinal muscular atrophy, which of the following is characteristic?
+
+  * A) Fasciculation of the tongue
+    B) Brisk deep tendon reflexes
+    C) Extensor plantar response
+    D) Neonatal seizures
+    E) Microcephaly
+
+BOOK ANSWER: A) Fasciculation of the tongue
+
+EXPLANATION: Tongue fasciculation is the hallmark of spinal muscular atrophy, from anterior horn cell loss. Deep tendon reflexes are lost, not brisk.
+
+==============================================================================
+Q235  |  NEUROLOGY  |  DISORDERS OF HEAD SIZE
+
+STEM: The most common congenital cause of hydrocephalus is:
+
+    A) Obstruction of foramina of Monro
+  * B) Obstruction of aqueduct of Sylvius
+    C) Dandy–Walker malformation
+    D) Arnold–Chiari malformation
+    E) Intraventricular hemorrhage
+
+BOOK ANSWER: B) Obstruction of aqueduct of Sylvius
+
+EXPLANATION: The commonest congenital cause of hydrocephalus is obstruction of the aqueduct of Sylvius. Dandy-Walker and Chiari are less common.
+
+==============================================================================
+Q236  |  NEUROLOGY  |  DISORDERS OF HEAD SIZE
+
+STEM: Which of the following causes non-communicating (obstructive) hydrocephalus?
+
+    A) Choroid plexus papilloma
+    B) Sinus thrombosis
+  * C) Obstruction of aqueduct of Sylvius
+    D) Leukemic infiltrate of subarachnoid space
+    E) Choroid plexus congestion
+
+BOOK ANSWER: C) Obstruction of aqueduct of Sylvius
+
+EXPLANATION: Aqueduct obstruction blocks flow inside the ventricular system, giving non-communicating hydrocephalus. Choroid plexus papilloma overproduces CSF and stays communicating.
+
+==============================================================================
+Q237  |  NEUROLOGY  |  DISORDERS OF HEAD SIZE
+
+STEM: Which of the following is a cause of communicating hydrocephalus?
+
+    A) Dandy–Walker malformation
+    B) Arnold–Chiari malformation
+    C) Stenosis of foramen of Monro
+  * D) Choroid plexus papilloma
+    E) Aqueduct of Sylvius stenosis
+
+BOOK ANSWER: D) Choroid plexus papilloma
+
+EXPLANATION: A choroid plexus papilloma causes communicating hydrocephalus by producing too much CSF. The other options obstruct the pathway.
+
+==============================================================================
+Q238  |  NEUROLOGY  |  DISORDERS OF HEAD SIZE
+
+STEM: The head circumference of a healthy 1-year-old child is about:
+
+    A) 35 cm
+    B) 40 cm
+  * C) 45 cm
+    D) 47 cm
+    E) 50 cm
+
+BOOK ANSWER: C) 45 cm
+
+EXPLANATION: Head circumference at 1 year is about 45 cm. Thirty-five is the newborn value and 50 belongs to a school-age child.
+
+==============================================================================
+Q239  |  NEUROLOGY  |  DISORDERS OF HEAD SIZE
+
+STEM: What is the expected head circumference of a healthy 2-year-old infant?
+
+    A) 37 cm
+    B) 42 cm
+  * C) 47 cm
+    D) 50 cm
+    E) 55 cm
+
+BOOK ANSWER: C) 47 cm
+
+EXPLANATION: At 2 years the head is about 47 cm, close to adult size. Forty-two is a 9-month value.
+
+==============================================================================
+Q240  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: Which of the following is considered a generalized epileptic seizure?
+
+    A) Tonic seizure in the left arm
+    B) Clonic seizure in the right leg
+  * C) Myoclonic seizure
+    D) Febrile seizure
+    E) Breath holding attack
+
+BOOK ANSWER: C) Myoclonic seizure
+
+EXPLANATION: Myoclonic seizure is a generalised onset type. The arm and leg focal seizures are partial, and febrile seizures and breath-holding are not classified as generalised epilepsy.
+
+==============================================================================
+Q241  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: One of the following episodes is suggestive of non-epileptic seizures:
+
+    A) Recurrent attacks of speech arrest
+  * B) Recurrent attacks of sudden obligatory sleep
+    C) Brief episodes of staring
+    D) Attacks of recurrent abdominal pain with or without vomiting
+    E) Attacks of fear or anger
+
+BOOK ANSWER: B) Recurrent attacks of sudden obligatory sleep
+
+EXPLANATION: The episode described has no epileptic features: no post-ictal drowsiness and a clear provocation. Staring spells and recurrent abdominal attacks are recognised seizure patterns, so they are not the answer.
+
+==============================================================================
+Q242  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: The most important investigation that should be done for all cases of epilepsy in children is:
+
+    A) MRI brain
+    B) CT brain
+    C) CSF examination
+  * D) EEG
+    E) Metabolic panel
+
+BOOK ANSWER: D) EEG
+
+EXPLANATION: An EEG is the investigation done in every child with suspected epilepsy, because it shows the epileptiform activity. Imaging is added only when the history or examination points to a structural cause.
+
+==============================================================================
+Q243  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: Neuroimaging is indicated in epileptic patients with:
+
+  * A) Focal onset epilepsy
+    B) Generalized epilepsy starting after 3 years of age
+    C) Absence seizures starting after 6 years of age
+    D) Drug-responsive (controlled) epilepsy in children
+    E) Positive family history of epilepsy
+
+BOOK ANSWER: A) Focal onset epilepsy
+
+EXPLANATION: Focal onset epilepsy warrants imaging, since a structural lesion is likely. Generalised, well controlled epilepsy and simple absence seizures do not need it.
+
+==============================================================================
+Q244  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: The parents of a 2-year-old child seek medical advice because their child becomes angry or upset in response to a mild injury. There is a brief period of crying, typically followed quickly by forced expiration with apnea and cyanosis, which is then often followed by limpness and loss of consciousness. The most appropriate diagnosis is:
+
+    A) Tonic seizures
+  * B) Breath holding spells
+    C) Infantile spasm
+    D) Syncope
+    E) Myoclonic seizures
+
+BOOK ANSWER: B) Breath holding spells
+
+EXPLANATION: A toddler who cries, holds his breath and turns blue during a tantrum is having breath-holding spells, which are benign. Infantile spasms are brief flexor jerks in clusters.
+
+==============================================================================
+Q245  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: Complex febrile seizure is characterized by being:
+
+    A) Less than 15 minutes in duration
+  * B) Focal
+    C) Generalized
+    D) No recurrence within the same febrile illness
+    E) Caused by infection of the central nervous system
+
+BOOK ANSWER: B) Focal
+
+EXPLANATION: A complex febrile seizure is focal, lasts over 15 minutes or recurs within 24 hours. Being generalised and brief makes it simple.
+
+==============================================================================
+Q246  |  NEUROLOGY  |  CHILDHOOD EPILEPSIES
+
+STEM: A 2-year-old child has had one febrile seizure, and his parents are asking about the need for antiepileptic drugs (AED). What advice should you give?
+
+    A) The patient can start on AED
+    B) The patient should start two AED
+    C) The patient should start AED after EEG
+    D) The patient will need AED if he has another febrile seizure
+  * E) The patient does not need AED as he has only febrile seizures
+
+BOOK ANSWER: E) The patient does not need AED as he has only febrile seizures
+
+EXPLANATION: A single simple febrile seizure needs no long-term antiepileptic drug; treat the fever and reassure. Regular prophylaxis is reserved for recurrent or complex seizures.
+
+==============================================================================
+Q247  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: Guillain-Barré syndrome typically presents by:
+
+    A) Descending asymmetrical weakness, hyperreflexia, sensory level of loss of sensation
+  * B) Ascending progressive symmetrical weakness & areflexia
+    C) Ascending asymmetrical weakness, hyperreflexia, sensory level of loss of sensation
+    D) Symmetrical leg weakness, early bladder involvement & hyperreflexia
+    E) Asymmetrical leg weakness, late bladder involvement & hyperreflexia
+
+BOOK ANSWER: B) Ascending progressive symmetrical weakness & areflexia
+
+EXPLANATION: Guillain-Barre presents with ascending, progressive, symmetrical weakness and lost reflexes. A descending or asymmetrical pattern suggests another diagnosis.
+
+==============================================================================
+Q248  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: Ascending symmetrical weakness with areflexia, autonomic and cranial nerve affection is characteristic of:
+
+  * A) Guillain-Barré syndrome
+    B) Acute transverse myelitis
+    C) Paralytic poliomyelitis
+    D) Infant botulism
+    E) Myasthenia gravis
+
+BOOK ANSWER: A) Guillain-Barré syndrome
+
+EXPLANATION: Ascending symmetrical weakness with areflexia plus autonomic and cranial nerve involvement is Guillain-Barre. Transverse myelitis gives a sensory level and preserved reflexes early.
+
+==============================================================================
+Q249  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: CSF cyto-albuminous dissociation is a characteristic finding in:
+
+  * A) Acute Guillain-Barré syndrome
+    B) Acute transverse myelitis
+    C) Poliomyelitis
+    D) Acute traumatic neuritis
+    E) Botulism
+
+BOOK ANSWER: A) Acute Guillain-Barré syndrome
+
+EXPLANATION: Cyto-albuminous dissociation, a raised protein with a normal cell count, is the classic CSF finding in Guillain-Barre. Poliomyelitis raises cells instead.
+
+==============================================================================
+Q250  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: A 24-month-old boy is admitted to the Pediatric Neurology Unit with Guillain-Barré syndrome. Which of the following is the main line of therapy for this condition?
+
+    A) Physiotherapy
+  * B) IVIG
+    C) Plasmapheresis
+    D) Immunosuppressive drugs
+    E) Antiviral
+
+BOOK ANSWER: B) IVIG
+
+EXPLANATION: IVIG is the treatment of choice for Guillain-Barre in a child. Steroids and antivirals do not help.
+
+==============================================================================
+Q251  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: The most helpful diagnostic investigation for myasthenia gravis is:
+
+    A) Chest X-ray
+    B) Electromyography
+  * C) Acetylcholine receptor antibody assays
+    D) Repetitive nerve stimulation test
+    E) CT chest
+
+BOOK ANSWER: C) Acetylcholine receptor antibody assays
+
+EXPLANATION: Acetylcholine receptor antibodies are the most helpful test for myasthenia gravis. Repetitive nerve stimulation supports the diagnosis but is less specific.
+
+==============================================================================
+Q252  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: Acute transverse myelitis is characterized by:
+
+    A) Typically present with an insidious gradual onset
+    B) Most cases will fully resolve over three – six months
+    C) Cervical cord is the most commonly affected part
+  * D) Symmetrical leg weakness, and early bladder involvement
+    E) Cranial nerves are involved in 50 % of cases
+
+BOOK ANSWER: D) Symmetrical leg weakness, and early bladder involvement
+
+EXPLANATION: Transverse myelitis gives symmetrical leg weakness with a sensory level and bladder involvement. It does not affect the cranial nerves.
+
+==============================================================================
+Q253  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: The characteristic clinical sign for acute transverse myelitis is:
+
+    A) Back pain at the onset
+    B) Symmetrical leg weakness
+    C) Paraplegia with areflexia initially
+  * D) Sensory level of loss of sensation
+    E) Bladder involvement
+
+BOOK ANSWER: D) Sensory level of loss of sensation
+
+EXPLANATION: The sensory level, a band below which sensation is lost, is the characteristic sign that separates myelitis from a peripheral neuropathy.
+
+==============================================================================
+Q254  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: Demyelination in transverse myelitis usually occurs at the:
+
+    A) Cervical level
+  * B) Thoracic level
+    C) Lumbar level
+    D) Sacral level
+    E) Brain stem
+
+BOOK ANSWER: B) Thoracic level
+
+EXPLANATION: Demyelination in transverse myelitis usually sits at the thoracic level. The cervical cord is less often involved.
+
+==============================================================================
+Q255  |  NEUROLOGY  |  ACUTE FLACCID PARALYSIS
+
+STEM: A young infant presented with acute facial weakness and difficulty sucking and swallowing after he received a mixture of tea and honey to treat his colic. Which of the following disorders does this infant have?
+
+    A) Infantile spinal muscular atrophy
+    B) Myasthenia gravis
+    C) Congenital myotonic dystrophy
+    D) Duchenne muscular dystrophy
+  * E) Botulism
+
+BOOK ANSWER: E) Botulism
+
+EXPLANATION: A young infant with acute facial weakness and poor sucking after honey exposure or in the right setting has botulism, a descending flaccid paralysis. Myasthenia is fatigable rather than acute and descending in this way.
+
+==============================================================================
+Q256  |  NEUROLOGY  |  BEHAVIOR DISORDERS
+
+STEM: Which of the following disorders is characterized by inattention and impulsivity, as well as other symptoms?
+
+    A) Autism
+    B) Dandy-Walker malformation
+  * C) ADHD
+    D) Guillain-Barré syndrome
+    E) Breath holding attacks
+
+BOOK ANSWER: C) ADHD
+
+EXPLANATION: Inattention with impulsivity and hyperactivity is ADHD. Autism centres on social communication, not on attention alone.
+
+==============================================================================
+Q257  |  NEUROLOGY  |  BEHAVIOR DISORDERS
+
+STEM: Optimal treatment of attention-deficit hyperactivity disorder (ADHD) in children includes:
+
+    A) Behavioral therapy
+  * B) Combined behavioral therapy and medications
+    C) Stimulant medications
+    D) Atomoxetine
+    E) Parent training
+
+BOOK ANSWER: B) Combined behavioral therapy and medications
+
+EXPLANATION: The best results come from combined behavioural therapy and stimulant medication. Either alone works less well.
+
+==============================================================================
+Q258  |  NEUROLOGY  |  BEHAVIOR DISORDERS
+
+STEM: Which of the following is characteristic of autism?
+
+    A) Onset after 6 years of age
+    B) Appropriate social development for age
+  * C) Delayed language development and abnormal use of language
+    D) Severe hyperactivity
+    E) Being easily distracted
+
+BOOK ANSWER: C) Delayed language development and abnormal use of language
+
+EXPLANATION: Delayed language development is a core feature of autism. Social development is impaired rather than appropriate, and onset is before 3 years.
+
+==============================================================================
+Q259  |  NEUROLOGY  |  BEHAVIOR DISORDERS
+
+STEM: Diagnosis of autistic spectrum disorder is achieved by:
+
+  * A) DSM-5 criteria
+    B) Conners’ test
+    C) IQ test
+    D) MRI brain
+    E) EEG
+
+BOOK ANSWER: A) DSM-5 criteria
+
+EXPLANATION: Autism spectrum disorder is diagnosed on DSM-5 clinical criteria. Conners is for ADHD and an IQ test does not diagnose autism.
+
+==============================================================================
+Q260  |  NEUROLOGY  |  DISORDERS OF MOTOR DEVELOPMENT & MYOPATHIES
+
+STEM: Which of the following is inherited as X-linked recessive?
+
+    A) Marfan syndrome
+    B) Beta thalassemia
+  * C) Duchenne muscular dystrophy
+    D) Achondroplasia
+    E) Hereditary spherocytosis
+
+BOOK ANSWER: C) Duchenne muscular dystrophy
+
+EXPLANATION: Duchenne muscular dystrophy is X-linked recessive. Marfan and achondroplasia are dominant, thalassaemia and spherocytosis recessive but autosomal.
+
+==============================================================================
+Q261  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Glomerular hematuria may be present in:
+
+    A) Acute pyelonephritis.
+    B) Renal pelvis stone.
+    C) Ureteric stone.
+    D) Urinary bladder stone.
+  * E) Membranoproliferative glomerulonephritis.
+
+BOOK ANSWER: E) Membranoproliferative glomerulonephritis.
+
+EXPLANATION: Membranoproliferative glomerulonephritis is a glomerular disease, so it gives glomerular haematuria. Stones and pyelonephritis give non-glomerular bleeding.
+
+==============================================================================
+Q262  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Glomerular hematuria may be present in:
+
+    A) Acute pyelonephritis
+    B) Renal pelvis stone
+    C) Hypercalciuria
+    D) Obstructive uropathy
+  * E) Systemic lupus erythematosus
+
+BOOK ANSWER: E) Systemic lupus erythematosus
+
+EXPLANATION: Systemic lupus erythematosus causes glomerulonephritis and therefore glomerular haematuria. Stones, hypercalciuria and obstruction do not.
+
+==============================================================================
+Q263  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: In typical acute post streptococcal glomerulonephritis:
+
+    A) Elevated anti streptolysin O (ASO titer is found in all patient
+    B) Low serum complement 3 level may persist for 6 months after
+    C) Urine culture is always positive for Group A Beta hemolytic
+  * D) Complete recovery occurs in about 95% of patients.
+    E) Gross hematuria disappears within 8 weeks of onset.
+
+BOOK ANSWER: D) Complete recovery occurs in about 95% of patients.
+
+EXPLANATION: More than 95 percent of children with post-streptococcal glomerulonephritis recover completely. Complement is low, not normal, and urine culture is usually sterile.
+
+==============================================================================
+Q264  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Regarding edema in acute post streptococcal glomerulonephritis:
+
+  * A) Periorbital edema is a common finding.
+    B) Edema may be severe up to anasarca.
+    C) Ascites is a common finding.
+    D) Edema is related to concomitant proteinuria and hypoalbuminemia
+    E) Diuretics therapy may be complicated by shock.
+
+BOOK ANSWER: A) Periorbital edema is a common finding.
+
+EXPLANATION: Periorbital oedema on waking is the typical early finding in post-streptococcal glomerulonephritis, from sodium and water retention. Gross ascites is not typical.
+
+==============================================================================
+Q265  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Acute post streptococcal GN commonly follows skin infection with a beta hemolytic streptococci serotype:
+
+    A) M2
+    B) M3
+    C) M12
+    D) M45
+  * E) M49
+
+BOOK ANSWER: E) M49
+
+EXPLANATION: Skin infection related post-streptococcal nephritis follows M49. Throat infection is linked to M12.
+
+==============================================================================
+Q266  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: 10-years-old male patient presented with swelling in the face, and legs. it was leamed that he was treated with a diagnosis of tonsillitis 8 days before his complaints started. Which of the following is characteristic of typical acute post streptococcal glomerulonephritis?
+
+  * A) gross hematuria disappears within 3 weeks of onset
+    B) Anti-streptolysin O (ASO) titer is elevated in all cases
+    C) Complete recovery occurs in about 100% of patients
+    D) It is more common in females
+    E) Low serum complement 3 level may persist for 6 months after clinical recovery
+
+BOOK ANSWER: A) gross hematuria disappears within 3 weeks of onset
+
+EXPLANATION: Gross haematuria clears within one to two weeks, while proteinuria and microscopic haematuria can persist for months. That is the expected course, not a complication.
+
+==============================================================================
+Q267  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: A 9-year-old male patient presented with puffiness in the face and swelling of the legs. He was treated with a diagnosis of tonsillitis 8 days before his complaints started. Which of the following is characteristic of typical acute post streptococcal glomerulonephritis?
+
+    A) Anti-streptolysin O (ASO) titer is elevated in all cases
+  * B) Complete recovery occurs in about 95% of patients
+    C) It is more common in females
+    D) Serum C3 level is usually normal at the onset of the disease
+    E) Microscopic hematuria may persist for two years
+
+BOOK ANSWER: B) Complete recovery occurs in about 95% of patients
+
+EXPLANATION: Complete recovery occurs in more than 95 percent of cases. Complement is low rather than high, and the disease is more common in boys.
+
+==============================================================================
+Q268  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Which of the following group A beta- hemolytic streptococci throat infections serotypes is commonly associated with acute post streptococcal glomerulonephritis?
+
+    A) M 10
+  * B) M 12
+    C) M 14
+    D) M 49
+    E) M 8
+
+BOOK ANSWER: B) M 12
+
+EXPLANATION: Throat infection related nephritis is classically M12. M49 is the skin strain.
+
+==============================================================================
+Q269  |  NEPHROLOGY  |  NEPHRITIC SYNDROME
+
+STEM: Which of the following statements regarding acute post- streptococcal glomerulonephritis is TRUE?
+
+    A) Recurrent exacerbation may occur following upper respiratory tract infection
+    B) Urine analysis reveals heavy proteinuria at initial presentation
+  * C) Urine analysis reveals RBCs casts at initial presentation
+    D) Microscopic hematuria may persist for two years
+    E) Serum complement C3 level is normal at the onset of the disease
+
+BOOK ANSWER: C) Urine analysis reveals RBCs casts at initial presentation
+
+EXPLANATION: Red cell casts in the urine confirm a glomerular source of bleeding. Heavy proteinuria alone is not specific.
+
+==============================================================================
+Q270  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: Infantile nephrotic syndrome is diagnosed if the age of the nephr :
+
+    A) Less 3 months.
+  * B) 4 months up to one year of age.
+    C) 4 months up to 2 years of age.
+    D) More than 2 years and up to 18 years of age.
+    E) 2 months up to one year of age
+
+BOOK ANSWER: B) 4 months up to one year of age.
+
+EXPLANATION: Infantile nephrotic syndrome is diagnosed when the disease starts between 4 months and 1 year. Onset before 3 months is congenital, and after the first year it is childhood nephrotic syndrome.
+
+==============================================================================
+Q271  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: In nephrotic syndrome in children; renal biopsy is absolutely in :
+
+    A) Microscopic hematuria.
+    B) Massive edema.
+    C) Hypertension.
+  * D) Low serum complement (C3) level.
+    E) All relapsers.
+
+BOOK ANSWER: D) Low serum complement (C3) level.
+
+EXPLANATION: A low serum C3 in nephrotic syndrome points away from minimal change disease, so biopsy is mandatory. Hypertension and microscopic haematuria alone do not force it.
+
+==============================================================================
+Q272  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: A 5-years-old child is admitted to the Pediatric Nephrology Unit with generalized edema. He is diagnosed to have nephrotic syndrome and received corticosteroids therapy. Steroid- resistance is considered if there is no response to full course daily oral corticosteroids for which duration?
+
+    A) 1 week
+  * B) 4 weeks
+    C) 2 weeks
+    D) 5 weeks
+
+BOOK ANSWER: B) 4 weeks
+
+EXPLANATION: Steroid treatment is given for 4 weeks before the response is judged. Two weeks is too short to call it steroid-resistant.
+
+==============================================================================
+Q273  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: A two-years-old male toddler presented with swelling over face, which initially Started peri-orbital and gradually progressed to face which decreases by evening. On examination pitting type of edema was present over lower limbs and swelling over face. Based on these clinical presentations, nephrotic syndrome was suspected and specific laboratory testing was performed to establish diagnosis. Which of the following is an absolute indicator for renal biopsy in this case?
+
+  * A) high serum creatinine level
+    B) microscopic hematuria
+    C) ascites
+    D) normal C3 concentration
+
+BOOK ANSWER: A) high serum creatinine level
+
+EXPLANATION: A raised serum creatinine indicates impaired renal function, which is atypical for minimal change disease and pushes towards another histology. Ascites and a normal C3 fit minimal change.
+
+==============================================================================
+Q274  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: Most common histopathologic finding in primary nephrotic syndrome in children
+
+  * A) Minimal change disease
+    B) Focal segmental glomerulosclerosis
+    C) Diffuse mesangial proliferative GN
+    D) Membranous GN
+    E) Membranoproliferative GN
+
+BOOK ANSWER: A) Minimal change disease
+
+EXPLANATION: Minimal change disease is the commonest histology in childhood primary nephrotic syndrome, at about 80 percent. FSGS comes next.
+
+==============================================================================
+Q275  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: Nephrotic range proteinuria is defined by finding a urinary protein to creatinine ratio of at least?
+
+    A) ≥ 1
+    B) ≥ 0.2
+  * C) ≥ 2
+    D) ≥ 3
+    E) ≥ 1.5
+
+BOOK ANSWER: C) ≥ 2
+
+EXPLANATION: Nephrotic range proteinuria is a urine protein to creatinine ratio of 2 or more. A ratio of 1 is not nephrotic range.
+
+==============================================================================
+Q276  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: A girl aged 50 days was admitted to the hospital with a history of abdominal distension and palpebral edema for more than 10 days. A physical examination on admission showed abdominal distension, bilateral palpebral edema, and pitting edema in both lower limbs. A laboratory examination showed massive proteinuria. What is the age to consider diagnosis of congenital nephrotic syndrome?
+
+    A) Four months up to two years of age
+    B) Four months up to one year of age
+    C) More than 2 years and up to 5 years of age
+    D) Three months up to one year of age
+  * E) Less than 3 months
+
+BOOK ANSWER: E) Less than 3 months
+
+EXPLANATION: Nephrotic syndrome at 50 days of age is congenital, which means onset before 3 months. The 4 month to 1 year band is infantile.
+
+==============================================================================
+Q277  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: Which of the following is the most common histopathologic finding in primary nephrotic syndrome in children?
+
+    A) Membranoproliferative glomerulonephritis
+    B) Diffuse mesangial proliferative glomerulonephritis
+    C) Membranous glomerulonephritis
+  * D) Minimal change disease
+    E) Focal segmental glomerulosclerosis
+
+BOOK ANSWER: D) Minimal change disease
+
+EXPLANATION: Minimal change disease is the commonest finding in primary nephrotic syndrome. Membranous and MPGN are rare in children.
+
+==============================================================================
+Q278  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: A 4-years-old child is admitted to the Pediatric Nephrology Unit with generalized edema, he is diagnosed to have nephrotic syndrome. Which of the following is considered a feature of atypical nephrotic syndrome?
+
+    A) Mild renal function impairment
+    B) Hypertension
+    C) Normal serum complement level
+  * D) Gross hematuria
+    E) Microscopic hematuria
+
+BOOK ANSWER: D) Gross hematuria
+
+EXPLANATION: Gross haematuria is not a feature of minimal change disease, so it is the atypical finding here. Mild renal impairment and a normal C3 are compatible.
+
+==============================================================================
+Q279  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: The most common causative organism of infections complicating nephrotic syndrome is?
+
+    A) Herpes simplex virus
+  * B) Streptococcus pneumonia
+    C) Varicella zoster virus
+    D) Staphylococcus aureus
+    E) Enterococci
+
+BOOK ANSWER: B) Streptococcus pneumonia
+
+EXPLANATION: Streptococcus pneumoniae is the commonest organism in nephrotic children, because of low IgG and impaired opsonisation. Encapsulated bacteria dominate.
+
+==============================================================================
+Q280  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: The most common histopathologic finding in primary nephrotic syndrome in children is?
+
+    A) Focal segmental glomerulosclerosis
+    B) Membranoproliferative glomerulonephritis
+    C) Membranous glomerulonephritis
+    D) Diffuse mesangial proliferative glomerulonephritis
+  * E) Minimal change disease
+
+BOOK ANSWER: E) Minimal change disease
+
+EXPLANATION: Minimal change disease is the answer again, and it is the commonest histology in childhood. FSGS and MPGN are the alternatives when the course is atypical.
+
+==============================================================================
+Q281  |  NEPHROLOGY  |  NEPHROTIC SYNDROME
+
+STEM: A 5-years-old boy with nephrotic syndrome is admitted to the emergency department by severe abdominal pain and progressive abdominal enlargement. He is diagnosed to have spontaneous bacterial peritonitis. Which of the following is the most likely organism causing this condition?
+
+    A) Hemophilus influenza type B
+    B) Group A beta-hemolytic streptococci
+    C) Pseudomonas
+    D) Staphylococcus aureus
+  * E) Streptococcus pneumoniae
+
+BOOK ANSWER: E) Streptococcus pneumoniae
+
+EXPLANATION: Severe infection in a nephrotic child is usually pneumococcal, so Streptococcus pneumoniae is the organism to cover. Group A streptococcus causes nephritis, not this infection.
+
+==============================================================================
+Q282  |  NEPHROLOGY  |  ACUTE KIDNEY INJURY
+
+STEM: Intrinsic Acute renal failure causing :
+
+  * A) increase fraction excretion Na
+    B) decrease fraction excretion Na
+    C) Change Protein content
+    D) increase S. Na
+
+BOOK ANSWER: A) increase fraction excretion Na
+
+EXPLANATION: Intrinsic acute kidney injury raises the fractional excretion of sodium, because the tubules fail to reabsorb it. Prerenal failure lowers it.
+
+==============================================================================
+Q283  |  NEPHROLOGY  |  ACUTE KIDNEY INJURY
+
+STEM: The most common cause of postrenal failure in children:
+
+    A) Vesicoureteral reflux.
+    B) Pelvisureteric junction obstruction.
+    C) Bilateral urinary tract obstruction.
+  * D) Posterior urethral valve.
+    E) Myelomeningocele.
+
+BOOK ANSWER: D) Posterior urethral valve.
+
+EXPLANATION: Posterior urethral valve is the commonest cause of postrenal failure in children, being a congenital obstruction. Reflux is not obstructive.
+
+==============================================================================
+Q284  |  NEPHROLOGY  |  ACUTE KIDNEY INJURY
+
+STEM: Risk stage in pediatric RIFLE criteria is defined as
+
+  * A) GFR decrease ≥ 25%
+    B) GFR decrease ≥ 10%
+    C) GFR decrease ≥ 35%
+    D) GFR decrease ≥ 50%
+    E) GFR decrease ≥ 75%
+
+BOOK ANSWER: A) GFR decrease ≥ 25%
+
+EXPLANATION: The risk stage of the paediatric RIFLE criteria is a GFR fall of 25 percent or more. Injury is 50 percent and failure 75 percent.
+
+==============================================================================
+Q285  |  NEPHROLOGY  |  ACUTE KIDNEY INJURY
+
+STEM: Which of the following statements is correct regarding "risk stage" of pediatric RIFLE criteria for acute kidney injury is children?
+
+  * A) GFR decrease ≥ 25%
+    B) GFR decrease ≥ 50%
+    C) GFR decrease ≥ 10%
+    D) GFR decrease ≥ 75%
+    E) GFR decrease 2 35%
+
+BOOK ANSWER: A) GFR decrease ≥ 25%
+
+EXPLANATION: Risk stage means a GFR decrease of at least 25 percent. The 50 and 75 percent falls belong to injury and failure.
+
+==============================================================================
+Q286  |  NEPHROLOGY  |  UTI
+
+STEM: Most common bacteria causing UTI...:
+
+  * A) Escherichia coli
+    B) Proteus
+    C) Psoudomonous
+
+BOOK ANSWER: A) Escherichia coli
+
+EXPLANATION: Escherichia coli causes most urinary tract infections in children. Proteus is associated with stones and Pseudomonas with instrumentation.
+
+==============================================================================
+Q287  |  NEPHROLOGY  |  UTI
+
+STEM: Significant bacteriuria is found in clean catch urine sample if there is:
+
+    A) Growth of > 1000 colony forming units (CFU)/mL of a single uropathogenic bacterium
+    B) Growth of >10,000 colony forming units (CFU)/mL of a single uropathogenic bacterium
+  * C) Growth of >100,000 colony forming units (CFU)/mL of a single uropathogenic bacterium
+    D) Growth of >1000,000 colony forming units (CFU)/mL of a single uropathogenic bacterium
+    E) Growth of > 100 colony forming units (CFU)/mL of a single uropathogenic bacterium
+
+BOOK ANSWER: C) Growth of >100,000 colony forming units (CFU)/mL of a single uropathogenic bacterium
+
+EXPLANATION: Significant bacteriuria in a clean catch sample is over 100,000 colony forming units per ml. Lower counts are contamination unless the sample came by catheter.
+
+==============================================================================
+Q288  |  NEPHROLOGY  |  UTI
+
+STEM: The presence of renal parenchymal scarring due. to- vesico- ureteric reflux in children is best determined by:
+
+  * A) DMSA scan
+    B) Renal ultrasonography
+    C) Voiding cystourethrogram (VCUG)
+    D) CT scan
+    E) Intravenous pyelography
+
+BOOK ANSWER: A) DMSA scan
+
+EXPLANATION: A DMSA scan detects cortical scarring from reflux nephropathy. Ultrasound and cystography show anatomy and reflux, not scarring.
+
+==============================================================================
+Q289  |  NEPHROLOGY  |  UTI
+
+STEM: In which of the following conditions, suppressive antibiotic therapy to prevent urinary tract infection is indicated?
+
+    A) Children with asymptomatic bacteriuria
+    B) Children with neurogenic bladder
+  * C) Children with vesicoureteric reflux
+    D) Children with urinary tract obstruction
+    E) Children with urinary stones
+
+BOOK ANSWER: C) Children with vesicoureteric reflux
+
+EXPLANATION: Suppressive antibiotics are indicated in vesicoureteric reflux, to prevent recurrent infection and scarring. Asymptomatic bacteriuria is not treated.
+
+==============================================================================
+Q290  |  NEPHROLOGY  |  UTI
+
+STEM: Suppressive antibiotic therapy to prevent UTI is indicated in
+
+    A) Children with urinary tract obstruction
+    B) Children with urinary stones
+    C) Children with asymptomatic bacteriuria
+    D) Children with neurogenic bladder
+  * E) Children with vesicoureteric reflux
+
+BOOK ANSWER: E) Children with vesicoureteric reflux
+
+EXPLANATION: The indication is vesicoureteric reflux, where prophylaxis protects the kidneys. Stones and asymptomatic bacteriuria do not need it.
+
+==============================================================================
+Q291  |  NEPHROLOGY  |  UTI
+
+STEM: Which bacteria are responsible for most urinary tract infections in children?
+
+    A) Pseudomonas aureoginosa
+    B) Klebsiella species
+    C) Group B streptococci
+  * D) E. coli
+    E) Staphylococcus aureus
+
+BOOK ANSWER: D) E. coli
+
+EXPLANATION: Escherichia coli is responsible for most urinary tract infections in children. Klebsiella and Proteus come after it.

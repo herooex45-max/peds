@@ -336,6 +336,21 @@ body { background: var(--ds-page); }
 .peds-quick-card .peds-stem { font-size: 17px; line-height: 27px; }
 .peds-quick-next { display: block; width: 100%; margin: 14px 0 0; padding: 16px; border-radius: 16px; border: none; background: #211f24; color: #fff; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
 
+/* ============ today plan ============ */
+.peds-plan { margin: 8px 0 14px; padding: 16px; background: #fff; border: 1.5px solid var(--ds-hairline); border-radius: 20px; box-shadow: 0 1px 2px rgba(30,25,35,0.04); }
+.peds-plan-title { margin: 0 0 2px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ds-ink-2); }
+.peds-plan-sub { margin: 0 0 10px; font-size: 14px; line-height: 22px; }
+.peds-plan-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; color: var(--ds-ink-2); }
+.peds-plan-row b { font-size: 15px; color: var(--ds-ink); }
+.peds-plan-note { margin: 8px 0 0; font-size: 12.5px; color: var(--ds-ink-2); }
+.peds-plan-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.peds-plan-chip { font-size: 11.5px; color: var(--ds-ink-2); border: 1.5px solid var(--ds-hairline); border-radius: 999px; padding: 4px 10px; }
+.peds-plan-chip b { color: var(--ds-ink); }
+
+/* ============ repeated filter ============ */
+.peds-topic-tools { display: flex; gap: 8px; margin: 10px 0 4px; }
+.peds-tool.peds-rep.is-on { background: #211f24; color: #fff; border-color: #211f24; }
+
 </style>
 </head>
 <body>
@@ -494,8 +509,8 @@ function selinaBubble(){
 function clearWeak(n){
   if(progress[n] === 0){ progress[n] = 1; try { localStorage.setItem(PROG_KEY, JSON.stringify(progress)); } catch(e) {} }
 }
-function weakList(){ return allMcq().filter(q => progress[q.item.n] === 0); }
-function starredList(){ return allMcq().filter(q => stars[q.item.n]); }
+function weakList(){ return allMcq().filter(q => progress[q.item.n] === 0 && (!repeatedOnly || isRepeated(q.item))); }
+function starredList(){ return allMcq().filter(q => stars[q.item.n] && (!repeatedOnly || isRepeated(q.item))); }
 function searchMcq(q){
   const t = String(q || '').trim().toLowerCase();
   if(t.length < 2) return [];
@@ -503,6 +518,18 @@ function searchMcq(q){
     const hay = (x.item.stem + ' ' + Object.keys(x.item.options).map(L => x.item.options[L]).join(' ')).toLowerCase();
     return hay.indexOf(t) !== -1;
   }).slice(0, 40);
+}
+
+/* ---------- repeated-only filter ---------- */
+const REP_KEY = 'peds-repeated.v1';
+let repeatedOnly = false;
+try { repeatedOnly = (localStorage.getItem(REP_KEY) || 'off') === 'on'; } catch(e) {}
+function saveRepeated(){ try { localStorage.setItem(REP_KEY, repeatedOnly ? 'on' : 'off'); } catch(e) {} }
+function isRepeated(item){ return (item.count || 0) >= 2; }
+function repeatedCountIn(topic){ let n = 0; topic.subs.forEach(s => s.items.forEach(it => { if(isRepeated(it)) n++; })); return n; }
+function repeatedTotal(){ let n = 0; DATA.topics.forEach(t => { n += repeatedCountIn(t); }); return n; }
+function repeatedToggle(count){
+  return '<button type="button" class="peds-tool peds-rep' + (repeatedOnly ? ' is-on' : '') + '" data-repeated-toggle="1">Repeated only (' + count + ')</button>';
 }
 
 /* ---------- quick review ---------- */
@@ -513,7 +540,8 @@ let quickPicked = null;
 let quickShown = false;
 function saveQuick(){ try { localStorage.setItem(QUICK_KEY, String(quickPos)); } catch(e) {} }
 function quickQueue(){
-  const pool = allMcq();
+  let pool = allMcq();
+  if(repeatedOnly) pool = pool.filter(q => isRepeated(q.item));
   const byCount = (a, b) => (b.item.count || 0) - (a.item.count || 0);
   const wrong = pool.filter(q => progress[q.item.n] === 0).sort(byCount);
   const rest = pool.filter(q => progress[q.item.n] !== 0).sort(byCount);
@@ -531,7 +559,7 @@ function quickPage(){
   let h = '<div class="peds-page peds-quick tone-' + tone + '">';
   h += '<div class="peds-quick-bar"><a class="peds-quick-close" href="#/">&#8592;</a>';
   h += '<span class="peds-quick-pos" dir="ltr">' + (quickPos + 1) + ' of ' + q.length + '</span>';
-  h += '<span class="peds-quick-topic">' + esc(cur.topic.name) + '</span></div>';
+  h += '<span class="peds-quick-topic">' + (repeatedOnly ? 'Repeated only' : esc(cur.topic.name)) + '</span></div>';
   h += '<article class="peds-q peds-quick-card tone-' + tone + '" data-quick-n="' + it.n + '">';
   h += '<p class="peds-stem" dir="ltr">' + esc(it.stem) + '</p>';
   h += '<div class="peds-opts" dir="ltr">';
@@ -694,6 +722,7 @@ function landingPage(){
   h += '<h1 class="peds-land-title" dir="ltr">Pediatrics</h1>';
   h += '<p class="peds-land-sub" dir="ltr">' + total + ' questions from the book and 510 written ones, across seven chapters.</p></header>';
   h += '<div class="peds-tools"><input type="search" class="peds-search" id="peds-search" placeholder="Search all questions" aria-label="Search all questions">';
+  h += repeatedToggle(repeatedTotal());
   h += '<button type="button" class="peds-tool' + (selinaOn ? ' is-on' : '') + '" data-selina-toggle="1">Selina ' + (selinaOn ? 'on' : 'off') + '</button></div>';
   h += '<div id="peds-search-results" class="peds-results"></div>';
   h += '<div class="peds-overall"><div class="peds-overall-row"><span dir="ltr">Overall progress</span><b dir="ltr">' + done + ' / ' + total + '</b></div>';
@@ -748,10 +777,13 @@ function topicPage(topic, index){
     h += '<a href="#/'+t.id+'" class="peds-chip tone-'+(TONE[t.en]||'sky')+(t.id===topic.id?' is-here':'')+'"><span class="peds-chip-no">'+(i+1)+'</span><span dir="ltr">'+esc(t.name)+'</span></a>';
   });
   h += '</nav>';
+  h += '<div class="peds-topic-tools">' + repeatedToggle(repeatedCountIn(topic)) + '</div>';
   h += '<section id="'+topic.id+'" class="peds-topic">';
   topic.subs.forEach((sub, si) => {
+    const list = repeatedOnly ? sub.items.filter(isRepeated) : sub.items;
+    if(!list.length) return;
     h += '<div class="peds-sub"><h3 class="peds-sub-title"><span class="peds-sub-icon">'+doodle(dots[si%dots.length],17)+'</span><span dir="ltr">'+esc(sub.en.replace(/_/g,' '))+'</span></h3>';
-    sub.items.forEach(item => { h += mcqCard(item, tone, topic.id); });
+    list.forEach(item => { h += mcqCard(item, tone, topic.id); });
     h += '</div>';
   });
   if(written > 0){
@@ -909,6 +941,8 @@ document.addEventListener('click', function(ev){
     star.innerHTML = stars[n] ? '&#9733;' : '&#9734;';
     return;
   }
+  const rep = ev.target.closest('[data-repeated-toggle]');
+  if(rep){ repeatedOnly = !repeatedOnly; saveRepeated(); quickPos = 0; quickPicked = null; quickShown = false; saveQuick(); render(); return; }
   const sel = ev.target.closest('[data-selina-toggle]');
   if(sel){ selinaOn = !selinaOn; saveSelina(); render(); return; }
   const start = ev.target.closest('[data-exam-start]');

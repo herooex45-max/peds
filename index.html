@@ -740,6 +740,10 @@ body{ padding-bottom:calc(62px + env(safe-area-inset-bottom,0px)); }
 .callout-h.ar{ font-size:.8125rem; }
 .tier-head .tier-tag.ar, .tier-head .tier-title.ar{ letter-spacing:0; }
 
+.back.is-rtl{ direction:rtl; }
+.back.is-rtl svg{ transform:scaleX(-1); }
+.prio-meta span[dir="rtl"]{ display:inline-block; }
+
 </style>
 </head>
 <body>
@@ -888,7 +892,7 @@ var PRIORITY = {
     },
     {
       key: "t3", label: "المستوى التالت", title: "متسيبهوش، بس غطّيه بتركيز",
-      blurb: "مذاكرة ذكية: النقط اللي بتجيب درجات، والـ MCQ، والتعريفات، والمقارنات المهمة.",
+      blurb: "مذاكرة ذكية: النقط اللي بتجيب درجات، والأسئلة اللي عليها MCQ، والتعريفات، والمقارنات المهمة.",
       items: [
         { n: "LBW & prematurity", t: "neonatology", sub: "LOW BIRTH WEIGHT & PREMATURITY" },
         { n: "Examination of the newborn", t: "neonatology", sub: "EXAMINATION OF THE NEWBORN" },
@@ -2173,7 +2177,8 @@ function starGlyph(on){ return on ? '&#9733;' : '&#9734;'; }
 function keyLetters(ans){
   return String(ans == null ? '' : ans).toUpperCase().replace(/[^A-E]/g, '').split('');
 }
-function backLink(href, label){
+function backLink(href, label, rtl){
+  if(rtl) return '<a class="back is-rtl" dir="rtl" href="'+href+'">'+icon('back',15)+'<span>'+esc(label)+'</span></a>';
   return '<a class="back" href="'+href+'">'+icon('back',15)+'<span>'+esc(label)+'</span></a>';
 }
 
@@ -2865,7 +2870,7 @@ function prioRow(it){
   if(BY_ID[it.t]) bits.push(BY_ID[it.t].name);
   if(it.chapterOnly) bits.push('الفصل كله');
   if(c.mcq) bits.push(c.mcq + ' MCQ');
-  if(c.written) bits.push(c.written + ' مكتوب');
+  if(c.written) bits.push('<span dir="rtl">' + c.written + ' سؤال مكتوب</span>');
   var row = '<a class="prio-row" href="' + href + '"><span class="prio-name">' + esc(it.n) + '</span>';
   row += '<span class="prio-go">' + icon('chev', 15) + '</span>';
   row += '<span class="prio-meta">' + bits.join(' &middot; ') + '</span>';
@@ -2874,13 +2879,13 @@ function prioRow(it){
   return row;
 }
 function priorityPage(){
-  var h = backLink('#/', 'الرئيسية');
+  var h = backLink('#/', 'الرئيسية', true);
   h += '<div style="margin:6px 0 4px"><span class="eyebrow ar" dir="rtl">من الدفعة</span><h1 class="h1 ar" dir="rtl" style="font-size:1.75rem">الأولويات</h1>';
   h += '<p class="lede ar" dir="rtl">ترتيب المحاضرات اللي ماشي في الدفعة، مقسّم تلات مستويات حسب كل محاضرة جت كام مرة في أربع ورقات امتحانات فاتت. كل محاضرة بتفتح الأسئلة اللي بتغطيها.</p></div>';
 
   h += '<section class="tier t1" style="margin-top:18px">';
-  h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">منه هو</span><span class="tier-title ar" dir="rtl">هو اللي حاطط دي بنفسه</span><span class="sec-meta">1</span></div>';
-  h += '<p class="tier-blurb ar" dir="rtl">بعتها هو بنفسه في 15 ديسمبر، بكلامه، عن الورقة المكتوبة. دي مش من ليستة الدفعة، وحطّيتها فوق المستويات عشان هو اللي حطها فوق.</p>';
+  h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">منه هو</span><span class="tier-title ar" dir="rtl">هو اللي حاطط دي بنفسه</span></div>';
+  h += '<p class="tier-blurb ar" dir="rtl">بعتها بنفسه في 15 ديسمبر، بكلامه، عن الورقة المكتوبة. دي مش من ليستة الدفعة، وحطّيتها فوق المستويات عشان هو اللي حطها فوق.</p>';
   h += '<a class="prio-row" href="#/t/neurology/s3"><span class="prio-name">Breath holding attacks</span>';
   h += '<span class="prio-go">' + icon('chev', 15) + '</span>';
   h += '<span class="prio-meta">1 MCQ &middot; مفيش سؤال مكتوب</span>';
@@ -2901,7 +2906,7 @@ function priorityPage(){
 
   PRIORITY.tiers.forEach(function(tier){
     h += '<section class="tier ' + tier.key + '">';
-    h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">' + esc(tier.label) + '</span><span class="tier-title ar" dir="rtl">' + esc(tier.title) + '</span><span class="sec-meta">' + tier.items.length + '</span></div>';
+    h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">' + esc(tier.label) + '</span><span class="tier-title ar" dir="rtl">' + esc(tier.title) + '</span></div>';
     h += '<p class="tier-blurb ar" dir="rtl">' + esc(tier.blurb) + '</p>';
     tier.items.forEach(function(it){ h += prioRow(it); });
     h += '</section>';

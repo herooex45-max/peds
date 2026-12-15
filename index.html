@@ -733,6 +733,13 @@ body{ padding-bottom:calc(62px + env(safe-area-inset-bottom,0px)); }
   .selina{ bottom:96px; }
 }
 
+/* ---------- Egyptian Arabic prose (priority page) ---------- */
+.ar{ direction:rtl; text-align:right; letter-spacing:0; text-transform:none;
+  font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,var(--ff); }
+.ar.h1, h1.ar{ font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,var(--fd); font-weight:700; }
+.callout-h.ar{ font-size:.8125rem; }
+.tier-head .tier-tag.ar, .tier-head .tier-title.ar{ letter-spacing:0; }
+
 </style>
 </head>
 <body>
@@ -844,10 +851,10 @@ var NUMBERS = [
 var PRIORITY = {
   tiers: [
     {
-      key: "t1", label: "Tier 1", title: "Highest priority for the written paper",
-      blurb: "Repeated in past papers clearly. If time is short, start here and make sure you can write the core questions.",
+      key: "t1", label: "المستوى الأول", title: "أعلى أولوية للورقة المكتوبة",
+      blurb: "متكرر في الورق اللي فات بشكل واضح. لو الوقت ضيق، ابدأ من هنا واتأكد إنك تقدر تكتب الأسئلة الأساسية.",
       items: [
-        { n: "PEM & failure to thrive", t: "nutrition", lec: "PROTEIN CALORIC (ENERGY) MALNUTRITION", note: "PEM is the malnutrition lecture" },
+        { n: "PEM & failure to thrive", t: "nutrition", lec: "PROTEIN CALORIC (ENERGY) MALNUTRITION", note: "PEM هي محاضرة سوء التغذية" },
         { n: "Vitamin D deficiency & rickets", t: "nutrition", sub: "RICKETS" },
         { n: "Hypothyroidism", t: "endocrinology", sub: "HYPOTHYROIDISM" },
         { n: "Neonatal jaundice", t: "neonatology", sub: "NEONATAL JAUNDICE" },
@@ -859,8 +866,8 @@ var PRIORITY = {
       ]
     },
     {
-      key: "t2", label: "Tier 2", title: "Important, needs real focus",
-      blurb: "Past written questions or clear MCQ repetition. Cover definitions, causes, clinical features, investigations and management.",
+      key: "t2", label: "المستوى التاني", title: "مهم، ومحتاج تركيز جد",
+      blurb: "عليه أسئلة مكتوبة قبل كده أو MCQ متكرر بشكل واضح. غطّي التعريفات والأسباب والأعراض والفحوصات والعلاج.",
       items: [
         { n: "Breastfeeding", t: "nutrition", sub: "BREAST FEEDING" },
         { n: "Down syndrome", t: "genetics", sub: "DOWN SYNDROME" },
@@ -874,14 +881,14 @@ var PRIORITY = {
         { n: "Acute flaccid paralysis", t: "neurology", sub: "ACUTE FLACCID PARALYSIS" },
         { n: "Acute kidney injury", t: "nephrology", sub: "ACUTE KIDNEY INJURY" },
         { n: "Cerebral palsy", t: "neurology", sub: "CEREBRAL PALSY" },
-        { n: "Acute glomerulonephritis", t: "nephrology", sub: "NEPHRITIC SYNDROME", note: "The nephritic syndrome lecture covers acute glomerulonephritis" },
-        { n: "Other common genetic disorders", t: "genetics", sub: null, chapters: ["genetics"], unmapped: "Sits across three sections here (other trisomies, sex chromosomal disorders, dysmorphology) and the reference does not say which" },
-        { n: "Newborn screening", t: "genetics", sub: null, chapters: ["genetics","endocrinology"], unmapped: "No lecture of this name here. The screening questions sit in genetics (PKU blood spot) and endocrinology (congenital hypothyroidism)" }
+        { n: "Acute glomerulonephritis", t: "nephrology", sub: "NEPHRITIC SYNDROME", note: "محاضرة nephritic syndrome هي اللي بتغطي acute glomerulonephritis" },
+        { n: "Other common genetic disorders", t: "genetics", sub: null, chapters: ["genetics"], unmapped: "متفرقة على تلات أقسام جوه الفصل ده، والمرجع مش بيقول أنهي واحد فيهم" },
+        { n: "Newborn screening", t: "genetics", sub: null, chapters: ["genetics","endocrinology"], unmapped: "مفيش محاضرة بالاسم ده هنا. أسئلة الـ screening متفرقة على فصلين، واحد في genetics وواحد في endocrinology" }
       ]
     },
     {
-      key: "t3", label: "Tier 3", title: "Do not abandon, cover with focus",
-      blurb: "Smart coverage: the high-yield points, the MCQs, the definitions and the main comparisons.",
+      key: "t3", label: "المستوى التالت", title: "متسيبهوش، بس غطّيه بتركيز",
+      blurb: "مذاكرة ذكية: النقط اللي بتجيب درجات، والـ MCQ، والتعريفات، والمقارنات المهمة.",
       items: [
         { n: "LBW & prematurity", t: "neonatology", sub: "LOW BIRTH WEIGHT & PREMATURITY" },
         { n: "Examination of the newborn", t: "neonatology", sub: "EXAMINATION OF THE NEWBORN" },
@@ -894,21 +901,21 @@ var PRIORITY = {
         { n: "Hematuria", t: "nephrology", lec: "HEMATURIA" },
         { n: "Bleeding disorders in the newborn", t: "neonatology", sub: "BLEEDING DISORDERS IN THE NEWBORN" },
         { n: "Hypoglycemia & IDM", t: "neonatology", sub: "NEONATAL HYPOGLYCEMIA & IDM" },
-        { n: "Artificial feeding & weaning", t: "nutrition", sub: "FORMULA FEEDING & WEANING", note: "Formula feeding is the artificial feeding lecture" },
+        { n: "Artificial feeding & weaning", t: "nutrition", sub: "FORMULA FEEDING & WEANING", note: "محاضرة formula feeding هي نفسها artificial feeding" },
         { n: "Birth injuries", t: "neonatology", sub: "BIRTH INJURIES" },
         { n: "Puberty", t: "endocrinology", sub: "PUBERTY" },
-        { n: "Overview of pediatric nephrology", t: "nephrology", sub: null, chapterOnly: true, note: "No overview section; opens the nephrology chapter" },
+        { n: "Overview of pediatric nephrology", t: "nephrology", sub: null, chapterOnly: true, note: "مفيش قسم overview؛ اللينك بيفتح فصل النيفرولوجي كله" },
         { n: "Dysmorphic disorders", t: "genetics", sub: "DYSMORPHOLOGY DISORDERS" },
-        { n: "Neonatal seizures / hypocalcemia", t: "neonatology", sub: "NEONATAL SEIZURES", second: "NEONATAL HYPOCALCEMIA", note: "Two sections: seizures and hypocalcaemia" },
+        { n: "Neonatal seizures / hypocalcemia", t: "neonatology", sub: "NEONATAL SEIZURES", second: "NEONATAL HYPOCALCEMIA", note: "قسمين هنا، افتح الاتنين: seizures و hypocalcemia" },
         { n: "Motor system & myopathies", t: "neurology", sub: "DISORDERS OF MOTOR DEVELOPMENT & MYOPATHIES" },
         { n: "Behavior disorders", t: "neurology", sub: "BEHAVIOR DISORDERS" },
         { n: "Small for gestational age", t: "neonatology", sub: "SMALL FOR GESTATIONAL AGE" },
-        { n: "Communication skills", t: null, sub: null, chapters: [], unmapped: "Not a lecture in this bank. None of the seven chapters covers it, so there is nothing to open" }
+        { n: "Communication skills", t: null, sub: null, chapters: [], unmapped: "مش محاضرة في البنك ده. ولا واحد من السبع فصول بيغطيها، فمفيش حاجة تفتحها" }
       ]
     }
   ],
   mcqWarning: {
-    text: "Written repetition alone must not decide how important a lecture is. Some lectures have few or no past written questions and a large number of MCQs.",
+    text: "تكرار المحاضرة في الورق لوحده مش مقياس لأهميتها. في محاضرات عليها أسئلة مكتوبة قليلة أو مفيش خالص، وفي نفس الوقت عليها MCQs كتير.",
     items: [
       { n: "Growth & development", t: "growthdevelopment", sub: "GROWTH & DEVELOPMENT" },
       { n: "Down syndrome", t: "genetics", sub: "DOWN SYNDROME" },
@@ -2843,11 +2850,11 @@ function prioRow(it){
   if(!href){
     var u = '<div class="prio-row is-unmapped"><span class="prio-name">' + esc(it.n) + '</span>';
     u += '<span class="prio-go">' + icon('help', 15) + '</span>';
-    u += '<span class="prio-why">' + esc(it.unmapped || 'No clear match in this bank') + '</span>';
+    u += '<span class="prio-why ar" dir="rtl">' + esc(it.unmapped || 'مفيش تطابق واضح في البنك ده') + '</span>';
     if(it.chapters && it.chapters.length){
       u += '<span class="prio-links">';
       it.chapters.forEach(function(cid){
-        if(BY_ID[cid]) u += '<a class="tool" href="#/' + cid + '">Browse ' + esc(BY_ID[cid].name) + '</a>';
+        if(BY_ID[cid]) u += '<a class="tool ar" dir="rtl" href="#/' + cid + '">اتفرج على ' + esc(BY_ID[cid].name) + '</a>';
       });
       u += '</span>';
     }
@@ -2856,35 +2863,35 @@ function prioRow(it){
   }
   var bits = [];
   if(BY_ID[it.t]) bits.push(BY_ID[it.t].name);
-  if(it.chapterOnly) bits.push('whole chapter');
+  if(it.chapterOnly) bits.push('الفصل كله');
   if(c.mcq) bits.push(c.mcq + ' MCQ');
-  if(c.written) bits.push(c.written + ' written');
+  if(c.written) bits.push(c.written + ' مكتوب');
   var row = '<a class="prio-row" href="' + href + '"><span class="prio-name">' + esc(it.n) + '</span>';
   row += '<span class="prio-go">' + icon('chev', 15) + '</span>';
   row += '<span class="prio-meta">' + bits.join(' &middot; ') + '</span>';
-  if(it.note) row += '<span class="prio-why">' + esc(it.note) + '</span>';
+  if(it.note) row += '<span class="prio-why ar" dir="rtl">' + esc(it.note) + '</span>';
   row += '</a>';
   return row;
 }
 function priorityPage(){
-  var h = backLink('#/', 'Home');
-  h += '<div style="margin:6px 0 4px"><span class="eyebrow">From your batch</span><h1 class="h1" style="font-size:1.75rem">Priority</h1>';
-  h += '<p class="lede">The lecture ranking circulating in your batch, sorted into three tiers by how often each came up in four past papers. Every lecture opens the questions that cover it.</p></div>';
+  var h = backLink('#/', 'الرئيسية');
+  h += '<div style="margin:6px 0 4px"><span class="eyebrow ar" dir="rtl">من الدفعة</span><h1 class="h1 ar" dir="rtl" style="font-size:1.75rem">الأولويات</h1>';
+  h += '<p class="lede ar" dir="rtl">ترتيب المحاضرات اللي ماشي في الدفعة، مقسّم تلات مستويات حسب كل محاضرة جت كام مرة في أربع ورقات امتحانات فاتت. كل محاضرة بتفتح الأسئلة اللي بتغطيها.</p></div>';
 
   h += '<section class="tier t1" style="margin-top:18px">';
-  h += '<div class="tier-head"><span class="tier-tag">From him</span><span class="tier-title">He named this one himself</span><span class="sec-meta">1</span></div>';
-  h += '<p class="tier-blurb">Sent on 15 December, in his own words, about the written paper. This one is not from the cohort list and it sits above the tiers because he put it there.</p>';
+  h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">منه هو</span><span class="tier-title ar" dir="rtl">هو اللي حاطط دي بنفسه</span><span class="sec-meta">1</span></div>';
+  h += '<p class="tier-blurb ar" dir="rtl">بعتها هو بنفسه في 15 ديسمبر، بكلامه، عن الورقة المكتوبة. دي مش من ليستة الدفعة، وحطّيتها فوق المستويات عشان هو اللي حطها فوق.</p>';
   h += '<a class="prio-row" href="#/t/neurology/s3"><span class="prio-name">Breath holding attacks</span>';
   h += '<span class="prio-go">' + icon('chev', 15) + '</span>';
-  h += '<span class="prio-meta">1 MCQ in this bank &middot; no written question</span>';
-  h += '<span class="prio-why">The bank is thin here: one MCQ under Childhood Epilepsies, nothing written. The past papers do test it, so the questions to revise from are in Past papers.</span>';
+  h += '<span class="prio-meta">1 MCQ &middot; مفيش سؤال مكتوب</span>';
+  h += '<span class="prio-why ar" dir="rtl">البنك هنا ضعيف: سؤال MCQ واحد تحت Childhood Epilepsies، ومفيش مكتوب. الورق اللي فات بيجيبها فعلاً، فالأسئلة اللي تراجع منها موجودة في امتحانات سابقة.</span>';
   h += '</a>';
-  h += '<p class="tier-blurb" style="margin-top:8px">The past papers are where it actually shows up: <a href="#/past/57th/final" style="color:inherit;text-decoration:underline">57th Final, Q35</a> asks it as an MCQ with the key printed (B), and <a href="#/past/60th/final" style="color:inherit;text-decoration:underline">60th Final, Q5</a> names cyanotic breath-holding spells in a written question.</p>';
+  h += '<p class="tier-blurb ar" dir="rtl" style="margin-top:8px">الورق اللي فات هو اللي بيبان فيه فعلاً: <a href="#/past/57th/final" style="color:inherit;text-decoration:underline">57th Final, Q35</a> بيجي عليه MCQ والكيب مطبوع (B)، و<a href="#/past/60th/final" style="color:inherit;text-decoration:underline">60th Final, Q5</a> بيذكر cyanotic breath-holding spells في سؤال مكتوب.</p>';
   h += '</section>';
 
   var w = PRIORITY.mcqWarning;
-  h += '<div class="callout"><p class="callout-h">' + icon('bolt', 15) + '<span>Read this before you skip anything</span></p>';
-  h += '<p>' + esc(w.text) + '</p><div class="callout-chips">';
+  h += '<div class="callout"><p class="callout-h ar" dir="rtl">' + icon('bolt', 15) + '<span>اقرا ده قبل ما تعدّي أي حاجة</span></p>';
+  h += '<p class="ar" dir="rtl">' + esc(w.text) + '</p><div class="callout-chips">';
   w.items.forEach(function(it){
     var href = prioHref(it);
     if(href) h += '<a class="callout-chip" href="' + href + '">' + esc(it.n) + '</a>';
@@ -2894,14 +2901,14 @@ function priorityPage(){
 
   PRIORITY.tiers.forEach(function(tier){
     h += '<section class="tier ' + tier.key + '">';
-    h += '<div class="tier-head"><span class="tier-tag">' + esc(tier.label) + '</span><span class="tier-title">' + esc(tier.title) + '</span><span class="sec-meta">' + tier.items.length + '</span></div>';
-    h += '<p class="tier-blurb">' + esc(tier.blurb) + '</p>';
+    h += '<div class="tier-head" dir="rtl"><span class="tier-tag ar" dir="rtl">' + esc(tier.label) + '</span><span class="tier-title ar" dir="rtl">' + esc(tier.title) + '</span><span class="sec-meta">' + tier.items.length + '</span></div>';
+    h += '<p class="tier-blurb ar" dir="rtl">' + esc(tier.blurb) + '</p>';
     tier.items.forEach(function(it){ h += prioRow(it); });
     h += '</section>';
   });
 
-  h += '<div class="foot"><p>This ranking comes from a batch reference built on four past exams. It is not official from the faculty, and it does not mean a low tier cannot come up or a high tier is guaranteed. Every lecture stays fair game.</p>';
-  h += '<p>The mapping to chapters is ours: where a lecture name did not clearly match a section here, it is listed as unmapped rather than guessed.</p></div>';
+  h += '<div class="foot"><p class="ar" dir="rtl">الترتيب ده جاي من مرجع من الدفعة مبني على أربع امتحانات فاتت. مش رسمي من الكلية، ومش معناه إن مستوى واطي مش هييجي أو إن مستوى عالي مضمون. كل المحاضرات داخلة.</p>';
+  h += '<p class="ar" dir="rtl">ربط المحاضرات بالفصول ده بتاعنا: أي محاضرة اسمها مش واضح إنه بيطابق فصل هنا، بنكتبها إنها مش مربوطة بدل ما نخمّن.</p></div>';
   return h;
 }
 

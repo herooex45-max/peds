@@ -2061,6 +2061,7 @@ function landingPage(){
   h += '</div></div>';
 
   h += '<div class="sec"><div class="sec-head"><h2 class="sec-title">Practice</h2></div><div class="rows">';
+  h += practiceRow('#/past', 'book', 'Past papers', 'Real papers from your batch, keyed as printed', '5');
   h += practiceRow('#/warmup', 'bolt', 'Warm-up', 'Ten repeated questions, answers at the end', '10');
   h += practiceRow('#/cards', 'cards', 'Flashcards', 'Written questions, model answer behind', String(WRITTEN.length));
   h += practiceRow('#/numbers', 'hash', 'Numbers', 'Every dose and cut-off from the explanations', '');

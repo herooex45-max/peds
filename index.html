@@ -2773,6 +2773,17 @@ function priorityPage(){
   h += '<div style="margin:6px 0 4px"><span class="eyebrow">From your batch</span><h1 class="h1" style="font-size:1.75rem">Priority</h1>';
   h += '<p class="lede">The lecture ranking circulating in your batch, sorted into three tiers by how often each came up in four past papers. Every lecture opens the questions that cover it.</p></div>';
 
+  h += '<section class="tier t1" style="margin-top:18px">';
+  h += '<div class="tier-head"><span class="tier-tag">From him</span><span class="tier-title">He named this one himself</span><span class="sec-meta">1</span></div>';
+  h += '<p class="tier-blurb">Sent on 15 December, in his own words, about the written paper. This one is not from the cohort list and it sits above the tiers because he put it there.</p>';
+  h += '<a class="prio-row" href="#/t/neurology/s3"><span class="prio-name">Breath holding attacks</span>';
+  h += '<span class="prio-go">' + icon('chev', 15) + '</span>';
+  h += '<span class="prio-meta">1 MCQ in this bank &middot; no written question</span>';
+  h += '<span class="prio-why">The bank is thin here: one MCQ under Childhood Epilepsies, nothing written. The past papers do test it, so the questions to revise from are in Past papers.</span>';
+  h += '</a>';
+  h += '<p class="tier-blurb" style="margin-top:8px">The past papers are where it actually shows up: <a href="#/past/57th/final" style="color:inherit;text-decoration:underline">57th Final, Q35</a> asks it as an MCQ with the key printed (B), and <a href="#/past/60th/final" style="color:inherit;text-decoration:underline">60th Final, Q5</a> names cyanotic breath-holding spells in a written question.</p>';
+  h += '</section>';
+
   var w = PRIORITY.mcqWarning;
   h += '<div class="callout"><p class="callout-h">' + icon('bolt', 15) + '<span>Read this before you skip anything</span></p>';
   h += '<p>' + esc(w.text) + '</p><div class="callout-chips">';

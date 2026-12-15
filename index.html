@@ -704,6 +704,35 @@ html[data-theme="dark"] .pq-verdict.is-ok{ color:#5fd0ae }
 html[data-theme="dark"] .pq-verdict.is-no{ color:#e8835a }
 html[data-theme="dark"] .pq-link a{ color:#5fd0ae; border-bottom-color:rgba(95,208,174,.35) }
 
+/* ---------- bottom tab bar ---------- */
+.tabbar{
+  position:fixed; left:0; right:0; bottom:0; z-index:40;
+  display:flex; gap:2px; padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));
+  background:color-mix(in srgb, var(--surface) 94%, transparent);
+  -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+  border-top:1px solid var(--line);
+}
+.tab{
+  flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; gap:3px;
+  padding:5px 2px 4px; border-radius:12px; text-decoration:none; color:var(--ink-3);
+  font-size:.625rem; line-height:1.2; -webkit-tap-highlight-color:transparent;
+}
+.tab svg{ width:22px; height:22px; flex:none; }
+.tab span{ display:block; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,var(--ff); }
+.tab.is-on{ color:var(--accent); }
+.tab.is-on svg{ stroke-width:2.1; }
+.tab.is-on span{ font-weight:700; }
+.tab:active{ background:var(--soft); }
+body{ padding-bottom:calc(62px + env(safe-area-inset-bottom,0px)); }
+.selina{ bottom:calc(70px + env(safe-area-inset-bottom,0px)); }
+@media (min-width:700px){
+  .tabbar{ left:50%; transform:translateX(-50%); right:auto; width:520px; bottom:14px;
+    border:1px solid var(--line); border-radius:18px; box-shadow:var(--sh2); }
+  body{ padding-bottom:96px; }
+  .selina{ bottom:96px; }
+}
+
 </style>
 </head>
 <body>
@@ -3196,6 +3225,17 @@ function render(){
   if(helpOpen) html += helpSheet();
   document.getElementById('app').innerHTML = html;
   document.title = view.title + ' — Med for Mustafa';
+  var tb = document.getElementById('tabbar');
+  if(tb){
+    var act = hash.indexOf('#/past') === 0 ? 'past'
+      : (hash === '#/quick' || hash === '#/warmup' || hash === '#/exam' || hash === '#/due' || hash === '#/due-run') ? 'review'
+      : hash === '#/priority' ? 'prio'
+      : hash === '#/stats' ? 'stats' : 'home';
+    for(var ti = 0; ti < tb.children.length; ti++){
+      var a = tb.children[ti];
+      if(a.getAttribute('data-tab') === act) a.classList.add('is-on'); else a.classList.remove('is-on');
+    }
+  }
   if(hash !== lastHash){ window.scrollTo(0, 0); lastHash = hash; }
   if(sessTimer){ clearInterval(sessTimer); sessTimer = null; }
   if(sess && sess.mode === 'exam' && !sess.done && hash === '#/exam') sessTimer = setInterval(sessTick, 1000);
@@ -3464,5 +3504,12 @@ if('serviceWorker' in navigator && location.protocol === 'https:'){
 }
 
 </script>
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+<a class="tab" href="#/" data-tab="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4 12 4.4l8 7"/><path d="M6.6 9.9V20h10.8V9.9"/></svg><span dir="rtl" lang="ar">الرئيسية</span></a>
+<a class="tab" href="#/quick" data-tab="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.8l12 7.2-12 7.2z"/></svg><span dir="rtl" lang="ar">مراجعة</span></a>
+<a class="tab" href="#/past" data-tab="past"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.4A2 2 0 0 1 6 3.4h5v17H6a2 2 0 0 0-2 2z"/><path d="M20 5.4a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/></svg><span dir="rtl" lang="ar">امتحانات سابقة</span></a>
+<a class="tab" href="#/priority" data-tab="prio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.6l8 4.2-8 4.2-8-4.2z"/><path d="M4 12.2l8 4.2 8-4.2M4 16.4l8 4.2 8-4.2"/></svg><span dir="rtl" lang="ar">الأولويات</span></a>
+<a class="tab" href="#/stats" data-tab="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span dir="rtl" lang="ar">تقدمي</span></a>
+</nav>
 </body>
 </html>

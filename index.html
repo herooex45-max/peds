@@ -684,6 +684,16 @@ html[data-theme="dark"] .sess-next{ background:var(--ink); color:#0e1012; }
 .pq-answer .pq-l{color:inherit}
 .pq-link{margin:6px 0 0;font-size:.8rem}
 .pq-link a{color:var(--accent,#0f6b57);text-decoration:none;border-bottom:1px solid rgba(15,107,87,.3)}
+.pq-prog{display:flex;align-items:center;gap:10px;margin:4px 0 12px;font-size:.8rem;color:var(--muted)}
+.pq-prog-bar{flex:1;height:6px;border-radius:3px;background:var(--soft);overflow:hidden;display:block}
+.pq-prog-bar span{display:block;height:100%;background:var(--ink);border-radius:3px}
+.pq-pick{cursor:pointer}
+.pq-pick:active{background:var(--soft)}
+.pq-opt.is-wrong{background:#fbe9e7;font-weight:600}
+.pq-opt.is-dim{opacity:.55}
+.pq-verdict{margin:8px 0 0;font-weight:700;font-size:.9rem}
+.pq-verdict.is-ok{color:#0f6b57}
+.pq-verdict.is-no{color:#a2401a}
 
 </style>
 </head>
@@ -962,6 +972,14 @@ function pastPaperPage(batch, slug){
     h += '<p>The scan does not show a clear letter in the margin for ' + (s.unclear === 1 ? 'one question' : s.unclear + ' questions') + ' here. ' + (s.unclear === 1 ? 'It is' : 'They are') + ' marked unclear rather than guessed.</p></div>';
   }
 
+  var runnable = list.filter(function(q){ return q.kind === 'mcq' && q.key; }).length;
+  if(runnable){
+    h += '<div class="cta-row" style="margin:2px 0 12px"><a class="btn btn-primary" href="#/past/' + p.batch + '/' + p.slug + '/run">Practise this paper</a>';
+    h += '<span class="sec-meta" style="align-self:center">' + runnable + ' question' + (runnable === 1 ? '' : 's') + ', scored at the end</span></div>';
+  } else if(s.answer){
+    h += '<div class="callout"><p class="callout-h">' + icon('help', 15) + '<span>An answer sheet, not a question paper</span></p>';
+    h += '<p>This paper prints each prompt with only the correct option, so there is nothing to choose. Practise mode skips it rather than scoring you against one option.</p></div>';
+  }
   var linked = list.filter(function(q){ return q.topic; }).length;
   if(linked){
     h += '<p class="sec-note">' + linked + ' of these ' + list.length + ' carry a chapter link, matched from their wording. The rest are left unlinked rather than pointed somewhere wrong.</p>';
@@ -1014,6 +1032,99 @@ function pastQ(q){
   h += '</div>';
   return h;
 }
+
+/* ---- Practise a paper end to end ---- */
+var pastRun = null;
+
+function pastRunStart(batch, slug){
+  var p = null;
+  PAST_PAPERS.forEach(function(x){ if(x.batch === batch && x.slug === slug) p = x; });
+  if(!p) return null;
+  var all = pastFor(p.batch, p.name);
+  var items = all.filter(function(q){ return q.kind === 'mcq' && q.key; });
+  pastRun = { batch: batch, slug: slug, paper: p, items: items, i: 0, picked: null, right: 0, wrong: [], total: all.length };
+  return pastRun;
+}
+
+function pastRunPage(batch, slug){
+  if(!pastRun || pastRun.batch !== batch || pastRun.slug !== slug) pastRunStart(batch, slug);
+  var r = pastRun;
+  if(!r) return notFoundPage();
+  var h = backLink('#/past/' + batch + '/' + slug, r.paper.name);
+
+  if(!r.items.length){
+    h += '<div class="callout"><p class="callout-h">' + icon('bolt', 15) + '<span>Nothing to run here</span></p>';
+    h += '<p>This paper prints answers without options, so there is nothing to pick. Read it on the paper page instead.</p></div>';
+    return h;
+  }
+
+  if(r.i >= r.items.length){
+    var pct = Math.round(100 * r.right / r.items.length);
+    h += '<div style="margin:6px 0 4px"><span class="eyebrow">' + r.batch + ' &middot; ' + esc(r.paper.name) + '</span>';
+    h += '<h1 class="h1" style="font-size:1.6rem">' + r.right + ' of ' + r.items.length + '</h1>';
+    h += '<p class="lede">' + pct + '% right. ' + (r.wrong.length ? r.wrong.length + ' to look at again below.' : 'Nothing wrong.') + '</p></div>';
+    if(r.wrong.length){
+      h += '<div class="sec"><div class="sec-head"><h2 class="sec-title">Worth another look</h2><span class="sec-meta">' + r.wrong.length + '</span></div>';
+      r.wrong.forEach(function(q){
+        h += '<div class="pq"><div class="pq-n">Q' + q.n + '</div><p class="pq-stem">' + esc(q.stem) + '</p>';
+        h += '<p class="pq-key">Key: <b>' + q.key + '</b>' + (q.options[q.key] ? ' &mdash; ' + esc(q.options[q.key]) : '') + '</p>';
+        if(q.topic) h += '<p class="pq-link"><a href="#/t/' + q.topic + '/' + q.anchor + '">' + esc(q.topicName) + ' &middot; ' + esc(q.sub) + '</a></p>';
+        h += '</div>';
+      });
+      h += '</div>';
+    }
+    h += '<div class="cta-row" style="margin-top:8px"><a class="btn btn-primary" href="#/past/' + batch + '/' + slug + '/run" data-past-again="1">Run it again</a>';
+    h += '<a class="btn btn-ghost" href="#/past/' + batch + '/' + slug + '">Back to the paper</a></div>';
+    return h;
+  }
+
+  var q = r.items[r.i];
+  h += '<div class="pq-prog"><span class="pq-prog-bar"><span style="width:' + Math.round(100 * r.i / r.items.length) + '%"></span></span><span class="num">' + (r.i + 1) + ' / ' + r.items.length + '</span></div>';
+  h += '<div class="pq"><div class="pq-n">Q' + q.n + '</div>';
+  h += '<p class="pq-stem">' + esc(q.stem) + '</p>';
+  h += '<ol class="pq-opts">';
+  ['A','B','C','D','E'].forEach(function(L){
+    if(!q.options[L]) return;
+    var cls = 'pq-opt pq-pick';
+    if(r.picked){
+      if(L === q.key) cls += ' is-key';
+      else if(L === r.picked) cls += ' is-wrong';
+      else cls += ' is-dim';
+    }
+    h += '<li class="' + cls + '" data-past-pick="' + L + '"><span class="pq-l">' + L + '</span><span>' + esc(q.options[L]) + '</span></li>';
+  });
+  h += '</ol>';
+  if(r.picked){
+    var ok = r.picked === q.key;
+    h += '<p class="pq-verdict ' + (ok ? 'is-ok' : 'is-no') + '">' + (ok ? 'Right' : 'Key is ' + q.key) + '</p>';
+    if(q.topic) h += '<p class="pq-link"><a href="#/t/' + q.topic + '/' + q.anchor + '">' + esc(q.topicName) + ' &middot; ' + esc(q.sub) + '</a></p>';
+    h += '<div class="cta-row" style="margin-top:10px"><button type="button" class="btn btn-primary" data-past-next="1">' + (r.i + 1 === r.items.length ? 'Finish' : 'Next question') + '</button></div>';
+  }
+  h += '</div>';
+  if(r.total !== r.items.length){
+    h += '<p class="sec-note" style="margin-top:10px">' + (r.total - r.items.length) + ' of the ' + r.total + ' items on this paper have no readable key, so they are not in the run.</p>';
+  }
+  return h;
+}
+
+document.addEventListener('click', function(ev){
+  var el;
+  if((el = ev.target.closest('[data-past-pick]')) && pastRun && !pastRun.picked){
+    var L = el.getAttribute('data-past-pick');
+    var q = pastRun.items[pastRun.i];
+    pastRun.picked = L;
+    if(L === q.key) pastRun.right++;
+    else pastRun.wrong.push(q);
+    render();
+    return;
+  }
+  if((el = ev.target.closest('[data-past-next]')) && pastRun){
+    pastRun.i++; pastRun.picked = null;
+    render();
+    window.scrollTo(0, 0);
+    return;
+  }
+});
 </script>
 <script>
 var SELINA = {
@@ -2894,6 +3005,7 @@ function routeView(hash){
   if(hash === '#/numbers') return { html: numbersPage(), title: 'Numbers' };
   if(hash === '#/priority') return { html: priorityPage(), title: 'Priority' };
   if(hash === '#/past') return { html: pastPage(), title: 'Past papers' };
+  if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)\/run$/))) return { html: pastRunPage(m[1], m[2]), title: 'Practise' };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)$/))) return { html: pastPaperPage(m[1], m[2]), title: 'Past paper' };
   if((m = hash.match(/^#\/t\/([a-zA-Z]+)\/([sl])(\d+)$/)) && BY_ID[m[1]]){
     var pi = TOPICS.map(function(t){ return t.id; }).indexOf(m[1]);

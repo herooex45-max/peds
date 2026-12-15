@@ -3019,7 +3019,7 @@ function helpSheet(){
   h += '<div class="sheet-grab"></div>';
   h += '<div class="sheet-head"><h2 class="sheet-title">إزاي تستخدم الموقع</h2><button type="button" class="iconbtn sheet-x" data-help-close="1" aria-label="Close">' + icon('x',16) + '</button></div>';
 
-  h += '<div class="sheet-sec"><h3>الامتحان التجريبي</h3><p>من الرئيسية اضغط <span class="ltr-term">Mock exam · 20 questions</span>. بيجيب ٢٠ سؤال عشوائي من السبع شباتر. العدّاد بيمشي من أول سؤال، ومفيش إجابات بتظهر لحد الآخر. في الآخر بتشوف درجتك، وكل سؤال غلط بيظهر بالشرح بتاعه عشان تراجعه. لو خلصت بدري اضغط <span class="ltr-term">End</span>.</p></div>';
+  h += '<div class="sheet-sec"><h3>الامتحان التجريبي</h3><p>من الرئيسية اضغط <span class="ltr-term">Mock exam · 20 questions</span>. بيجيب ٢٠ سؤال عشوائي من السبع شباتر. العدّاد بيمشي من أول سؤال، ومفيش إجابات بتظهر لحد الآخر. في الآخر بتشوف درجتك، وكل سؤال غلط بيظهر بالشرح بتاعه عشان تراجعه. لو خلصت بدري اضغط <span class="ltr-term">خلّص</span>.</p></div>';
 
   h += '<div class="sheet-sec"><h3>Quick review</h3><p>سؤال واحد في الشاشة. أول ما تختار الإجابة يظهر التصحيح والشرح على طول. الموقع فاكر وقفت فين، فلو قفلت ورجعت تاني بتكمل من نفس السؤال.</p><p>على الكمبيوتر: <span class="ltr-term">1</span> لحد <span class="ltr-term">5</span> تختار، و<span class="ltr-term">Enter</span> للسؤال اللي بعده.</p></div>';
 
@@ -3029,19 +3029,19 @@ function helpSheet(){
 
   h += '<div class="sheet-sec"><h3>Weak points و Starred</h3><p>اللي بتغلط فيه بيروح لوحده على <span class="ltr-term">Weak points</span>، وأول ما تجاوبه صح بيخرج من القايمة. والنجمة اللي فوق كل سؤال بتحفظه في <span class="ltr-term">Starred</span> عشان ترجعله وقت ما تحب.</p></div>';
 
-  h += '<div class="sheet-sec"><h3>Flashcards</h3><p>كروت من الأسئلة المقالية. السؤال قدامك، اضغط <span class="ltr-term">Show the model answer</span> تشوف الإجابة النموذجية، وبعدها <span class="ltr-term">Known</span> لو عارفها، أو <span class="ltr-term">Not known</span> لو محتاج ترجعها. اللي تقول عليه مش عارف بيرجعلك تاني لوحده.</p></div>';
+  h += '<div class="sheet-sec"><h3>Flashcards</h3><p>كروت من الأسئلة المقالية. السؤال قدامك، اضغط <span class="ltr-term">وريني الإجابة</span> تشوف الإجابة النموذجية، وبعدها <span class="ltr-term">عارفها</span> لو عارفها، أو <span class="ltr-term">مش عارفها</span> لو محتاج ترجعها. اللي تقول عليه مش عارف بيرجعلك تاني لوحده.</p></div>';
 
   h += '<div class="sheet-sec"><h3>Numbers</h3><p>كل رقم وجرعة وحد فاصل اللي في الشروح، مجمّعين في صفحة واحدة. دوس على <span class="ltr-term">Q</span> جنب أي سطر تروح للسؤال نفسه.</p></div>';
 
   h += '<div class="sheet-sec"><h3>Due for review</h3><p>أي حاجة غلطت فيها أو قلت عليها مش عارف بترجع بعد يوم، وبعدها تلات أيام، وبعدها أسبوع. اللي بييجي في ميعاده بتلاقيه في <span class="ltr-term">Due for review</span>.</p></div>';
 
-  h += '<div class="sheet-sec"><h3>امتحانات سابقة</h3><p>صفحة <span class="ltr-term">Past papers</span> فيها ١٤ ورقة حقيقية من دفعات ٥٧ لـ ٦١، سؤال سؤال. كل ورقة مكتوب عليها الدفعة ونوعها، وكل سؤال جنبه الإجابة اللي الورقة نفسها كاتباها في الهامش. لو الهامش مش مقروء في السكان بيقول <span class="ltr-term">unclear</span> ومش بيخمّن.</p><p>بعض الأوراق مطبوعة كـ<span class="ltr-term">answer sheet</span>: السؤال وبعده الإجابة الصح بس من غير اختيارات. دي بتظهر زي ما هي في قسم <span class="ltr-term">Printed with the answer</span>.</p><p>وفي زرار <span class="ltr-term">Practise this paper</span> على كل ورقة فيها اختيارات: بتحل الورقة سؤال ورا سؤال، وبتشوف صح ولا غلط على طول، وفي الآخر درجة وقايمة باللي غلطت فيه. الأسئلة اللي إجابتها unclear مش بتتحسب غلط.</p><p>تحت كل سؤال فيه لينك للشابتر والجزء اللي بيغطيه، لو المطابقة كانت واضحة. اللي مش واضح سايبه من غير لينك.</p></div>';
+  h += '<div class="sheet-sec"><h3>امتحانات سابقة</h3><p>صفحة <span class="ltr-term">Past papers</span> فيها ١٤ ورقة حقيقية من دفعات ٥٧ لـ ٦١، سؤال سؤال. كل ورقة مكتوب عليها الدفعة ونوعها، وكل سؤال جنبه الإجابة اللي الورقة نفسها كاتباها في الهامش. لو الهامش مش مقروء في السكان بيقول <span class="ltr-term">unclear</span> ومش بيخمّن.</p><p>بعض الأوراق مطبوعة كـ<span class="ltr-term">answer sheet</span>: السؤال وبعده الإجابة الصح بس من غير اختيارات. دي بتظهر زي ما هي في قسم <span class="ltr-term">Printed with the answer</span>.</p><p>وفي زرار <span class="ltr-term">حلّ الورقة دي</span> على كل ورقة فيها اختيارات: بتحل الورقة سؤال ورا سؤال، وبتشوف صح ولا غلط على طول، وفي الآخر درجة وقايمة باللي غلطت فيه. الأسئلة اللي إجابتها unclear مش بتتحسب غلط.</p><p>تحت كل سؤال فيه لينك للشابتر والجزء اللي بيغطيه، لو المطابقة كانت واضحة. اللي مش واضح سايبه من غير لينك.</p></div>';
 
   h += '<div class="sheet-sec"><h3>البحث</h3><p>زرار البحث اللي فوق بيدور في نص كل الأسئلة والاختيارات. شغال من أي صفحة.</p></div>';
 
   h += '<div class="sheet-sec"><h3>الوضع الليلي وحجم الخط</h3><p>زرار القمر بتبدّل بين النور والضلمة، وزرار <span class="ltr-term">A</span> بيكبّر الخط ويصغّره. الاتنين بيتحفظوا، فمش هتظبطهم كل مرة.</p></div>';
 
-  h += '<div class="sheet-sec"><h3>لينك لسؤال واحد</h3><p>تحت أي شرح فيه <span class="ltr-term">Copy link</span>. لو بعت اللينك لحد، بيفتح على السؤال ده لوحده.</p></div>';
+  h += '<div class="sheet-sec"><h3>لينك لسؤال واحد</h3><p>تحت أي شرح فيه <span class="ltr-term">انسخ اللينك</span>. لو بعت اللينك لحد، بيفتح على السؤال ده لوحده.</p></div>';
 
   h += '<div class="sheet-sec"><h3>من غير نت</h3><p>أول ما تفتح الصفحة مرة وهي عليها نت، بتتخزن على جهازك، وبعد كده تفتحها من غير نت عادي. لو على الموبايل ضيفها للشاشة الرئيسية تبقى زي التطبيق.</p></div>';
 

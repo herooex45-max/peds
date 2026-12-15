@@ -630,6 +630,40 @@ html[data-theme="dark"] .sess-next{ background:var(--ink); color:#0e1012; }
   .num-l{ grid-column:1 / span 2; grid-row:2; }
 }
 
+/* ============ priority view ============ */
+.callout{
+  margin:20px 0 0; padding:16px; border-radius:var(--r3);
+  background:var(--gold-soft); border:1px solid color-mix(in srgb, var(--gold) 34%, transparent);
+}
+.callout-h{ display:flex; align-items:center; gap:7px; margin:0 0 6px; font-size:.6875rem; letter-spacing:.13em; text-transform:uppercase; font-weight:800; color:var(--gold); }
+.callout p{ margin:0; font-size:.9375rem; line-height:1.6; color:var(--ink); }
+.callout-chips{ display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 0; }
+.callout-chip{ font-size:.75rem; padding:4px 10px; border-radius:99px; background:var(--surface); border:1px solid color-mix(in srgb, var(--gold) 26%, transparent); color:var(--ink); text-decoration:none; }
+.callout-chip:hover{ text-decoration:none; border-color:var(--gold); }
+.tier{ margin:34px 0 0; }
+.tier-head{ display:flex; align-items:baseline; gap:10px; margin:0 0 4px; }
+.tier-tag{ font-size:.6875rem; letter-spacing:.14em; text-transform:uppercase; font-weight:800; }
+.tier.t1 .tier-tag{ color:var(--bad); }
+.tier.t2 .tier-tag{ color:var(--gold); }
+.tier.t3 .tier-tag{ color:var(--accent); }
+.tier-title{ font-size:.9375rem; font-weight:700; }
+.tier-blurb{ margin:0 0 12px; font-size:.8125rem; line-height:1.6; color:var(--ink-2); }
+.prio-row{
+  display:grid; grid-template-columns:1fr auto; gap:2px 12px; align-items:baseline;
+  padding:12px 14px; margin:0 0 8px; background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--r2); text-decoration:none; color:var(--ink);
+  transition:border-color .15s, transform .12s;
+}
+.prio-row:hover{ text-decoration:none; border-color:var(--line-2); transform:translateY(-1px); }
+.prio-name{ font-size:.9375rem; font-weight:650; line-height:1.35; }
+.prio-go{ grid-column:2; grid-row:1 / span 2; align-self:center; color:var(--ink-3); }
+.prio-meta{ grid-column:1; font-size:.75rem; color:var(--ink-3); font-variant-numeric:tabular-nums; }
+.prio-why{ grid-column:1 / span 2; font-size:.75rem; color:var(--ink-3); margin-top:3px; line-height:1.5; }
+.prio-row.is-unmapped{ border-style:dashed; background:transparent; }
+.prio-row.is-unmapped .prio-go{ color:var(--ink-3); }
+.prio-links{ grid-column:1 / span 2; display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.prio-links .tool{ text-decoration:none; }
+
 </style>
 </head>
 <body>
@@ -733,6 +767,90 @@ var NUMBERS = [
   {t:"nephrology", v:"50%", l:"RIFLE injury stage: GFR fall", q:284},
   {t:"nephrology", v:"75%", l:"RIFLE failure stage: GFR fall", q:284}
 ];
+</script>
+<script>
+/* Lecture priorities, as circulated in his batch.
+   Source: a WhatsApp reference from a batch mate, built from four past papers.
+   It is guidance, not an official ranking, and the page says so. */
+var PRIORITY = {
+  tiers: [
+    {
+      key: "t1", label: "Tier 1", title: "Highest priority for the written paper",
+      blurb: "Repeated in past papers clearly. If time is short, start here and make sure you can write the core questions.",
+      items: [
+        { n: "PEM & failure to thrive", t: "nutrition", lec: "PROTEIN CALORIC (ENERGY) MALNUTRITION", note: "PEM is the malnutrition lecture" },
+        { n: "Vitamin D deficiency & rickets", t: "nutrition", sub: "RICKETS" },
+        { n: "Hypothyroidism", t: "endocrinology", sub: "HYPOTHYROIDISM" },
+        { n: "Neonatal jaundice", t: "neonatology", sub: "NEONATAL JAUNDICE" },
+        { n: "Teratogenic agents", t: "genetics", sub: "TERATOGENICITY" },
+        { n: "Perinatal asphyxia (HIE)", t: "neonatology", sub: "PERINATAL ASPHYXIA" },
+        { n: "Nephrotic syndrome", t: "nephrology", sub: "NEPHROTIC SYNDROME" },
+        { n: "Neonatal sepsis", t: "neonatology", sub: "NEONATAL SEPSIS" },
+        { n: "Modes of inheritance", t: "genetics", sub: "MODES OF INHERITANCE" }
+      ]
+    },
+    {
+      key: "t2", label: "Tier 2", title: "Important, needs real focus",
+      blurb: "Past written questions or clear MCQ repetition. Cover definitions, causes, clinical features, investigations and management.",
+      items: [
+        { n: "Breastfeeding", t: "nutrition", sub: "BREAST FEEDING" },
+        { n: "Down syndrome", t: "genetics", sub: "DOWN SYNDROME" },
+        { n: "Childhood epilepsies", t: "neurology", sub: "CHILDHOOD EPILEPSIES" },
+        { n: "UTI", t: "nephrology", sub: "UTI" },
+        { n: "Short stature", t: "endocrinology", sub: "SHORT STATURE" },
+        { n: "DKA", t: "endocrinology", sub: "DIABETIC KETOACIDOSIS" },
+        { n: "Diabetes mellitus", t: "endocrinology", sub: "DIABETES MELLITUS" },
+        { n: "Genetic counselling & pedigree", t: "genetics", sub: "GENETIC COUNSELLING" },
+        { n: "Floppy infant", t: "neurology", sub: "FLOPPY INFANT" },
+        { n: "Acute flaccid paralysis", t: "neurology", sub: "ACUTE FLACCID PARALYSIS" },
+        { n: "Acute kidney injury", t: "nephrology", sub: "ACUTE KIDNEY INJURY" },
+        { n: "Cerebral palsy", t: "neurology", sub: "CEREBRAL PALSY" },
+        { n: "Acute glomerulonephritis", t: "nephrology", sub: "NEPHRITIC SYNDROME", note: "The nephritic syndrome lecture covers acute glomerulonephritis" },
+        { n: "Other common genetic disorders", t: "genetics", sub: null, chapters: ["genetics"], unmapped: "Sits across three sections here (other trisomies, sex chromosomal disorders, dysmorphology) and the reference does not say which" },
+        { n: "Newborn screening", t: "genetics", sub: null, chapters: ["genetics","endocrinology"], unmapped: "No lecture of this name here. The screening questions sit in genetics (PKU blood spot) and endocrinology (congenital hypothyroidism)" }
+      ]
+    },
+    {
+      key: "t3", label: "Tier 3", title: "Do not abandon, cover with focus",
+      blurb: "Smart coverage: the high-yield points, the MCQs, the definitions and the main comparisons.",
+      items: [
+        { n: "LBW & prematurity", t: "neonatology", sub: "LOW BIRTH WEIGHT & PREMATURITY" },
+        { n: "Examination of the newborn", t: "neonatology", sub: "EXAMINATION OF THE NEWBORN" },
+        { n: "Thermoregulation", t: "neonatology", sub: "THERMOREGULATION" },
+        { n: "Calcium homeostasis", t: "endocrinology", sub: "CALCIUM HOMEOSTASIS" },
+        { n: "Disorders of head size", t: "neurology", sub: "DISORDERS OF HEAD SIZE" },
+        { n: "Neonatal resuscitation", t: "neonatology", sub: "NEONATAL RESUSCITATION" },
+        { n: "Nutritional requirements", t: "nutrition", sub: "NUTRITIONAL REQUIREMENTS" },
+        { n: "Neonatal respiratory distress & cyanosis", t: "neonatology", sub: "NEONATAL RESPIRATORY DISTRESS & CYANOSIS" },
+        { n: "Hematuria", t: "nephrology", lec: "HEMATURIA" },
+        { n: "Bleeding disorders in the newborn", t: "neonatology", sub: "BLEEDING DISORDERS IN THE NEWBORN" },
+        { n: "Hypoglycemia & IDM", t: "neonatology", sub: "NEONATAL HYPOGLYCEMIA & IDM" },
+        { n: "Artificial feeding & weaning", t: "nutrition", sub: "FORMULA FEEDING & WEANING", note: "Formula feeding is the artificial feeding lecture" },
+        { n: "Birth injuries", t: "neonatology", sub: "BIRTH INJURIES" },
+        { n: "Puberty", t: "endocrinology", sub: "PUBERTY" },
+        { n: "Overview of pediatric nephrology", t: "nephrology", sub: null, chapterOnly: true, note: "No overview section; opens the nephrology chapter" },
+        { n: "Dysmorphic disorders", t: "genetics", sub: "DYSMORPHOLOGY DISORDERS" },
+        { n: "Neonatal seizures / hypocalcemia", t: "neonatology", sub: "NEONATAL SEIZURES", second: "NEONATAL HYPOCALCEMIA", note: "Two sections: seizures and hypocalcaemia" },
+        { n: "Motor system & myopathies", t: "neurology", sub: "DISORDERS OF MOTOR DEVELOPMENT & MYOPATHIES" },
+        { n: "Behavior disorders", t: "neurology", sub: "BEHAVIOR DISORDERS" },
+        { n: "Small for gestational age", t: "neonatology", sub: "SMALL FOR GESTATIONAL AGE" },
+        { n: "Communication skills", t: null, sub: null, chapters: [], unmapped: "Not a lecture in this bank. None of the seven chapters covers it, so there is nothing to open" }
+      ]
+    }
+  ],
+  mcqWarning: {
+    text: "Written repetition alone must not decide how important a lecture is. Some lectures have few or no past written questions and a large number of MCQs.",
+    items: [
+      { n: "Growth & development", t: "growthdevelopment", sub: "GROWTH & DEVELOPMENT" },
+      { n: "Down syndrome", t: "genetics", sub: "DOWN SYNDROME" },
+      { n: "Neonatal resuscitation", t: "neonatology", sub: "NEONATAL RESUSCITATION" },
+      { n: "Neonatal respiratory distress & cyanosis", t: "neonatology", sub: "NEONATAL RESPIRATORY DISTRESS & CYANOSIS" },
+      { n: "Nutritional requirements", t: "nutrition", sub: "NUTRITIONAL REQUIREMENTS" },
+      { n: "LBW & prematurity", t: "neonatology", sub: "LOW BIRTH WEIGHT & PREMATURITY" },
+      { n: "Hypoglycemia & IDM", t: "neonatology", sub: "NEONATAL HYPOGLYCEMIA & IDM" }
+    ]
+  }
+};
 </script>
 <script>
 var SELINA = {
@@ -1828,6 +1946,7 @@ function landingPage(){
   h += practiceRow('#/warmup', 'bolt', 'Warm-up', 'Ten repeated questions, answers at the end', '10');
   h += practiceRow('#/cards', 'cards', 'Flashcards', 'Written questions, model answer behind', String(WRITTEN.length));
   h += practiceRow('#/numbers', 'hash', 'Numbers', 'Every dose and cut-off from the explanations', '');
+  h += practiceRow('#/priority', 'layers', 'Priority', 'Lectures ranked by how often they came up', String(PRIORITY.tiers.reduce(function(a,t){ return a + t.items.length; }, 0)));
   h += practiceRow('#/due', 'clock', 'Due for review', 'One day, three days, a week', due ? String(due) : '0', due ? '' : 'is-off');
   h += practiceRow('#/weak', 'target', 'Weak points', 'Questions you got wrong', String(weakList().length));
   h += practiceRow('#/starred', 'star', 'Starred', 'Questions you kept', String(starredList().length));
@@ -1870,10 +1989,10 @@ function chapterPage(topic, index){
 
   h += "<div class=\"topic-tools\"><button type=\"button\" class=\"tool" + (repeatedOnly ? " is-on" : "") + "\" data-repeated-toggle=\"1\" aria-pressed=\"" + (repeatedOnly ? "true" : "false") + "\" style=\"" + (repeatedOnly ? "background:var(--ink);color:var(--paper);border-color:var(--ink)" : "") + "\">Repeated only &middot; " + st.rep + "</button></div>";
 
-  topic.subs.forEach(function(sub){
+  topic.subs.forEach(function(sub, si){
     var list = repeatedOnly ? sub.items.filter(isRep) : sub.items;
     if(!list.length) return;
-    h += "<h2 class=\"sub-title\"><span>" + esc(String(sub.en || "").replace(/_/g, " ")) + "</span></h2>";
+    h += "<h2 class=\"sub-title\" id=\"s" + si + "\"><span>" + esc(String(sub.en || "").replace(/_/g, " ")) + "</span></h2>";
     list.forEach(function(it){ h += mcqCard({ item: it, topic: topic }); });
   });
 
@@ -1881,12 +2000,12 @@ function chapterPage(topic, index){
     h += "<h2 class=\"sub-title\">" + icon("pencil", 16) + "<span>Written questions</span></h2>";
     var lecs = [];
     topic.written.forEach(function(w){ if(w.lec && lecs.indexOf(w.lec) === -1) lecs.push(w.lec); });
-    lecs.forEach(function(lec){
+    lecs.forEach(function(lec, li){
       var items = topic.written.filter(function(w){ return w.lec === lec; });
       var ordered = items.filter(function(w){ return (w.ecount || 0) >= 2; }).sort(function(a, b){ return (b.ecount || 0) - (a.ecount || 0); })
         .concat(items.filter(function(w){ return (w.ecount || 0) === 1; }))
         .concat(items.filter(function(w){ return !(w.ecount || 0); }));
-      h += "<div class=\"lec-block\"><h3 class=\"lec-title\" dir=\"ltr\">" + esc(lec) + "</h3>";
+      h += "<div class=\"lec-block\" id=\"l" + li + "\"><h3 class=\"lec-title\" dir=\"ltr\">" + esc(lec) + "</h3>";
       ordered.slice(0, 8).forEach(function(w){ h += writtenCard({ item: w, topic: topic }); });
       if(ordered.length > 8){
         lazySeq++;
@@ -2307,6 +2426,99 @@ function numbersPage(){
 }
 
 /* =====================================================================
+   Priority — lectures ranked by how often they came up
+   ===================================================================== */
+function lecList(topic){
+  var out = [];
+  (topic.written || []).forEach(function(w){ if(w.lec && out.indexOf(w.lec) === -1) out.push(w.lec); });
+  return out;
+}
+function prioCounts(it){
+  if(!it.t || !BY_ID[it.t]) return { mcq: 0, written: 0 };
+  var tp = BY_ID[it.t], mcq = 0, written = 0;
+  var names = [];
+  if(it.sub) names.push(it.sub);
+  if(it.second) names.push(it.second);
+  names.forEach(function(nm){
+    var s = tp.subs.filter(function(x){ return x.en === nm; })[0];
+    if(s) mcq += s.items.length;
+    written += (tp.written || []).filter(function(w){ return w.lec === nm; }).length;
+  });
+  if(it.lec) written += (tp.written || []).filter(function(w){ return w.lec === it.lec; }).length;
+  return { mcq: mcq, written: written };
+}
+function prioHref(it){
+  if(!it.t || !BY_ID[it.t] || it.unmapped) return null;
+  var tp = BY_ID[it.t];
+  if(it.sub){
+    var idx = -1;
+    tp.subs.forEach(function(s, i){ if(s.en === it.sub) idx = i; });
+    if(idx >= 0) return '#/t/' + it.t + '/s' + idx;
+  }
+  if(it.lec){
+    var li = lecList(tp).indexOf(it.lec);
+    if(li >= 0) return '#/t/' + it.t + '/l' + li;
+  }
+  return '#/' + it.t;
+}
+function prioRow(it){
+  var href = prioHref(it);
+  var c = prioCounts(it);
+  if(!href){
+    var u = '<div class="prio-row is-unmapped"><span class="prio-name">' + esc(it.n) + '</span>';
+    u += '<span class="prio-go">' + icon('help', 15) + '</span>';
+    u += '<span class="prio-why">' + esc(it.unmapped || 'No clear match in this bank') + '</span>';
+    if(it.chapters && it.chapters.length){
+      u += '<span class="prio-links">';
+      it.chapters.forEach(function(cid){
+        if(BY_ID[cid]) u += '<a class="tool" href="#/' + cid + '">Browse ' + esc(BY_ID[cid].name) + '</a>';
+      });
+      u += '</span>';
+    }
+    u += '</div>';
+    return u;
+  }
+  var bits = [];
+  if(BY_ID[it.t]) bits.push(BY_ID[it.t].name);
+  if(it.chapterOnly) bits.push('whole chapter');
+  if(c.mcq) bits.push(c.mcq + ' MCQ');
+  if(c.written) bits.push(c.written + ' written');
+  var row = '<a class="prio-row" href="' + href + '"><span class="prio-name">' + esc(it.n) + '</span>';
+  row += '<span class="prio-go">' + icon('chev', 15) + '</span>';
+  row += '<span class="prio-meta">' + bits.join(' &middot; ') + '</span>';
+  if(it.note) row += '<span class="prio-why">' + esc(it.note) + '</span>';
+  row += '</a>';
+  return row;
+}
+function priorityPage(){
+  var h = backLink('#/', 'Home');
+  h += '<div style="margin:6px 0 4px"><span class="eyebrow">From your batch</span><h1 class="h1" style="font-size:1.75rem">Priority</h1>';
+  h += '<p class="lede">The lecture ranking circulating in your batch, sorted into three tiers by how often each came up in four past papers. Every lecture opens the questions that cover it.</p></div>';
+
+  var w = PRIORITY.mcqWarning;
+  h += '<div class="callout"><p class="callout-h">' + icon('bolt', 15) + '<span>Read this before you skip anything</span></p>';
+  h += '<p>' + esc(w.text) + '</p><div class="callout-chips">';
+  w.items.forEach(function(it){
+    var href = prioHref(it);
+    if(href) h += '<a class="callout-chip" href="' + href + '">' + esc(it.n) + '</a>';
+    else h += '<span class="callout-chip">' + esc(it.n) + '</span>';
+  });
+  h += '</div></div>';
+
+  PRIORITY.tiers.forEach(function(tier){
+    h += '<section class="tier ' + tier.key + '">';
+    h += '<div class="tier-head"><span class="tier-tag">' + esc(tier.label) + '</span><span class="tier-title">' + esc(tier.title) + '</span><span class="sec-meta">' + tier.items.length + '</span></div>';
+    h += '<p class="tier-blurb">' + esc(tier.blurb) + '</p>';
+    tier.items.forEach(function(it){ h += prioRow(it); });
+    h += '</section>';
+  });
+
+  h += '<div class="foot"><p>This ranking comes from a batch reference built on four past exams. It is not official from the faculty, and it does not mean a low tier cannot come up or a high tier is guaranteed. Every lecture stays fair game.</p>';
+  h += '<p>The mapping to chapters is ours: where a lecture name did not clearly match a section here, it is listed as unmapped rather than guessed.</p></div>';
+  return h;
+}
+
+/* =====================================================================
    Stats
    ===================================================================== */
 function statsPage(){
@@ -2432,7 +2644,7 @@ function helpSheet(){
 /* =====================================================================
    Search
    ===================================================================== */
-var searchOpen = false, helpOpen = false, selinaFadeTimer = null;
+var searchOpen = false, helpOpen = false, selinaFadeTimer = null, searchSeed = '';
 function searchResults(q){
   var term = String(q || '').trim().toLowerCase();
   if(term.length < 2) return '<p class="search-hint">Type at least two letters. It looks inside the question and every option.</p>';
@@ -2455,9 +2667,9 @@ function searchResults(q){
 }
 function searchPanel(){
   return '<div class="search-panel"><div class="search-in">'
-    + '<input type="search" class="search-field" id="search-field" placeholder="Search every question" aria-label="Search every question">'
+    + '<input type="search" class="search-field" id="search-field" placeholder="Search every question" aria-label="Search every question" value="' + esc(searchSeed) + '">'
     + '<button type="button" class="iconbtn" data-search-close="1" aria-label="Close search">' + icon('x',16) + '</button></div>'
-    + '<div class="search-res" id="search-res">' + searchResults('') + '</div></div>';
+    + '<div class="search-res" id="search-res">' + searchResults(searchSeed) + '</div></div>';
 }
 
 /* =====================================================================
@@ -2516,6 +2728,11 @@ function routeView(hash){
   if(hash === '#/due-run'){ ensureSession('due'); return { html: sessPage(), title: 'Due review' }; }
   if(hash === '#/due') return { html: duePage(), title: 'Due for review' };
   if(hash === '#/numbers') return { html: numbersPage(), title: 'Numbers' };
+  if(hash === '#/priority') return { html: priorityPage(), title: 'Priority' };
+  if((m = hash.match(/^#\/t\/([a-zA-Z]+)\/([sl])(\d+)$/)) && BY_ID[m[1]]){
+    var pi = TOPICS.map(function(t){ return t.id; }).indexOf(m[1]);
+    return { html: chapterPage(BY_ID[m[1]], pi), title: BY_ID[m[1]].name, focus: m[2] + m[3] };
+  }
   if(hash === '#/stats') return { html: statsPage(), title: 'Stats' };
   if(hash === '#/weak') return { html: listPage('weak'), title: 'Weak points' };
   if(hash === '#/starred') return { html: listPage('starred'), title: 'Starred' };
@@ -2553,6 +2770,10 @@ function render(){
     var f = document.getElementById('search-field');
     if(f) f.focus();
   }
+  if(view.focus){
+    var tgt = document.getElementById(view.focus);
+    if(tgt) window.scrollTo(0, tgt.getBoundingClientRect().top + window.scrollY - 68);
+  }
   paintSelina();
 }
 
@@ -2580,8 +2801,16 @@ document.addEventListener('click', function(ev){
 
   if((el = ev.target.closest('[data-help-open]'))){ helpOpen = true; render(); return; }
   if((el = ev.target.closest('[data-help-close]')) || ev.target.closest('[data-scrim]')){ helpOpen = false; render(); return; }
-  if((el = ev.target.closest('[data-search-open]'))){ searchOpen = true; render(); return; }
-  if((el = ev.target.closest('[data-search-close]'))){ searchOpen = false; render(); return; }
+  if((el = ev.target.closest('[data-search-open]'))){ searchOpen = true; searchSeed = ''; render(); return; }
+  if((el = ev.target.closest('[data-search-for]'))){
+    searchSeed = el.getAttribute('data-search-for');
+    searchOpen = true;
+    render();
+    var sf = document.getElementById('search-field');
+    if(sf){ sf.value = searchSeed; var sr = document.getElementById('search-res'); if(sr) sr.innerHTML = searchResults(searchSeed); }
+    return;
+  }
+  if((el = ev.target.closest('[data-search-close]'))){ searchOpen = false; searchSeed = ''; render(); return; }
   if((el = ev.target.closest('[data-theme-toggle]'))){ toggleTheme(); return; }
   if((el = ev.target.closest('[data-size-toggle]'))){ toggleSize(); return; }
   if((el = ev.target.closest('[data-selina-toggle]'))){

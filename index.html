@@ -1008,7 +1008,7 @@ function pastPaperPage(batch, slug){
 }
 
 function pastQ(q){
-  var h = '<div class="pq">';
+  var h = '<div class="pq" id="pq' + q.n + '">';
   h += '<div class="pq-n">Q' + q.n + '</div>';
   h += '<p class="pq-stem">' + esc(q.stem) + '</p>';
   if(q.kind === 'mcq'){
@@ -2973,6 +2973,8 @@ function helpSheet(){
 
   h += '<div class="sheet-sec"><h3>Due for review</h3><p>أي حاجة غلطت فيها أو قلت عليها مش عارف بترجع بعد يوم، وبعدها تلات أيام، وبعدها أسبوع. اللي بييجي في ميعاده بتلاقيه في <span class="ltr-term">Due for review</span>.</p></div>';
 
+  h += '<div class="sheet-sec"><h3>امتحانات سابقة</h3><p>صفحة <span class="ltr-term">Past papers</span> فيها ١٤ ورقة حقيقية من دفعات ٥٧ لـ ٦١، سؤال سؤال. كل ورقة مكتوب عليها الدفعة ونوعها، وكل سؤال جنبه الإجابة اللي الورقة نفسها كاتباها في الهامش. لو الهامش مش مقروء في السكان بيقول <span class="ltr-term">unclear</span> ومش بيخمّن.</p><p>بعض الأوراق مطبوعة كـ<span class="ltr-term">answer sheet</span>: السؤال وبعده الإجابة الصح بس من غير اختيارات. دي بتظهر زي ما هي في قسم <span class="ltr-term">Printed with the answer</span>.</p><p>وفي زرار <span class="ltr-term">Practise this paper</span> على كل ورقة فيها اختيارات: بتحل الورقة سؤال ورا سؤال، وبتشوف صح ولا غلط على طول، وفي الآخر درجة وقايمة باللي غلطت فيه. الأسئلة اللي إجابتها unclear مش بتتحسب غلط.</p><p>تحت كل سؤال فيه لينك للشابتر والجزء اللي بيغطيه، لو المطابقة كانت واضحة. اللي مش واضح سايبه من غير لينك.</p></div>';
+
   h += '<div class="sheet-sec"><h3>البحث</h3><p>زرار البحث اللي فوق بيدور في نص كل الأسئلة والاختيارات. شغال من أي صفحة.</p></div>';
 
   h += '<div class="sheet-sec"><h3>الوضع الليلي وحجم الخط</h3><p>زرار القمر بتبدّل بين النور والضلمة، وزرار <span class="ltr-term">A</span> بيكبّر الخط ويصغّره. الاتنين بيتحفظوا، فمش هتظبطهم كل مرة.</p></div>';
@@ -3003,12 +3005,23 @@ function searchResults(q){
   for(var j = 0; j < WRITTEN.length && hits.length < 60; j++){
     if(String(WRITTEN[j].item.q).toLowerCase().indexOf(term) !== -1) hits.push({ kind: 'written', rec: WRITTEN[j] });
   }
+  if(typeof PAST !== 'undefined'){
+    for(var k = 0; k < PAST.length && hits.length < 80; k++){
+      var pq = PAST[k];
+      var phay = (pq.stem + ' ' + Object.keys(pq.options || {}).map(function(L){ return pq.options[L]; }).join(' ')).toLowerCase();
+      if(phay.indexOf(term) !== -1) hits.push({ kind: 'past', rec: pq });
+    }
+  }
   if(!hits.length) return '<p class="search-hint">No question matches that.</p>';
   return hits.map(function(x){
     if(x.kind === 'mcq'){
       return '<a class="sres" href="#/q/' + x.rec.item.n + '"><span class="sres-n">' + x.rec.item.n + '</span><span class="sres-t">' + esc(x.rec.topic.name) + '</span><span class="sres-s" dir="ltr">' + esc(String(x.rec.item.stem).slice(0, 150)) + '</span></a>';
     }
-    return '<a class="sres" href="#/' + x.rec.topic.id + '"><span class="sres-n">W' + x.rec.item.n + '</span><span class="sres-t">' + esc(x.rec.topic.name) + ' &middot; written</span><span class="sres-s" dir="ltr">' + esc(String(x.rec.item.q).slice(0, 150)) + '</span></a>';
+    if(x.kind === 'written') return '<a class="sres" href="#/' + x.rec.topic.id + '"><span class="sres-n">W' + x.rec.item.n + '</span><span class="sres-t">' + esc(x.rec.topic.name) + ' &middot; written</span><span class="sres-s" dir="ltr">' + esc(String(x.rec.item.q).slice(0, 150)) + '</span></a>';
+    var slug = null;
+    PAST_PAPERS.forEach(function(p){ if(p.batch === x.rec.batch && p.name === x.rec.paper) slug = p.slug; });
+    var href = '#/past/' + x.rec.batch + '/' + slug + '/q' + x.rec.n;
+    return '<a class="sres" href="' + href + '"><span class="sres-n">P' + x.rec.n + '</span><span class="sres-t">' + esc(x.rec.batch) + ' ' + esc(x.rec.paper) + '</span><span class="sres-s" dir="ltr">' + esc(String(x.rec.stem).slice(0, 150)) + '</span></a>';
   }).join('');
 }
 function searchPanel(){
@@ -3077,6 +3090,7 @@ function routeView(hash){
   if(hash === '#/priority') return { html: priorityPage(), title: 'Priority' };
   if(hash === '#/past') return { html: pastPage(), title: 'Past papers' };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)\/run$/))) return { html: pastRunPage(m[1], m[2]), title: 'Practise' };
+  if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)\/q(\d+)$/))) return { html: pastPaperPage(m[1], m[2]), title: 'Past paper', focus: 'pq' + m[3] };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)$/))) return { html: pastPaperPage(m[1], m[2]), title: 'Past paper' };
   if((m = hash.match(/^#\/t\/([a-zA-Z]+)\/([sl])(\d+)$/)) && BY_ID[m[1]]){
     var pi = TOPICS.map(function(t){ return t.id; }).indexOf(m[1]);

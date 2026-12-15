@@ -1064,7 +1064,8 @@ function pastRunPage(batch, slug){
     var pct = Math.round(100 * r.right / r.items.length);
     h += '<div style="margin:6px 0 4px"><span class="eyebrow">' + r.batch + ' &middot; ' + esc(r.paper.name) + '</span>';
     h += '<h1 class="h1" style="font-size:1.6rem">' + r.right + ' of ' + r.items.length + '</h1>';
-    h += '<p class="lede">' + pct + '% right. ' + (r.wrong.length ? r.wrong.length + ' to look at again below.' : 'Nothing wrong.') + '</p></div>';
+    h += '<p class="lede">' + pct + '% right. ' + (r.wrong.length ? r.wrong.length + ' to look at again below.' : 'Nothing wrong.') + '</p>';
+    h += warmLine(pct) + '</div>';
     if(r.wrong.length){
       h += '<div class="sec"><div class="sec-head"><h2 class="sec-title">Worth another look</h2><span class="sec-meta">' + r.wrong.length + '</span></div>';
       r.wrong.forEach(function(q){
@@ -1907,6 +1908,15 @@ var SELINA = {
    ===================================================================== */
 
 /* ---------------- helpers ---------------- */
+function warmLine(pct){
+  var l;
+  if(pct >= 95) l = 'كله صح. ده مش حظ، ده مذاكرة.';
+  else if(pct >= 80) l = 'شغل نضيف. كمّل كده.';
+  else if(pct >= 60) l = 'عدّي. فيه كام حاجة ترجع لها وخلاص.';
+  else if(pct >= 40) l = 'نص ونص. محتاجة لفة تانية، مش أكتر.';
+  else l = 'الأسئلة دي كانت تقيلة. خدها تاني على راحتك.';
+  return '<p dir="rtl" lang="ar" style="margin:10px 0 0;color:var(--muted);line-height:1.75">' + l + '</p>';
+}
 function arLabel(t){ return '<span dir="rtl" lang="ar">' + t + '</span>'; }
 function esc(s){
   return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
@@ -2174,8 +2184,8 @@ function answerBlock(rec, picked){
     h += '<div class="optwhy"><p class="optwhy-h">Why ' + esc(picked) + ' is wrong</p><p>' + esc(it.whyOpts[picked]) + '</p></div>';
   }
   h += '<div class="ans-tools">';
-  if(canSpeak()) h += '<button type="button" class="tool" data-speak="' + esc(it.why) + '">' + icon('speaker',14) + '<span>Read aloud</span></button>';
-  h += '<button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>Copy link</span></button>';
+  if(canSpeak()) h += '<button type="button" class="tool" data-speak="' + esc(it.why) + '">' + icon('speaker',14) + '<span>' + arLabel('اقراها بصوت عالي') + '</span></button>';
+  h += '<button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>' + arLabel('انسخ اللينك') + '</span></button>';
   h += '</div></div>';
   return h;
 }
@@ -2374,20 +2384,20 @@ function listPage(kind){
     title = 'Weak points'; note = 'Questions you got wrong. Get one right and it leaves the list.';
     emptyTitle = 'Nothing to fix yet';
     emptyText = 'لسه مفيش حاجة غلط. أول ما تغلط في سؤال هيتجمّع هنا، ترجعله وقت ما تحب.';
-    emptyCta = { href: '#/quick', label: 'Start quick review' };
+    emptyCta = { href: '#/quick', label: arLabel('ابدأ مراجعة سريعة') };
   } else if(kind === 'starred'){
     items = starredList();
     title = 'Starred'; note = 'Questions you kept for later.';
     emptyTitle = 'Nothing starred';
     emptyText = 'لسه مفيش حاجة متعلّمة. علّم بنجمة على أي سؤال عايز ترجعله.';
-    emptyCta = { href: '#/', label: 'Browse chapters' };
+    emptyCta = { href: '#/', label: arLabel('اتفرج على الشباتر') };
   } else {
     var due = dueList().filter(function(d){ return d.kind === 'mcq'; });
     items = due.map(function(d){ return d.rec; });
     title = 'Due for review'; note = 'What you marked as not known, back on schedule.';
     emptyTitle = 'Nothing due';
     emptyText = 'مفيش حاجة مستحقة النهاردة. أي حاجة تقول عليها مش عارف بترجع بعد يوم، وبعدها تلات أيام، وبعدها أسبوع.';
-    emptyCta = { href: '#/cards', label: 'Open flashcards' };
+    emptyCta = { href: '#/cards', label: arLabel('افتح الكروت') };
   }
   var h = backLink('#/', 'Home');
   h += '<div style="margin:6px 0 4px"><h1 class="h1" style="font-size:1.75rem">' + title + '</h1><p class="lede">' + note + '</p></div>';
@@ -2566,8 +2576,8 @@ function sessPage(){
     h += '<p class="why" dir="ltr">' + esc(it.why) + '</p>';
     if(pick && !right && it.whyOpts && it.whyOpts[pick]) h += '<div class="optwhy"><p class="optwhy-h">Why ' + esc(pick) + ' is wrong</p><p>' + esc(it.whyOpts[pick]) + '</p></div>';
     h += '<div class="ans-tools">';
-    if(canSpeak()) h += '<button type="button" class="tool" data-speak="' + esc(it.why) + '">' + icon('speaker',14) + '<span>Read aloud</span></button>';
-    h += '<button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>Copy link</span></button>';
+    if(canSpeak()) h += '<button type="button" class="tool" data-speak="' + esc(it.why) + '">' + icon('speaker',14) + '<span>' + arLabel('اقراها بصوت عالي') + '</span></button>';
+    h += '<button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>' + arLabel('انسخ اللينك') + '</span></button>';
     h += '</div></div>';
     h += '<button type="button" class="sess-next" data-sess-next="1">' + (sess.i === sess.items.length - 1 ? (sess.mode === 'quick' ? arLabel('ارجع لأول سؤال') : arLabel('شوف النتيجة')) : arLabel('اللي بعده')) + '</button>';
   } else {
@@ -2601,6 +2611,7 @@ function sessResults(){
   h += '<div class="panel score"><div class="score-n num">' + right + ' <small>/ ' + total + '</small></div>';
   h += '<p class="score-p">' + pct + '% ' + (sess.mode === 'warmup' ? 'on the warm-up' : 'on this run') + '</p>';
   if(sess.mode === 'exam') h += '<p class="score-t num">Time ' + elapsedText(secs * 1000) + '</p>';
+  h += warmLine(pct);
   h += '<div class="score-break">';
   Object.keys(byTopic).forEach(function(id){
     var b = byTopic[id];
@@ -2630,7 +2641,7 @@ function sessResults(){
       h += '<p class="why" dir="ltr">' + esc(it.why) + '</p>';
       if(p && it.whyOpts && it.whyOpts[p]) h += '<div class="optwhy"><p class="optwhy-h">Why ' + esc(p) + ' is wrong</p><p>' + esc(it.whyOpts[p]) + '</p></div>';
       if(!p) h += '<p class="sess-note">Left unanswered.</p>';
-      h += '<div class="ans-tools"><button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>Copy link</span></button></div>';
+      h += '<div class="ans-tools"><button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>' + arLabel('انسخ اللينك') + '</span></button></div>';
       h += '</article>';
     });
   }

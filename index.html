@@ -1127,6 +1127,9 @@ document.addEventListener('click', function(ev){
 });
 </script>
 <script>
+var SELINA_CLIPS_DATA = {"hello-001":1,"hello-002":1,"hello-003":1,"hello-004":1,"hello-005":1,"hello-006":1,"hello-007":1,"hello-008":1,"hello-009":1,"hello-010":1,"hello-011":1,"hello-012":1,"hello-013":1,"hello-014":1,"hello-015":1,"hello-016":1,"hello-017":1,"hello-018":1,"hello-019":1,"hello-020":1,"hello-021":1,"hello-022":1,"hello-023":1,"hello-024":1,"right-001":1,"right-002":1,"right-003":1,"right-004":1,"right-005":1,"right-006":1,"right-007":1,"right-008":1,"right-009":1,"right-010":1,"right-011":1,"right-012":1,"right-013":1,"right-014":1,"right-015":1,"right-016":1,"right-017":1,"right-018":1,"right-019":1,"right-020":1,"right-021":1,"right-022":1,"right-023":1,"right-024":1,"right-025":1,"right-026":1,"right-027":1,"right-028":1,"right-029":1,"right-030":1,"right-031":1,"right-032":1,"right-033":1,"right-034":1,"right-035":1,"right-036":1,"right-037":1,"right-038":1,"right-039":1,"right-040":1,"right-041":1,"right-042":1,"right-043":1,"right-044":1,"right-045":1,"right-046":1,"right-047":1,"right-048":1,"right-049":1,"right-050":1,"right-051":1,"right-052":1,"right-053":1,"right-054":1,"right-055":1,"right-056":1,"right-057":1,"right-058":1,"right-059":1,"right-060":1,"right-061":1,"right-062":1,"right-063":1,"right-064":1,"right-065":1,"right-066":1,"right-067":1,"right-068":1,"right-069":1,"right-070":1,"right-071":1,"right-072":1,"right-073":1,"right-074":1,"right-075":1,"right-076":1,"right-077":1,"right-078":1,"right-079":1,"right-080":1,"right-081":1,"right-082":1,"right-083":1,"right-084":1,"right-085":1,"right-086":1,"right-087":1,"right-088":1,"right-089":1,"right-090":1,"right-091":1,"right-092":1,"right-093":1};
+</script>
+<script>
 var SELINA = {
  "hello": [
   "أهلاً يا دكتور. يلا بينا.",
@@ -2855,11 +2858,66 @@ function pickSelina(cat){
   selinaUsed[line] = 1;
   return line;
 }
+var SELINA_CLIPS = (typeof SELINA_CLIPS_DATA === 'object' && SELINA_CLIPS_DATA) ? SELINA_CLIPS_DATA : {};
+var selinaMuted = loadJSON('peds-selina-mute', false) === true;
+var selinaAudioEl = null;
+var selinaLastPlayed = '';
+var SELINA_ID = (function(){
+  var m = {};
+  Object.keys(SELINA).forEach(function(cat){
+    (SELINA[cat] || []).forEach(function(line, i){
+      var id = cat + '-' + ('00' + (i + 1)).slice(-3);
+      if(!m[line]) m[line] = id;
+    });
+  });
+  return m;
+})();
+
+function selinaClipFor(line){
+  var id = SELINA_ID[line];
+  return (id && SELINA_CLIPS[id]) ? id : '';
+}
+function selinaPlayLine(){
+  if(selinaMuted || !selinaOn || !selinaLine) return;
+  var id = selinaClipFor(selinaLine);
+  if(!id || id === selinaLastPlayed) return;
+  selinaLastPlayed = id;
+  try{
+    if(!selinaAudioEl){ selinaAudioEl = new Audio(); selinaAudioEl.preload = 'auto'; }
+    selinaAudioEl.pause();
+    selinaAudioEl.src = 'audio/' + id + '.mp3';
+    var p = selinaAudioEl.play();
+    if(p && p.catch) p.catch(function(){});
+  }catch(e){}
+  selinaWarm();
+}
+function selinaWarm(){
+  var cat = null, id = SELINA_ID[selinaLine] || '';
+  Object.keys(SELINA).forEach(function(c){
+    if(!cat && (SELINA[c] || []).indexOf(selinaLine) >= 0) cat = c;
+  });
+  if(!cat) return;
+  var pool = SELINA[cat] || [];
+  for(var k = 0; k < 2; k++){
+    var l = pool[Math.floor(Math.random() * pool.length)];
+    var cid = selinaClipFor(l);
+    if(!cid) continue;
+    try{ var a = new Audio(); a.preload = 'auto'; a.src = 'audio/' + cid + '.mp3'; }catch(e){}
+  }
+}
+function selinaMuteToggle(){
+  selinaMuted = !selinaMuted;
+  saveJSON('peds-selina-mute', selinaMuted);
+  if(selinaMuted && selinaAudioEl){ try{ selinaAudioEl.pause(); }catch(e){} }
+  paintSelina();
+}
+
 function selinaSay(cat){
   selinaLine = pickSelina(cat);
   selinaMood = (cat === 'wrong' || cat === 'twice' || cat === 'easyMiss' || cat === 'examPoor') ? 'tease' : (cat === 'hello' ? 'idle' : 'happy');
   selinaHidden = false;
   paintSelina();
+  selinaPlayLine();
 }
 function paintSelina(){
   var slot = document.getElementById('selina-slot');
@@ -2870,11 +2928,13 @@ function paintSelina(){
     selinaFadeTimer = setTimeout(function(){ var e = document.getElementById('selina'); if(e) e.classList.add('is-fading'); }, 7000);
   }
 }
+function hasClips(){ for(var k in SELINA_CLIPS){ if(SELINA_CLIPS.hasOwnProperty(k)) return true; } return false; }
 function selinaHtml(){
   if(!selinaOn || selinaHidden || !selinaLine) return '';
   return '<div class="selina is-' + selinaMood + '" id="selina" role="status"><span class="selina-face">' + icon('teddy',18) + '</span>'
     + '<span class="selina-txt" dir="rtl" lang="ar">' + esc(selinaLine) + '</span>'
     + (streak > 1 ? '<span class="selina-streak num">' + streak + '</span>' : '')
+    + (hasClips() ? '<button type="button" class="selina-snd' + (selinaMuted ? ' is-off' : '') + '" data-selina-sound="1" aria-label="' + (selinaMuted ? 'Turn her voice on' : 'Turn her voice off') + '">' + icon(selinaMuted ? 'x' : 'speaker', 12) + '</button>' : '')
     + '<button type="button" class="selina-x" data-selina-close="1" aria-label="Hide">' + icon('x',12) + '</button></div>';
 }
 
@@ -3077,6 +3137,8 @@ function legacyCopy(text){
 document.addEventListener('click', function(ev){
   var el;
 
+  if((el = ev.target.closest('[data-selina-sound]'))){ selinaMuteToggle(); return; }
+  if((el = ev.target.closest('[data-selina-close]'))){ selinaHidden = true; paintSelina(); return; }
   if((el = ev.target.closest('[data-help-open]'))){ helpOpen = true; render(); return; }
   if((el = ev.target.closest('[data-help-close]')) || ev.target.closest('[data-scrim]')){ helpOpen = false; render(); return; }
   if((el = ev.target.closest('[data-search-open]'))){ searchOpen = true; searchSeed = ''; render(); return; }

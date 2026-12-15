@@ -973,10 +973,10 @@ function pastPaperPage(batch, slug){
   }
 
   var runnable = list.filter(function(q){ return q.kind === 'mcq' && q.key; }).length;
-  if(runnable){
+  if(runnable >= 5){
     h += '<div class="cta-row" style="margin:2px 0 12px"><a class="btn btn-primary" href="#/past/' + p.batch + '/' + p.slug + '/run">Practise this paper</a>';
     h += '<span class="sec-meta" style="align-self:center">' + runnable + ' question' + (runnable === 1 ? '' : 's') + ', scored at the end</span></div>';
-  } else if(s.answer){
+  } else if(s.answer && runnable < 5){
     h += '<div class="callout"><p class="callout-h">' + icon('help', 15) + '<span>An answer sheet, not a question paper</span></p>';
     h += '<p>This paper prints each prompt with only the correct option, so there is nothing to choose. Practise mode skips it rather than scoring you against one option.</p></div>';
   }

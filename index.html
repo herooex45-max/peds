@@ -694,6 +694,8 @@ html[data-theme="dark"] .sess-next{ background:var(--ink); color:#0e1012; }
 .pq-verdict{margin:8px 0 0;font-weight:700;font-size:.9rem}
 .pq-verdict.is-ok{color:#0f6b57}
 .pq-verdict.is-no{color:#a2401a}
+/* scroll hint on the chapter pills */
+.chapters-nav{position:relative;-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 26px),transparent 100%)}
 
 </style>
 </head>
@@ -1125,6 +1127,51 @@ document.addEventListener('click', function(ev){
     return;
   }
 });
+
+/* ---- Past-paper questions for one chapter ---- */
+function pastChapterPage(topicId){
+  var t = BY_ID[topicId];
+  if(!t) return notFoundPage();
+  var all = PAST.filter(function(q){ return q.topic === topicId; });
+  var placed = PAST.filter(function(q){ return q.topic; }).length;
+  var h = backLink('#/' + topicId, t.name);
+  h += '<div style="margin:6px 0 4px"><span class="eyebrow">From the past papers</span>';
+  h += '<h1 class="h1" style="font-size:1.6rem">' + esc(t.name) + '</h1>';
+  h += '<p class="lede">' + all.length + ' question' + (all.length === 1 ? '' : 's') + ' from the 14 papers land in this chapter.</p></div>';
+
+  h += '<div class="callout"><p class="callout-h">' + icon('help', 15) + '<span>How complete this list is</span></p>';
+  h += '<p>' + placed + ' of the ' + PAST.length + ' past-paper questions could be matched to a chapter with confidence. The other ' + (PAST.length - placed) + ' are short, terse items that could not be placed without guessing, and they are missing from every chapter list including this one. So treat this as what is certain, not as everything the papers asked.</p></div>';
+
+  if(!all.length){
+    h += '<div class="empty"><div class="empty-ic">' + icon('search', 20) + '</div><h3>Nothing placed here yet</h3><p>None of the questions I could place fall in this chapter.</p></div>';
+    return h;
+  }
+
+  var groups = {};
+  all.forEach(function(q){
+    var k = q.batch + '|' + q.paper;
+    (groups[k] = groups[k] || []).push(q);
+  });
+  Object.keys(groups).forEach(function(k){
+    var parts = k.split('|');
+    var slug = null;
+    PAST_PAPERS.forEach(function(p){ if(p.batch === parts[0] && p.name === parts[1]) slug = p.slug; });
+    h += '<div class="sec"><div class="sec-head"><h2 class="sec-title">' + esc(parts[0]) + ' ' + esc(parts[1]) + '</h2><span class="sec-meta">' + groups[k].length + '</span></div>';
+    groups[k].sort(function(a, b){ return a.n - b.n; }).forEach(function(q){
+      var bits = [];
+      if(q.kind === 'mcq' && q.key) bits.push('key ' + q.key);
+      else if(q.kind === 'mcq') bits.push('unclear');
+      else if(q.kind === 'answer') bits.push('answer printed');
+      else bits.push('written');
+      h += '<a class="sres" href="#/past/' + parts[0] + '/' + slug + '/q' + q.n + '">';
+      h += '<span class="sres-n">Q' + q.n + '</span>';
+      h += '<span class="sres-t">' + bits.join(' &middot; ') + '</span>';
+      h += '<span class="sres-s" dir="ltr">' + esc(String(q.stem).slice(0, 140)) + '</span></a>';
+    });
+    h += '</div>';
+  });
+  return h;
+}
 </script>
 <script>
 var SELINA_CLIPS_DATA = {"hello-001":1,"hello-002":1,"hello-003":1,"hello-004":1,"hello-005":1,"hello-006":1,"hello-007":1,"hello-008":1,"hello-009":1,"hello-010":1,"hello-011":1,"hello-012":1,"hello-013":1,"hello-014":1,"hello-015":1,"hello-016":1,"hello-017":1,"hello-018":1,"hello-019":1,"hello-020":1,"hello-021":1,"hello-022":1,"hello-023":1,"hello-024":1,"right-001":1,"right-002":1,"right-003":1,"right-004":1,"right-005":1,"right-006":1,"right-007":1,"right-008":1,"right-009":1,"right-010":1,"right-011":1,"right-012":1,"right-013":1,"right-014":1,"right-015":1,"right-016":1,"right-017":1,"right-018":1,"right-019":1,"right-020":1,"right-021":1,"right-022":1,"right-023":1,"right-024":1,"right-025":1,"right-026":1,"right-027":1,"right-028":1,"right-029":1,"right-030":1,"right-031":1,"right-032":1,"right-033":1,"right-034":1,"right-035":1,"right-036":1,"right-037":1,"right-038":1,"right-039":1,"right-040":1,"right-041":1,"right-042":1,"right-043":1,"right-044":1,"right-045":1,"right-046":1,"right-047":1,"right-048":1,"right-049":1,"right-050":1,"right-051":1,"right-052":1,"right-053":1,"right-054":1,"right-055":1,"right-056":1,"right-057":1,"right-058":1,"right-059":1,"right-060":1,"right-061":1,"right-062":1,"right-063":1,"right-064":1,"right-065":1,"right-066":1,"right-067":1,"right-068":1,"right-069":1,"right-070":1,"right-071":1,"right-072":1,"right-073":1,"right-074":1,"right-075":1,"right-076":1,"right-077":1,"right-078":1,"right-079":1,"right-080":1,"right-081":1,"right-082":1,"right-083":1,"right-084":1,"right-085":1,"right-086":1,"right-087":1,"right-088":1,"right-089":1,"right-090":1,"right-091":1,"right-092":1,"right-093":1,"right-094":1,"right-095":1,"right-096":1,"right-097":1,"right-098":1,"right-099":1,"right-100":1,"right-101":1,"right-102":1,"right-103":1,"right-104":1,"right-105":1,"right-106":1,"right-107":1,"right-108":1,"right-109":1,"right-110":1,"right-111":1,"right-112":1,"right-113":1,"right-114":1,"right-115":1,"right-116":1,"right-117":1,"right-118":1,"right-119":1,"right-120":1,"right-121":1,"right-122":1,"right-123":1,"right-124":1,"right-125":1,"right-126":1,"right-127":1,"right-128":1,"right-129":1,"right-130":1,"right-131":1,"right-132":1,"right-133":1,"streak-001":1,"streak-002":1,"streak-003":1,"streak-004":1,"streak-005":1,"streak-006":1,"streak-007":1,"streak-008":1,"streak-009":1,"streak-010":1,"streak-011":1,"streak-012":1,"streak-013":1,"streak-014":1,"streak-015":1,"streak-016":1,"streak-017":1,"streak-018":1,"streak-019":1,"streak-020":1,"streak-021":1,"streak-022":1,"streak-023":1,"streak-024":1,"streak-025":1,"streak-026":1,"streak-027":1,"streak-028":1,"streak-029":1,"streak-030":1,"streak-031":1,"streak-032":1,"streak-033":1,"streak-034":1,"streak-035":1,"streak-036":1,"streak-037":1,"streak-038":1,"streak-039":1,"streak-040":1,"streak-041":1,"streak-042":1,"streak-043":1,"streak-044":1,"streak-045":1,"streak-046":1,"streak-047":1,"streak-048":1,"streak-049":1,"streak-050":1,"streak-051":1,"streak-052":1,"streak-053":1,"streak-054":1,"streak-055":1,"streak-056":1,"streak-057":1,"streak-058":1,"streak-059":1,"streak-060":1,"streak-061":1,"streak-062":1,"streak-063":1,"streak-064":1,"streak-065":1,"streak-066":1,"streak-067":1,"streak-068":1,"streak-069":1,"streak-070":1,"streak-071":1,"streak-072":1,"streak-073":1,"streak-074":1,"streak-075":1,"streak-076":1,"wrong-001":1,"wrong-002":1,"wrong-003":1,"wrong-004":1,"wrong-005":1,"wrong-006":1,"wrong-007":1,"wrong-008":1,"wrong-009":1,"wrong-010":1,"wrong-011":1,"wrong-012":1,"wrong-013":1,"wrong-014":1,"wrong-015":1,"wrong-016":1,"wrong-017":1,"wrong-018":1,"wrong-019":1,"wrong-020":1,"wrong-021":1,"wrong-022":1,"wrong-023":1,"wrong-024":1,"wrong-025":1,"wrong-026":1,"wrong-027":1,"wrong-028":1,"wrong-029":1,"wrong-030":1,"wrong-031":1,"wrong-032":1,"wrong-033":1,"wrong-034":1,"wrong-035":1,"wrong-036":1,"wrong-037":1,"wrong-038":1,"wrong-039":1,"wrong-040":1,"wrong-041":1,"wrong-042":1,"wrong-043":1};
@@ -2258,7 +2305,10 @@ function chapterPage(topic, index){
 
   h += "<div class=\"cta-row\" style=\"margin:18px 0 0\">";
   h += "<button type=\"button\" class=\"btn btn-ghost btn-sm\" data-exam-chapter=\"" + topic.id + "\">" + icon("play", 14) + "<span>Mock exam &middot; this chapter</span></button>";
-  h += "<a class=\"btn btn-ghost btn-sm\" href=\"#/quick\">Quick review</a></div>";
+  h += "<a class=\"btn btn-ghost btn-sm\" href=\"#/quick\">Quick review</a>";
+  var pastHere = (typeof PAST !== 'undefined') ? PAST.filter(function(q){ return q.topic === topic.id; }).length : 0;
+  if(pastHere) h += "<a class=\"btn btn-ghost btn-sm\" href=\"#/past/chapter/" + topic.id + "\">" + arLabel("أسئلة من امتحانات سابقة") + " <b class=\"num\">" + pastHere + "</b></a>";
+  h += "</div>";
 
   h += "<nav class=\"chapters-nav\" aria-label=\"Chapters\">";
   TOPICS.forEach(function(t, i){
@@ -3090,6 +3140,7 @@ function routeView(hash){
   if(hash === '#/numbers') return { html: numbersPage(), title: 'Numbers' };
   if(hash === '#/priority') return { html: priorityPage(), title: 'Priority' };
   if(hash === '#/past') return { html: pastPage(), title: 'Past papers' };
+  if((m = hash.match(/^#\/past\/chapter\/([a-zA-Z]+)$/))) return { html: pastChapterPage(m[1]), title: 'Past papers' };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)\/run$/))) return { html: pastRunPage(m[1], m[2]), title: 'Practise' };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)\/q(\d+)$/))) return { html: pastPaperPage(m[1], m[2]), title: 'Past paper', focus: 'pq' + m[3] };
   if((m = hash.match(/^#\/past\/([a-z0-9]+)\/([a-z0-9]+)$/))) return { html: pastPaperPage(m[1], m[2]), title: 'Past paper' };

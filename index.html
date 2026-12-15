@@ -974,7 +974,7 @@ function pastPaperPage(batch, slug){
 
   var runnable = list.filter(function(q){ return q.kind === 'mcq' && q.key; }).length;
   if(runnable >= 5){
-    h += '<div class="cta-row" style="margin:2px 0 12px"><a class="btn btn-primary" href="#/past/' + p.batch + '/' + p.slug + '/run">Practise this paper</a>';
+    h += '<div class="cta-row" style="margin:2px 0 12px"><a class="btn btn-primary" href="#/past/' + p.batch + '/' + p.slug + '/run">' + arLabel('حلّ الورقة دي') + '</a>';
     h += '<span class="sec-meta" style="align-self:center">' + runnable + ' question' + (runnable === 1 ? '' : 's') + ', scored at the end</span></div>';
   } else if(s.answer && runnable < 5){
     h += '<div class="callout"><p class="callout-h">' + icon('help', 15) + '<span>An answer sheet, not a question paper</span></p>';
@@ -1073,8 +1073,8 @@ function pastRunPage(batch, slug){
       });
       h += '</div>';
     }
-    h += '<div class="cta-row" style="margin-top:8px"><a class="btn btn-primary" href="#/past/' + batch + '/' + slug + '/run" data-past-again="1">Run it again</a>';
-    h += '<a class="btn btn-ghost" href="#/past/' + batch + '/' + slug + '">Back to the paper</a></div>';
+    h += '<div class="cta-row" style="margin-top:8px"><a class="btn btn-primary" href="#/past/' + batch + '/' + slug + '/run" data-past-again="1">' + arLabel('حلّها تاني') + '</a>';
+    h += '<a class="btn btn-ghost" href="#/past/' + batch + '/' + slug + '">' + arLabel('رجوع للورقة') + '</a></div>';
     return h;
   }
 
@@ -1098,7 +1098,7 @@ function pastRunPage(batch, slug){
     var ok = r.picked === q.key;
     h += '<p class="pq-verdict ' + (ok ? 'is-ok' : 'is-no') + '">' + (ok ? 'Right' : 'Key is ' + q.key) + '</p>';
     if(q.topic) h += '<p class="pq-link"><a href="#/t/' + q.topic + '/' + q.anchor + '">' + esc(q.topicName) + ' &middot; ' + esc(q.sub) + '</a></p>';
-    h += '<div class="cta-row" style="margin-top:10px"><button type="button" class="btn btn-primary" data-past-next="1">' + (r.i + 1 === r.items.length ? 'Finish' : 'Next question') + '</button></div>';
+    h += '<div class="cta-row" style="margin-top:10px"><button type="button" class="btn btn-primary" data-past-next="1">' + (r.i + 1 === r.items.length ? arLabel('خلّص') : arLabel('اللي بعده')) + '</button></div>';
   }
   h += '</div>';
   if(r.total !== r.items.length){
@@ -1860,6 +1860,7 @@ var SELINA = {
    ===================================================================== */
 
 /* ---------------- helpers ---------------- */
+function arLabel(t){ return '<span dir="rtl" lang="ar">' + t + '</span>'; }
 function esc(s){
   return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
@@ -2142,7 +2143,7 @@ function writtenCard(rec, opts){
   h += '</div>';
   h += '<p class="stem" dir="ltr">' + esc(it.q) + '</p>';
   h += '<textarea class="ta" dir="ltr" rows="3" data-key="' + key + '" placeholder="Write your answer, then compare it with the model answer.">' + esc(answers[key] || '') + '</textarea>';
-  h += '<div class="slot"><button type="button" class="btn btn-ghost btn-sm" data-reveal="1">Show the model answer</button></div>';
+  h += '<div class="slot"><button type="button" class="btn btn-ghost btn-sm" data-reveal="1">' + arLabel('وريني الإجابة') + '</button></div>';
   h += '</article>';
   return h;
 }
@@ -2322,26 +2323,26 @@ function listPage(kind){
     items = weakList();
     title = 'Weak points'; note = 'Questions you got wrong. Get one right and it leaves the list.';
     emptyTitle = 'Nothing to fix yet';
-    emptyText = 'Miss a question in a chapter and it collects here, so you can come back to exactly what went wrong.';
+    emptyText = 'لسه مفيش حاجة غلط. أول ما تغلط في سؤال هيتجمّع هنا، ترجعله وقت ما تحب.';
     emptyCta = { href: '#/quick', label: 'Start quick review' };
   } else if(kind === 'starred'){
     items = starredList();
     title = 'Starred'; note = 'Questions you kept for later.';
     emptyTitle = 'Nothing starred';
-    emptyText = 'Tap the star on any question and it waits here until you need it.';
+    emptyText = 'لسه مفيش حاجة متعلّمة. علّم بنجمة على أي سؤال عايز ترجعله.';
     emptyCta = { href: '#/', label: 'Browse chapters' };
   } else {
     var due = dueList().filter(function(d){ return d.kind === 'mcq'; });
     items = due.map(function(d){ return d.rec; });
     title = 'Due for review'; note = 'What you marked as not known, back on schedule.';
     emptyTitle = 'Nothing due';
-    emptyText = 'Anything you mark not known comes back after a day, then three days, then a week.';
+    emptyText = 'مفيش حاجة مستحقة النهاردة. أي حاجة تقول عليها مش عارف بترجع بعد يوم، وبعدها تلات أيام، وبعدها أسبوع.';
     emptyCta = { href: '#/cards', label: 'Open flashcards' };
   }
   var h = backLink('#/', 'Home');
   h += '<div style="margin:6px 0 4px"><h1 class="h1" style="font-size:1.75rem">' + title + '</h1><p class="lede">' + note + '</p></div>';
   if(!items.length){
-    h += '<div class="empty"><div class="empty-ic">' + icon(kind === 'weak' ? 'target' : kind === 'starred' ? 'star' : 'clock', 20) + '</div><h3>' + emptyTitle + '</h3><p>' + emptyText + '</p><a class="btn btn-primary btn-sm" href="' + emptyCta.href + '">' + emptyCta.label + '</a></div>';
+    h += '<div class="empty"><div class="empty-ic">' + icon(kind === 'weak' ? 'target' : kind === 'starred' ? 'star' : 'clock', 20) + '</div><h3>' + emptyTitle + '</h3><p dir="rtl" lang="ar" style="line-height:1.75">' + emptyText + '</p><a class="btn btn-primary btn-sm" href="' + emptyCta.href + '">' + emptyCta.label + '</a></div>';
     return h;
   }
   if(kind === 'weak' && items.length > 3){
@@ -2484,7 +2485,7 @@ function sessPage(){
   h += '<span class="sess-tag">' + sessLabel() + '</span>';
   h += '<div class="sess-right">';
   if(sess.mode === 'exam') h += '<span class="sess-timer num" id="sess-timer">' + elapsedText(Date.now() - sess.start) + '</span>';
-  if(sess.mode === 'exam') h += '<button type="button" class="tool" data-sess-end="1">End</button>';
+  if(sess.mode === 'exam') h += '<button type="button" class="tool" data-sess-end="1">' + arLabel('خلّص') + '</button>';
   h += '</div><span class="sess-prog"><i style="width:' + pct + '%"></i></span></div>';
 
   h += '<article class="qcard sess-card" data-sn="' + it.n + '">';
@@ -2518,9 +2519,9 @@ function sessPage(){
     if(canSpeak()) h += '<button type="button" class="tool" data-speak="' + esc(it.why) + '">' + icon('speaker',14) + '<span>Read aloud</span></button>';
     h += '<button type="button" class="tool" data-copy="' + it.n + '">' + icon('copy',14) + '<span>Copy link</span></button>';
     h += '</div></div>';
-    h += '<button type="button" class="sess-next" data-sess-next="1">' + (sess.i === sess.items.length - 1 ? (sess.mode === 'quick' ? 'Back to the first question' : 'See the results') : 'Next question') + '</button>';
+    h += '<button type="button" class="sess-next" data-sess-next="1">' + (sess.i === sess.items.length - 1 ? (sess.mode === 'quick' ? arLabel('ارجع لأول سؤال') : arLabel('شوف النتيجة')) : arLabel('اللي بعده')) + '</button>';
   } else {
-    h += '<button type="button" class="sess-next" data-sess-next="1" disabled>' + (sess.mode === 'exam' || sess.mode === 'warmup' ? (sess.i === sess.items.length - 1 ? 'Finish and see the score' : 'Next question') : 'Choose an answer') + '</button>';
+    h += '<button type="button" class="sess-next" data-sess-next="1" disabled>' + (sess.mode === 'exam' || sess.mode === 'warmup' ? (sess.i === sess.items.length - 1 ? arLabel('خلّص وشوف الدرجة') : arLabel('اللي بعده')) : arLabel('اختار إجابة')) + '</button>';
     if(sess.mode === 'exam') h += '<p class="sess-note">No answers during the run. The timer covers the whole exam, and the review comes at the end.</p>';
     if(sess.mode === 'warmup') h += '<p class="sess-note">Ten repeated questions. Answers wait until the end, like the real thing.</p>';
   }
@@ -2640,9 +2641,9 @@ function cardsPage(){
     h += '<div class="flash-a"><ul dir="ltr">' + (it.ans || []).map(function(l){ return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>';
     if(it.why) h += '<p class="why" dir="ltr">' + esc(it.why) + '</p>';
     h += '</div>';
-    h += '<div class="flash-actions"><button type="button" class="btn btn-bad" data-flash-unknown="1">Not known</button><button type="button" class="btn btn-ok" data-flash-known="1">Known</button></div>';
+    h += '<div class="flash-actions"><button type="button" class="btn btn-bad" data-flash-unknown="1">' + arLabel('مش عارفها') + '</button><button type="button" class="btn btn-ok" data-flash-known="1">' + arLabel('عارفها') + '</button></div>';
   } else {
-    h += '<div style="margin-top:auto;padding-top:22px"><button type="button" class="btn btn-primary" style="width:100%;min-height:48px" data-flash-show="1">Show the model answer</button></div>';
+    h += '<div style="margin-top:auto;padding-top:22px"><button type="button" class="btn btn-primary" style="width:100%;min-height:48px" data-flash-show="1">' + arLabel('وريني الإجابة') + '</button></div>';
   }
   h += '</div></div>';
   return h;
